@@ -19,7 +19,7 @@ const props = withDefaults(
     scopeKey?: string
     /** 开发时在最右侧放出修改。 */
     editable?: boolean
-    /** 为 false 时不显示书写、假名的行内隐藏，并直接列出原文。 */
+    /** 为 false 时不显示中文、书写、假名的行内隐藏，并直接列出原文。 */
     rowHide?: boolean
   }>(),
   { voiceUri: '', scopeKey: '', editable: false, rowHide: true },
@@ -36,8 +36,10 @@ const currentPage = ref(1)
 const pageSize = ref(10)
 const hiddenKey = ref<string[]>([])
 const hiddenWriteKey = ref<string[]>([])
+const hiddenCnKey = ref<string[]>([])
 const revealedKey = ref<string[]>([])
 const revealedWriteKey = ref<string[]>([])
+const revealedCnKey = ref<string[]>([])
 
 const sourceWords = computed(() => props.words ?? wordsStore.filteredWords)
 
@@ -75,12 +77,20 @@ function inHiddenWriteKey(order: number) {
   return hiddenWriteKey.value.includes(rowKey(order))
 }
 
+function inHiddenCnKey(order: number) {
+  return hiddenCnKey.value.includes(rowKey(order))
+}
+
 function inRevealedKey(order: number) {
   return revealedKey.value.includes(rowKey(order))
 }
 
 function inRevealedWriteKey(order: number) {
   return revealedWriteKey.value.includes(rowKey(order))
+}
+
+function inRevealedCnKey(order: number) {
+  return revealedCnKey.value.includes(rowKey(order))
 }
 
 function isJpCellVisible(order: number) {
@@ -98,6 +108,15 @@ function isWriteCellVisible(order: number) {
     props.rowHide,
     inHiddenWriteKey(order),
     inRevealedWriteKey(order),
+  )
+}
+
+function isCnCellVisible(order: number) {
+  return isColumnCellVisible(
+    props.showChinese,
+    props.rowHide,
+    inHiddenCnKey(order),
+    inRevealedCnKey(order),
   )
 }
 
@@ -133,6 +152,23 @@ function toggleWriteHide(order: number) {
     return
   }
   revealedWriteKey.value = [...revealedWriteKey.value, key]
+}
+
+function toggleCnHide(order: number) {
+  const key = rowKey(order)
+  if (props.showChinese) {
+    if (inHiddenCnKey(order)) {
+      hiddenCnKey.value = hiddenCnKey.value.filter((item) => item !== key)
+      return
+    }
+    hiddenCnKey.value = [...hiddenCnKey.value, key]
+    return
+  }
+  if (inRevealedCnKey(order)) {
+    revealedCnKey.value = revealedCnKey.value.filter((item) => item !== key)
+    return
+  }
+  revealedCnKey.value = [...revealedCnKey.value, key]
 }
 
 /** 朗读这一条的日文书写。 */
@@ -172,12 +208,22 @@ function speechOf(word: Word) {
     <el-table :data="paginatedWords" border style="width: 100%">
       <el-table-column label="中文释义" min-width="180" align="center">
         <template #default="{ row }">
-          <div v-if="showChinese" class="cn-cell">
-            <div>
-              <span>{{ row.word.cn }}</span>
-              <span v-if="speechOf(row.word)" class="cn-speech"> [{{ speechOf(row.word) }}]</span>
+          <div v-if="rowHide || showChinese" class="cn-row-cell">
+            <div class="cn-cell" :class="{ 'hidden-text': !isCnCellVisible(row.order) }">
+              <template v-if="!isCnCellVisible(row.order)">***隐藏***</template>
+              <template v-else>
+                <div>
+                  <span>{{ row.word.cn }}</span>
+                  <span v-if="speechOf(row.word)" class="cn-speech"> [{{ speechOf(row.word) }}]</span>
+                </div>
+                <div v-if="describeOf(row.word)" class="cn-describe">{{ describeOf(row.word) }}</div>
+              </template>
             </div>
-            <div v-if="describeOf(row.word)" class="cn-describe">{{ describeOf(row.word) }}</div>
+            <div v-if="rowHide" class="jp-actions">
+              <el-button size="small" @click="toggleCnHide(row.order)">
+                {{ isCnCellVisible(row.order) ? '隐藏' : '显示' }}
+              </el-button>
+            </div>
           </div>
           <span v-else class="hidden-text">***隐藏***</span>
         </template>
@@ -285,7 +331,15 @@ function speechOf(word: Word) {
   color: #ccc;
 }
 
+.cn-row-cell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
 .cn-cell {
+  flex: 1;
   line-height: 1.4;
   text-align: left;
   font-weight: bold;
