@@ -477,11 +477,9 @@ function toggleFormExpand(word: Word) {
   expandedFormKeys.value = [...expandedFormKeys.value, key]
 }
 
-/** 当前卡片书写/假名应展示的形态行。 */
-function displayFormLines(word: Word) {
-  const lines = wordFormLines(word)
-  if (fullCard.value || isFormExpanded(word)) return lines
-  return lines.slice(0, 1)
+/** 完整卡片或点了「形」：答案区用书写[假名]词性列出各形态。 */
+function showExpandedForms(word: Word) {
+  return fullCard.value || isFormExpanded(word)
 }
 </script>
 
@@ -833,19 +831,32 @@ function displayFormLines(word: Word) {
     <article v-for="word in shownWords" :key="wordKey(word)" class="card">
       <div class="card-top">
         <template v-if="promptIsChinese">
-          <p v-if="showChinese" class="write as-text">
-            {{ word.cn }}
-            <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
+          <div v-if="showChinese" class="write-with-chip">
+            <p class="write as-text">
+              {{ word.cn }}
+              <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
+              <button
+                v-if="showExplain(word)"
+                type="button"
+                class="explain"
+                aria-label="单词说明"
+                @click.stop="explained = word"
+              >
+                释
+              </button>
+            </p>
             <button
-              v-if="showExplain(word)"
+              v-if="showFormChip(word)"
               type="button"
-              class="explain"
-              aria-label="单词说明"
-              @click.stop="explained = word"
+              class="explain form-chip"
+              :class="{ 'is-on': isFormExpanded(word) }"
+              :aria-pressed="isFormExpanded(word)"
+              aria-label="展开或收起动词形态"
+              @click.stop="toggleFormExpand(word)"
             >
-              释
+              形
             </button>
-          </p>
+          </div>
           <p v-else class="write as-text is-hidden">中文已隐藏</p>
         </template>
         <template v-else>
@@ -856,15 +867,13 @@ function displayFormLines(word: Word) {
               :aria-label="`放大${word.jp_write}`"
               @click="zoomedWrite = word.jp_write"
             >
-              <div v-for="(line, index) in displayFormLines(word)" :key="`tw-${index}`" class="form-line">
-                <span>{{ line.jp_write }}</span>
-                <span
-                  v-if="hasExtraWordForms(word) && line.part_of_speech.trim()"
-                  class="speech"
-                >
-                  [{{ line.part_of_speech.trim() }}]
-                </span>
-              </div>
+              <span>{{ word.jp_write }}</span>
+              <span
+                v-if="hasExtraWordForms(word) && speechOf(word)"
+                class="speech"
+              >
+                [{{ speechOf(word) }}]
+              </span>
             </button>
             <button
               v-if="showFormChip(word)"
@@ -880,14 +889,12 @@ function displayFormLines(word: Word) {
           </div>
           <div v-else-if="showJpWrite" class="write-with-chip">
             <p class="write as-text">
-              <span v-for="(line, index) in displayFormLines(word)" :key="`tw2-${index}`" class="form-line">
-                <span>{{ line.jp_write }}</span>
-                <span
-                  v-if="hasExtraWordForms(word) && line.part_of_speech.trim()"
-                  class="speech"
-                >
-                  [{{ line.part_of_speech.trim() }}]
-                </span>
+              <span>{{ word.jp_write }}</span>
+              <span
+                v-if="hasExtraWordForms(word) && speechOf(word)"
+                class="speech"
+              >
+                [{{ speechOf(word) }}]
               </span>
             </p>
             <button
@@ -935,18 +942,45 @@ function displayFormLines(word: Word) {
 
       <div class="answer-slot">
         <div class="answer" :class="{ 'is-concealed': maskOn && !isRevealed(word) }">
-          <div v-if="showJapanese" class="kana is-stack">
-            <span v-for="(line, index) in displayFormLines(word)" :key="`tj-${index}`" class="form-line kana-form">
-              <span>{{ line.jp }}</span>
-              <span
-                v-if="hasExtraWordForms(word) && line.part_of_speech.trim()"
-                class="speech"
+          <template v-if="showExpandedForms(word)">
+            <div class="form-detail">
+              <p
+                v-for="(line, index) in wordFormLines(word)"
+                :key="`fd-${index}`"
+                class="form-detail-line"
               >
-                [{{ line.part_of_speech.trim() }}]
-              </span>
-              <span v-if="index === 0 && word.scale" class="scale">{{ word.scale }}</span>
-            </span>
-          </div>
+                <span>{{ line.jp_write }}</span>
+                <span v-if="line.jp.trim()" class="form-kana"> [{{ line.jp.trim() }}]</span>
+                <span v-if="line.part_of_speech.trim()" class="speech">
+                  {{ line.part_of_speech.trim() }}
+                </span>
+                <span v-if="index === 0 && word.scale" class="scale">{{ word.scale }}</span>
+              </p>
+            </div>
+            <p v-if="showChinese" class="cn">
+              {{ word.cn }}
+              <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
+              <button
+                v-if="showExplain(word)"
+                type="button"
+                class="explain"
+                :class="{ 'is-front': maskOn && isRevealed(word) }"
+                aria-label="单词说明"
+                @click.stop="explained = word"
+              >
+                释
+              </button>
+            </p>
+            <p v-else class="cn is-hidden">中文已隐藏</p>
+            <p v-if="showChinese && visibleDescribe(word.describe)" class="describe">
+              {{ visibleDescribe(word.describe) }}
+            </p>
+          </template>
+          <template v-else>
+          <p v-if="showJapanese" class="kana">
+            <span>{{ word.jp }}</span>
+            <span v-if="word.scale" class="scale">{{ word.scale }}</span>
+          </p>
           <p v-else class="kana is-hidden">假名已隐藏</p>
           <template v-if="promptIsChinese">
             <div v-if="showJpWrite && word.jp_write.trim()" class="write-with-chip in-answer">
@@ -956,15 +990,13 @@ function displayFormLines(word: Word) {
                 :aria-label="`放大${word.jp_write}`"
                 @click="zoomedWrite = word.jp_write"
               >
-                <div v-for="(line, index) in displayFormLines(word)" :key="`aw-${index}`" class="form-line">
-                  <span>{{ line.jp_write }}</span>
-                  <span
-                    v-if="hasExtraWordForms(word) && line.part_of_speech.trim()"
-                    class="speech"
-                  >
-                    [{{ line.part_of_speech.trim() }}]
-                  </span>
-                </div>
+                <span>{{ word.jp_write }}</span>
+                <span
+                  v-if="hasExtraWordForms(word) && speechOf(word)"
+                  class="speech"
+                >
+                  [{{ speechOf(word) }}]
+                </span>
               </button>
               <button
                 v-if="showFormChip(word)"
@@ -980,14 +1012,12 @@ function displayFormLines(word: Word) {
             </div>
             <div v-else-if="showJpWrite" class="write-with-chip in-answer">
               <p class="write in-answer as-text">
-                <span v-for="(line, index) in displayFormLines(word)" :key="`aw2-${index}`" class="form-line">
-                  <span>{{ line.jp_write }}</span>
-                  <span
-                    v-if="hasExtraWordForms(word) && line.part_of_speech.trim()"
-                    class="speech"
-                  >
-                    [{{ line.part_of_speech.trim() }}]
-                  </span>
+                <span>{{ word.jp_write }}</span>
+                <span
+                  v-if="hasExtraWordForms(word) && speechOf(word)"
+                  class="speech"
+                >
+                  [{{ speechOf(word) }}]
                 </span>
               </p>
               <button
@@ -1024,6 +1054,7 @@ function displayFormLines(word: Word) {
           <p v-if="layout === 'list' && showChinese && visibleDescribe(word.describe)" class="describe">
             {{ visibleDescribe(word.describe) }}
           </p>
+          </template>
         </div>
         <button
           v-if="maskOn"
@@ -1608,13 +1639,24 @@ function displayFormLines(word: Word) {
   text-align: left;
 }
 
-.form-line {
-  display: block;
-  line-height: 1.45;
+.form-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0 0 6px;
 }
 
-.kana-form {
-  width: 100%;
+.form-detail-line {
+  margin: 0;
+  color: #6f6a62;
+  font-size: 16px;
+  line-height: 1.45;
+  font-weight: 650;
+}
+
+.form-detail-line .form-kana,
+.form-detail-line .speech {
+  font-weight: 400;
 }
 
 .write.as-text {
