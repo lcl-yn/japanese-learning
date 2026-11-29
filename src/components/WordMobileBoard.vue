@@ -929,19 +929,20 @@ function showExpandedForms(word: Word) {
       <div class="answer-slot">
         <div class="answer" :class="{ 'is-concealed': maskOn && !isRevealed(word) }">
           <template v-if="showExpandedForms(word)">
-            <div class="form-detail">
-              <p
+            <div class="form-detail" role="list">
+              <div
                 v-for="(line, index) in wordFormLines(word)"
                 :key="`fd-${index}`"
                 class="form-detail-line"
+                role="listitem"
               >
-                <span>{{ line.jp_write }}</span>
-                <span v-if="line.jp.trim()" class="form-kana"> [{{ line.jp.trim() }}]</span>
-                <span v-if="line.part_of_speech.trim()" class="speech">
-                  {{ line.part_of_speech.trim() }}
+                <span class="form-write">{{ line.jp_write }}</span>
+                <span class="form-kana">{{ line.jp.trim() || '—' }}</span>
+                <span class="form-pos">
+                  <span v-if="line.part_of_speech.trim()">{{ line.part_of_speech.trim() }}</span>
+                  <span v-if="index === 0 && word.scale" class="scale">{{ word.scale }}</span>
                 </span>
-                <span v-if="index === 0 && word.scale" class="scale">{{ word.scale }}</span>
-              </p>
+              </div>
             </div>
             <p v-if="showChinese" class="cn">
               {{ word.cn }}
@@ -1613,21 +1614,52 @@ function showExpandedForms(word: Word) {
 .form-detail {
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  margin: 0 0 6px;
+  gap: 8px;
+  margin: 0 0 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f7f3ec;
 }
 
 .form-detail-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.25fr) auto;
+  align-items: baseline;
+  column-gap: 12px;
   margin: 0;
-  color: #6f6a62;
-  font-size: 16px;
-  line-height: 1.45;
-  font-weight: 650;
+  font-size: 15px;
+  line-height: 1.4;
 }
 
-.form-detail-line .form-kana,
-.form-detail-line .speech {
-  font-weight: 400;
+.form-write {
+  color: var(--m-ink);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.form-kana {
+  color: #6f6a62;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.form-pos {
+  display: inline-flex;
+  align-items: center;
+  justify-self: end;
+  gap: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #fffdf8;
+  box-shadow: inset 0 0 0 1px #e6d9c8;
+  color: #9a9084;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.form-pos .scale {
+  top: 0;
 }
 
 .write.as-text {
