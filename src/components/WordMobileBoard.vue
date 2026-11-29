@@ -921,19 +921,7 @@ function showExpandedForms(word: Word) {
                 </span>
               </div>
             </div>
-            <p v-if="showChinese" class="cn">
-              {{ word.cn }}
-              <button
-                v-if="showExplain(word)"
-                type="button"
-                class="explain"
-                :class="{ 'is-front': maskOn && isRevealed(word) }"
-                aria-label="单词说明"
-                @click.stop="explained = word"
-              >
-                释
-              </button>
-            </p>
+            <p v-if="showChinese" class="cn">{{ word.cn }}</p>
             <p v-else class="cn is-hidden">中文已隐藏</p>
             <p v-if="showChinese && visibleDescribe(word.describe)" class="describe">
               {{ visibleDescribe(word.describe) }}
