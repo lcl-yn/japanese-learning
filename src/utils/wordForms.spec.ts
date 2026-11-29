@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Word } from '@/types/word'
-import { wordFormLines } from './wordForms'
+import { hasExtraWordForms, wordFormLines } from './wordForms'
 
 function base(partial: Partial<Word> = {}): Word {
   return {
@@ -39,5 +39,16 @@ describe('wordFormLines', () => {
       { jp: 'やすみ', jp_write: '休み', part_of_speech: '连用形' },
       { jp: 'やすみます', jp_write: '休みます', part_of_speech: '动1' },
     ])
+  })
+})
+
+describe('hasExtraWordForms', () => {
+  it('detects whether renyou or masu form exists', () => {
+    expect(hasExtraWordForms(base())).toBe(false)
+    expect(
+      hasExtraWordForms(
+        base({ renyou_form: { jp: 'やすみ', jp_write: '休み', part_of_speech: '连用形' } }),
+      ),
+    ).toBe(true)
   })
 })

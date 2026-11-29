@@ -20,3 +20,8 @@ export function wordFormLines(word: Word): WordFormLine[] {
   if (word.verb_form) lines.push({ ...word.verb_form })
   return lines
 }
+
+/** 是否有连用形或ます形，决定要不要出「形」。 */
+export function hasExtraWordForms(word: Word): boolean {
+  return word.renyou_form != null || word.verb_form != null
+}
