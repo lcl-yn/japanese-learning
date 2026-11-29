@@ -831,73 +831,46 @@ function showExpandedForms(word: Word) {
     <article v-for="word in shownWords" :key="wordKey(word)" class="card">
       <div class="card-top">
         <template v-if="promptIsChinese">
-          <div v-if="showChinese" class="write-with-chip">
-            <p class="write as-text">
-              {{ word.cn }}
-              <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
-              <button
-                v-if="showExplain(word)"
-                type="button"
-                class="explain"
-                aria-label="单词说明"
-                @click.stop="explained = word"
-              >
-                释
-              </button>
-            </p>
+          <p v-if="showChinese" class="write as-text">
+            {{ word.cn }}
+            <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
             <button
-              v-if="showFormChip(word)"
+              v-if="showExplain(word)"
               type="button"
-              class="explain form-chip"
-              :class="{ 'is-on': isFormExpanded(word) }"
-              :aria-pressed="isFormExpanded(word)"
-              aria-label="展开或收起动词形态"
-              @click.stop="toggleFormExpand(word)"
+              class="explain"
+              aria-label="单词说明"
+              @click.stop="explained = word"
             >
-              形
+              释
             </button>
-          </div>
+          </p>
           <p v-else class="write as-text is-hidden">中文已隐藏</p>
         </template>
         <template v-else>
-          <div v-if="showJpWrite && word.jp_write.trim()" class="write-with-chip">
-            <button
-              type="button"
-              class="write"
-              :aria-label="`放大${word.jp_write}`"
-              @click="zoomedWrite = word.jp_write"
-            >
-              {{ word.jp_write }}
-            </button>
-            <button
-              v-if="showFormChip(word)"
-              type="button"
-              class="explain form-chip"
-              :class="{ 'is-on': isFormExpanded(word) }"
-              :aria-pressed="isFormExpanded(word)"
-              aria-label="展开或收起动词形态"
-              @click.stop="toggleFormExpand(word)"
-            >
-              形
-            </button>
-          </div>
-          <div v-else-if="showJpWrite" class="write-with-chip">
-            <p class="write as-text">{{ word.jp_write }}</p>
-            <button
-              v-if="showFormChip(word)"
-              type="button"
-              class="explain form-chip"
-              :class="{ 'is-on': isFormExpanded(word) }"
-              :aria-pressed="isFormExpanded(word)"
-              aria-label="展开或收起动词形态"
-              @click.stop="toggleFormExpand(word)"
-            >
-              形
-            </button>
-          </div>
+          <button
+            v-if="showJpWrite && word.jp_write.trim()"
+            type="button"
+            class="write"
+            :aria-label="`放大${word.jp_write}`"
+            @click="zoomedWrite = word.jp_write"
+          >
+            {{ word.jp_write }}
+          </button>
+          <p v-else-if="showJpWrite" class="write as-text">{{ word.jp_write }}</p>
           <p v-else class="write as-text is-hidden">书写已隐藏</p>
         </template>
         <div class="card-tools">
+          <button
+            v-if="showFormChip(word)"
+            type="button"
+            class="explain form-chip"
+            :class="{ 'is-on': isFormExpanded(word) }"
+            :aria-pressed="isFormExpanded(word)"
+            aria-label="展开或收起动词形态"
+            @click.stop="toggleFormExpand(word)"
+          >
+            形
+          </button>
           <button
             v-if="maskOn"
             type="button"
@@ -969,41 +942,16 @@ function showExpandedForms(word: Word) {
           </p>
           <p v-else class="kana is-hidden">假名已隐藏</p>
           <template v-if="promptIsChinese">
-            <div v-if="showJpWrite && word.jp_write.trim()" class="write-with-chip in-answer">
-              <button
-                type="button"
-                class="write in-answer"
-                :aria-label="`放大${word.jp_write}`"
-                @click="zoomedWrite = word.jp_write"
-              >
-                {{ word.jp_write }}
-              </button>
-              <button
-                v-if="showFormChip(word)"
-                type="button"
-                class="explain form-chip"
-                :class="{ 'is-on': isFormExpanded(word), 'is-front': maskOn && isRevealed(word) }"
-                :aria-pressed="isFormExpanded(word)"
-                aria-label="展开或收起动词形态"
-                @click.stop="toggleFormExpand(word)"
-              >
-                形
-              </button>
-            </div>
-            <div v-else-if="showJpWrite" class="write-with-chip in-answer">
-              <p class="write in-answer as-text">{{ word.jp_write }}</p>
-              <button
-                v-if="showFormChip(word)"
-                type="button"
-                class="explain form-chip"
-                :class="{ 'is-on': isFormExpanded(word), 'is-front': maskOn && isRevealed(word) }"
-                :aria-pressed="isFormExpanded(word)"
-                aria-label="展开或收起动词形态"
-                @click.stop="toggleFormExpand(word)"
-              >
-                形
-              </button>
-            </div>
+            <button
+              v-if="showJpWrite && word.jp_write.trim()"
+              type="button"
+              class="write in-answer"
+              :aria-label="`放大${word.jp_write}`"
+              @click="zoomedWrite = word.jp_write"
+            >
+              {{ word.jp_write }}
+            </button>
+            <p v-else-if="showJpWrite" class="write in-answer as-text">{{ word.jp_write }}</p>
             <p v-else class="write in-answer as-text is-hidden">书写已隐藏</p>
           </template>
           <template v-else>
@@ -1586,18 +1534,6 @@ function showExpandedForms(word: Word) {
   gap: 12px;
 }
 
-.write-with-chip {
-  display: flex;
-  flex: 1;
-  align-items: flex-start;
-  gap: 6px;
-  min-width: 0;
-}
-
-.write-with-chip.in-answer {
-  margin-top: 6px;
-}
-
 .write {
   flex: 1;
   margin: 0;
@@ -1674,8 +1610,7 @@ function showExpandedForms(word: Word) {
   font-size: 22px;
 }
 
-.kana + .write.in-answer,
-.kana + .write-with-chip.in-answer {
+.kana + .write.in-answer {
   margin-top: 6px;
 }
 
