@@ -47,7 +47,7 @@ Vue 3 + TypeScript + Vite + Pinia + Vue Router + Element Plus + Vitest。`/` 进
 
 ## 练习
 
-- `cn2jp` 看中文写日语：题干是中文。`describe` 去空白后有内容时，下一行显示「单词说明：」。作答格是假名和手写，分别对 `jp`、`jp_write`。两者相同且假名答对、手写留空时，手写也算对。
+- `cn2jp` 看中文写日语：题干是中文。`describe` 去空白后有内容时，下一行直接显示说明正文。作答格是假名和手写，分别对 `jp`、`jp_write`。两者相同且假名答对、手写留空时，手写也算对。
 - `jp2cn` 看日语写中文：题干用 `japanesePrompt`（`src/utils/wordDisplay.ts`）。手写与假名不同时显示 `手写(假名)`；手写为空或与假名相同则只显示假名。作答格只有中文，对 `cn`。
 - 判分在 `src/utils/answerCheck.ts`。错题计数在 `localStorage` 的 `wordErrorCounts`，抽词用 `src/utils/weightedRandom.ts`，错得越多越容易被抽到。练习页和单词本考试里的「清除错题统计」确认后把次数清成 0，当前这套题不变，下次抽词按相同机会抽取。课文和语法只记下当前课，不重新抽题。直接打开练习地址时，抽出的题若不是这一课，按这一课重新抽；同一课来回切换则保留作答。
 
