@@ -227,7 +227,7 @@
         "cn": "佐藤",
         "jp": "さとう",
         "jp_write": "佐藤",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -235,7 +235,7 @@
         "cn": "北京",
         "jp": "ペキン",
         "jp_write": "北京",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -243,7 +243,7 @@
         "cn": "美国",
         "jp": "アメリカ",
         "jp_write": "アメリカ",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -251,7 +251,7 @@
         "cn": "韩国",
         "jp": "かんこく",
         "jp_write": "韓国",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": "⓪"
     },
@@ -259,7 +259,7 @@
         "cn": "法国",
         "jp": "フランス",
         "jp_write": "フランス",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -267,7 +267,7 @@
         "cn": "广岛",
         "jp": "ひろしま",
         "jp_write": "広島",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": "⓪"
     },
@@ -275,7 +275,7 @@
         "cn": "京都",
         "jp": "きょうと",
         "jp_write": "京都",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": "①"
     },
@@ -283,7 +283,7 @@
         "cn": "北海道",
         "jp": "ほっかいどう",
         "jp_write": "北海道",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": "③"
     },
@@ -291,7 +291,7 @@
         "cn": "箱根",
         "jp": "はこね",
         "jp_write": "箱根",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -299,7 +299,7 @@
         "cn": "银座",
         "jp": "ぎんざ",
         "jp_write": "銀座",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": "⓪"
     },
@@ -307,7 +307,7 @@
         "cn": "涩谷",
         "jp": "しぶや",
         "jp_write": "渋谷",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -315,7 +315,7 @@
         "cn": "新宿",
         "jp": "しんじゅく",
         "jp_write": "新宿",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
