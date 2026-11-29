@@ -132,7 +132,7 @@ function speechOf(word: Word) {
               <span>{{ row.word.cn }}</span>
               <span v-if="speechOf(row.word)" class="cn-speech"> [{{ speechOf(row.word) }}]</span>
             </div>
-            <div v-if="describeOf(row.word)" class="cn-describe">单词说明：{{ describeOf(row.word) }}</div>
+            <div v-if="describeOf(row.word)" class="cn-describe">{{ describeOf(row.word) }}</div>
           </div>
           <span v-else class="hidden-text">***隐藏***</span>
         </template>
