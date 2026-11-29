@@ -69,6 +69,7 @@ describe('persistWordAppend', () => {
         jp_write: '大学生',
         describe: '',
         part_of_speech: '名',
+        scale: '',
       },
     ])
   })
@@ -120,6 +121,7 @@ describe('persistWordAppend', () => {
         jp_write: '大学生',
         describe: '',
         part_of_speech: '名',
+        scale: '',
         extra: 1,
       },
       { cn: '老师' },
