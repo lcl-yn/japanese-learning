@@ -204,4 +204,97 @@ describe('loadAllWords', () => {
     expect(result.words.map((word) => word.lesson)).toEqual([1, 101])
     expect(result.words[1]).toMatchObject({ cn: '玄关', unit: 1, bookId: 'beginner-upper' })
   })
+
+  it('passes through renyou_form and verb_form when present, omits them when absent', async () => {
+    const manifest: WordsManifest = {
+      books: [
+        {
+          code: 'beginner-upper',
+          name: '初级上册',
+          level: 'beginner',
+          volume: 'upper',
+          units: [
+            {
+              unit: 2,
+              name: '第2单元',
+              lessons: [{ id: 5, lesson: 5, name: '第5课', file: 'beginner-upper/lesson-05.json' }],
+            },
+          ],
+        },
+      ],
+    }
+    const lesson5 = [
+      {
+        cn: '休息',
+        jp: 'やすむ',
+        jp_write: '休む',
+        describe: '一类动词,自他动词',
+        part_of_speech: '辞书形',
+        scale: '③',
+        renyou_form: {
+          jp: 'やすみ',
+          jp_write: '休み',
+          part_of_speech: '连用形',
+        },
+        verb_form: {
+          jp: 'やすみます',
+          jp_write: '休みます',
+          part_of_speech: '动1',
+        },
+      },
+      {
+        cn: '现在',
+        jp: 'いま',
+        jp_write: '今',
+        describe: '',
+        part_of_speech: '名',
+        scale: '①',
+      },
+    ]
+
+    vi.mocked(fetch).mockImplementation(async (input) => {
+      const url = requestUrl(input)
+      if (url.endsWith('manifest.json')) return Response.json(manifest)
+      if (url.endsWith('lesson-05.json')) return Response.json(lesson5)
+      throw new Error(`unexpected url ${url}`)
+    })
+
+    const result = await loadAllWords('/data/words')
+    expect(result.words[0]).toEqual({
+      cn: '休息',
+      jp: 'やすむ',
+      jp_write: '休む',
+      describe: '一类动词,自他动词',
+      part_of_speech: '辞书形',
+      scale: '③',
+      renyou_form: {
+        jp: 'やすみ',
+        jp_write: '休み',
+        part_of_speech: '连用形',
+      },
+      verb_form: {
+        jp: 'やすみます',
+        jp_write: '休みます',
+        part_of_speech: '动1',
+      },
+      bookId: 'beginner-upper',
+      unit: 2,
+      lesson: 5,
+      fileIndex: 0,
+    })
+    expect(result.words[1]).toEqual({
+      cn: '现在',
+      jp: 'いま',
+      jp_write: '今',
+      describe: '',
+      part_of_speech: '名',
+      scale: '①',
+      bookId: 'beginner-upper',
+      unit: 2,
+      lesson: 5,
+      fileIndex: 1,
+    })
+    expect(result.words[1]).not.toHaveProperty('renyou_form')
+    expect(result.words[1]).not.toHaveProperty('verb_form')
+  })
 })
