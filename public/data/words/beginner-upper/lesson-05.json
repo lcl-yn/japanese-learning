@@ -432,14 +432,6 @@
         "scale": "⓪"
     },
     {
-        "cn": "休息",
-        "jp": "やすみ",
-        "jp_write": "休み",
-        "describe": "",
-        "part_of_speech": "名",
-        "scale": "③"
-    },
-    {
         "cn": "出差",
         "jp": "しゅっちょう",
         "jp_write": "出張",
@@ -504,60 +496,130 @@
         "scale": "①"
     },
     {
-        "cn": "休息(动词)",
-        "jp": "やすみます",
-        "jp_write": "休みます",
+        "cn": "休息",
+        "jp": "やすむ",
+        "jp_write": "休む",
         "describe": "一类动词,自他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "③",
+        "renyou_form": {
+            "jp": "やすみ",
+            "jp_write": "休み",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "やすみます",
+            "jp_write": "休みます",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "干活,工作",
-        "jp": "はたらきます",
-        "jp_write": "働きます",
+        "jp": "はたらく",
+        "jp_write": "働く",
         "describe": "一类动词,自动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "はたらき",
+            "jp_write": "働き",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "はたらきます",
+            "jp_write": "働きます",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "开始",
-        "jp": "はじまります",
-        "jp_write": "始まります",
+        "jp": "はじまる",
+        "jp_write": "始まる",
         "describe": "一类动词,自动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "はじまり",
+            "jp_write": "始まり",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "はじまります",
+            "jp_write": "始まります",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "结束",
-        "jp": "おわります",
-        "jp_write": "終わります",
+        "jp": "おわる",
+        "jp_write": "終わる",
         "describe": "一类动词,自他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "おわり",
+            "jp_write": "終わり",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "おわります",
+            "jp_write": "終わります",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "起床",
-        "jp": "おきます",
-        "jp_write": "起きます",
+        "jp": "おきる",
+        "jp_write": "起きる",
         "describe": "二类动词,自动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "おき",
+            "jp_write": "起き",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "おきます",
+            "jp_write": "起きます",
+            "part_of_speech": "动2"
+        }
     },
     {
         "cn": "睡觉",
-        "jp": "ねます",
-        "jp_write": "寝ます",
+        "jp": "ねる",
+        "jp_write": "寝る",
         "describe": "二类动词,自动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "ね",
+            "jp_write": "寝",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "ねます",
+            "jp_write": "寝ます",
+            "part_of_speech": "动2"
+        }
     },
     {
         "cn": "学习",
-        "jp": "べんきょうします",
-        "jp_write": "勉強します",
+        "jp": "べんきょうする",
+        "jp_write": "勉強する",
         "describe": "三类动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "べんきょうし",
+            "jp_write": "勉強し",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "べんきょうします",
+            "jp_write": "勉強します",
+            "part_of_speech": "动3"
+        }
     },
     {
         "cn": "经常,总是",
