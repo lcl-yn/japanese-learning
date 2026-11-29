@@ -477,9 +477,9 @@ function toggleFormExpand(word: Word) {
   expandedFormKeys.value = [...expandedFormKeys.value, key]
 }
 
-/** 完整卡片或点了「形」：答案区用书写[假名]词性列出各形态。 */
+/** 有附加形态，且完整卡片开着或点了「形」：答案区用书写[假名]词性列出各形态。 */
 function showExpandedForms(word: Word) {
-  return fullCard.value || isFormExpanded(word)
+  return hasExtraWordForms(word) && (fullCard.value || isFormExpanded(word))
 }
 </script>
 
@@ -867,13 +867,7 @@ function showExpandedForms(word: Word) {
               :aria-label="`放大${word.jp_write}`"
               @click="zoomedWrite = word.jp_write"
             >
-              <span>{{ word.jp_write }}</span>
-              <span
-                v-if="hasExtraWordForms(word) && speechOf(word)"
-                class="speech"
-              >
-                [{{ speechOf(word) }}]
-              </span>
+              {{ word.jp_write }}
             </button>
             <button
               v-if="showFormChip(word)"
@@ -888,15 +882,7 @@ function showExpandedForms(word: Word) {
             </button>
           </div>
           <div v-else-if="showJpWrite" class="write-with-chip">
-            <p class="write as-text">
-              <span>{{ word.jp_write }}</span>
-              <span
-                v-if="hasExtraWordForms(word) && speechOf(word)"
-                class="speech"
-              >
-                [{{ speechOf(word) }}]
-              </span>
-            </p>
+            <p class="write as-text">{{ word.jp_write }}</p>
             <button
               v-if="showFormChip(word)"
               type="button"
@@ -959,7 +945,6 @@ function showExpandedForms(word: Word) {
             </div>
             <p v-if="showChinese" class="cn">
               {{ word.cn }}
-              <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
               <button
                 v-if="showExplain(word)"
                 type="button"
@@ -990,13 +975,7 @@ function showExpandedForms(word: Word) {
                 :aria-label="`放大${word.jp_write}`"
                 @click="zoomedWrite = word.jp_write"
               >
-                <span>{{ word.jp_write }}</span>
-                <span
-                  v-if="hasExtraWordForms(word) && speechOf(word)"
-                  class="speech"
-                >
-                  [{{ speechOf(word) }}]
-                </span>
+                {{ word.jp_write }}
               </button>
               <button
                 v-if="showFormChip(word)"
@@ -1011,15 +990,7 @@ function showExpandedForms(word: Word) {
               </button>
             </div>
             <div v-else-if="showJpWrite" class="write-with-chip in-answer">
-              <p class="write in-answer as-text">
-                <span>{{ word.jp_write }}</span>
-                <span
-                  v-if="hasExtraWordForms(word) && speechOf(word)"
-                  class="speech"
-                >
-                  [{{ speechOf(word) }}]
-                </span>
-              </p>
+              <p class="write in-answer as-text">{{ word.jp_write }}</p>
               <button
                 v-if="showFormChip(word)"
                 type="button"
