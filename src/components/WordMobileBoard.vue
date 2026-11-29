@@ -1612,23 +1612,22 @@ function showExpandedForms(word: Word) {
 }
 
 .form-detail {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr) auto;
+  column-gap: 12px;
+  row-gap: 8px;
+  align-items: baseline;
   margin: 0 0 10px;
   padding: 10px 12px;
   border-radius: 12px;
   background: #f7f3ec;
-}
-
-.form-detail-line {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.25fr) auto;
-  align-items: baseline;
-  column-gap: 12px;
-  margin: 0;
   font-size: 15px;
   line-height: 1.4;
+}
+
+/* 子项并入父级网格，三列跨行对齐。 */
+.form-detail-line {
+  display: contents;
 }
 
 .form-write {
