@@ -835,15 +835,6 @@ function showExpandedForms(word: Word) {
             <p v-if="showChinese" class="write as-text">
               {{ word.cn }}
               <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
-              <button
-                v-if="showExplain(word)"
-                type="button"
-                class="explain"
-                aria-label="单词说明"
-                @click.stop="explained = word"
-              >
-                释
-              </button>
             </p>
             <p v-else class="write as-text is-hidden">中文已隐藏</p>
           </template>
@@ -860,17 +851,28 @@ function showExpandedForms(word: Word) {
             <p v-else-if="showJpWrite" class="write as-text">{{ word.jp_write }}</p>
             <p v-else class="write as-text is-hidden">书写已隐藏</p>
           </template>
-          <button
-            v-if="showFormChip(word)"
-            type="button"
-            class="explain form-chip"
-            :class="{ 'is-on': isFormExpanded(word) }"
-            :aria-pressed="isFormExpanded(word)"
-            aria-label="展开或收起动词形态"
-            @click.stop="toggleFormExpand(word)"
-          >
-            形
-          </button>
+          <div v-if="showExplain(word) || showFormChip(word)" class="card-chips">
+            <button
+              v-if="showExplain(word)"
+              type="button"
+              class="explain"
+              aria-label="单词说明"
+              @click.stop="explained = word"
+            >
+              释
+            </button>
+            <button
+              v-if="showFormChip(word)"
+              type="button"
+              class="explain form-chip"
+              :class="{ 'is-on': isFormExpanded(word) }"
+              :aria-pressed="isFormExpanded(word)"
+              aria-label="展开或收起动词形态"
+              @click.stop="toggleFormExpand(word)"
+            >
+              形
+            </button>
+          </div>
         </div>
         <div class="card-tools">
           <button
@@ -1549,9 +1551,15 @@ function showExpandedForms(word: Word) {
   min-width: 0;
 }
 
-.card-heading .form-chip {
+.card-chips {
+  display: inline-flex;
   flex: none;
-  margin-top: 2px;
+  align-items: center;
+  gap: 6px;
+}
+
+.card-chips .explain {
+  margin-left: 0;
 }
 
 .write {
