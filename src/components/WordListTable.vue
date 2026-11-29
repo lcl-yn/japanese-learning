@@ -5,6 +5,7 @@ import { useWordsStore } from '@/stores/words'
 import type { Word } from '@/types/word'
 import { speakJapanese } from '@/utils/speech'
 import { visibleDescribe } from '@/utils/wordDisplay'
+import { wordFormLines } from '@/utils/wordForms'
 
 const props = withDefaults(
   defineProps<{
@@ -141,7 +142,13 @@ function speechOf(word: Word) {
         <template #default="{ row }">
           <div v-if="showJpWrite" class="jp-write-cell">
             <span class="jp-write" :class="{ 'hidden-text': isWriteHidden(row.order) }">
-              {{ isWriteHidden(row.order) ? '***隐藏***' : row.word.jp_write }}
+              <template v-if="isWriteHidden(row.order)">***隐藏***</template>
+              <template v-else>
+                <div v-for="(line, index) in wordFormLines(row.word)" :key="`w-${index}`" class="form-line">
+                  <span>{{ line.jp_write }}</span>
+                  <span v-if="line.part_of_speech.trim()" class="cn-speech"> [{{ line.part_of_speech.trim() }}]</span>
+                </div>
+              </template>
             </span>
             <div class="jp-actions">
               <el-button
@@ -165,7 +172,13 @@ function speechOf(word: Word) {
         <template #default="{ row }">
           <div v-if="showJapanese" class="jp-cell">
             <span class="jp-text" :class="{ 'hidden-text': isRowHidden(row.order) }">
-              {{ isRowHidden(row.order) ? '***隐藏***' : row.word.jp }}
+              <template v-if="isRowHidden(row.order)">***隐藏***</template>
+              <template v-else>
+                <div v-for="(line, index) in wordFormLines(row.word)" :key="`j-${index}`" class="form-line">
+                  <span>{{ line.jp }}</span>
+                  <span v-if="line.part_of_speech.trim()" class="cn-speech"> [{{ line.part_of_speech.trim() }}]</span>
+                </div>
+              </template>
             </span>
             <div class="jp-actions">
               <el-button size="small" @click="onSpeak(row.word)">朗读</el-button>
@@ -271,6 +284,10 @@ function speechOf(word: Word) {
   padding-right: 10px;
   text-align: left;
   font-weight: bold;
+}
+
+.form-line {
+  line-height: 1.45;
 }
 
 .jp-actions {
