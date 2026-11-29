@@ -3,6 +3,7 @@ import { computed, ref, watch } from 'vue'
 import { ZoomIn } from '@element-plus/icons-vue'
 import { useWordsStore } from '@/stores/words'
 import type { Word } from '@/types/word'
+import { isColumnCellVisible } from '@/utils/columnCellVisible'
 import { speakJapanese } from '@/utils/speech'
 import { visibleDescribe } from '@/utils/wordDisplay'
 import { hasExtraWordForms, wordFormLines } from '@/utils/wordForms'
@@ -35,6 +36,8 @@ const currentPage = ref(1)
 const pageSize = ref(10)
 const hiddenKey = ref<string[]>([])
 const hiddenWriteKey = ref<string[]>([])
+const revealedKey = ref<string[]>([])
+const revealedWriteKey = ref<string[]>([])
 
 const sourceWords = computed(() => props.words ?? wordsStore.filteredWords)
 
@@ -64,30 +67,72 @@ function rowKey(order: number) {
   return `${listScope.value}:${order}`
 }
 
-function isRowHidden(order: number) {
-  return props.rowHide && hiddenKey.value.includes(rowKey(order))
+function inHiddenKey(order: number) {
+  return hiddenKey.value.includes(rowKey(order))
 }
 
-function isWriteHidden(order: number) {
-  return props.rowHide && hiddenWriteKey.value.includes(rowKey(order))
+function inHiddenWriteKey(order: number) {
+  return hiddenWriteKey.value.includes(rowKey(order))
+}
+
+function inRevealedKey(order: number) {
+  return revealedKey.value.includes(rowKey(order))
+}
+
+function inRevealedWriteKey(order: number) {
+  return revealedWriteKey.value.includes(rowKey(order))
+}
+
+function isJpCellVisible(order: number) {
+  return isColumnCellVisible(
+    props.showJapanese,
+    props.rowHide,
+    inHiddenKey(order),
+    inRevealedKey(order),
+  )
+}
+
+function isWriteCellVisible(order: number) {
+  return isColumnCellVisible(
+    props.showJpWrite,
+    props.rowHide,
+    inHiddenWriteKey(order),
+    inRevealedWriteKey(order),
+  )
 }
 
 function toggleHide(order: number) {
   const key = rowKey(order)
-  if (isRowHidden(order)) {
-    hiddenKey.value = hiddenKey.value.filter((item) => item !== key)
+  if (props.showJapanese) {
+    if (inHiddenKey(order)) {
+      hiddenKey.value = hiddenKey.value.filter((item) => item !== key)
+      return
+    }
+    hiddenKey.value = [...hiddenKey.value, key]
     return
   }
-  hiddenKey.value = [...hiddenKey.value, key]
+  if (inRevealedKey(order)) {
+    revealedKey.value = revealedKey.value.filter((item) => item !== key)
+    return
+  }
+  revealedKey.value = [...revealedKey.value, key]
 }
 
 function toggleWriteHide(order: number) {
   const key = rowKey(order)
-  if (isWriteHidden(order)) {
-    hiddenWriteKey.value = hiddenWriteKey.value.filter((item) => item !== key)
+  if (props.showJpWrite) {
+    if (inHiddenWriteKey(order)) {
+      hiddenWriteKey.value = hiddenWriteKey.value.filter((item) => item !== key)
+      return
+    }
+    hiddenWriteKey.value = [...hiddenWriteKey.value, key]
     return
   }
-  hiddenWriteKey.value = [...hiddenWriteKey.value, key]
+  if (inRevealedWriteKey(order)) {
+    revealedWriteKey.value = revealedWriteKey.value.filter((item) => item !== key)
+    return
+  }
+  revealedWriteKey.value = [...revealedWriteKey.value, key]
 }
 
 /** 朗读这一条的日文书写。 */
@@ -96,7 +141,7 @@ function onSpeak(word: Word) {
 }
 
 function canZoomWrite(word: Word, order: number) {
-  return word.jp_write.trim() !== '' && !isWriteHidden(order)
+  return word.jp_write.trim() !== '' && isWriteCellVisible(order)
 }
 
 const zoomedWrite = ref('')
@@ -140,9 +185,9 @@ function speechOf(word: Word) {
 
       <el-table-column label="日文书写" min-width="180" align="center">
         <template #default="{ row }">
-          <div v-if="showJpWrite" class="jp-write-cell">
-            <span class="jp-write" :class="{ 'hidden-text': isWriteHidden(row.order) }">
-              <template v-if="isWriteHidden(row.order)">***隐藏***</template>
+          <div v-if="rowHide || showJpWrite" class="jp-write-cell">
+            <span class="jp-write" :class="{ 'hidden-text': !isWriteCellVisible(row.order) }">
+              <template v-if="!isWriteCellVisible(row.order)">***隐藏***</template>
               <template v-else>
                 <div v-for="(line, index) in wordFormLines(row.word)" :key="`w-${index}`" class="form-line">
                   <span>{{ line.jp_write }}</span>
@@ -165,7 +210,7 @@ function speechOf(word: Word) {
                 <el-icon :size="14"><ZoomIn /></el-icon>
               </el-button>
               <el-button v-if="rowHide" size="small" @click="toggleWriteHide(row.order)">
-                {{ isWriteHidden(row.order) ? '显示' : '隐藏' }}
+                {{ isWriteCellVisible(row.order) ? '隐藏' : '显示' }}
               </el-button>
             </div>
           </div>
@@ -175,9 +220,9 @@ function speechOf(word: Word) {
 
       <el-table-column label="读音（假名）" min-width="240" align="center">
         <template #default="{ row }">
-          <div v-if="showJapanese" class="jp-cell">
-            <span class="jp-text" :class="{ 'hidden-text': isRowHidden(row.order) }">
-              <template v-if="isRowHidden(row.order)">***隐藏***</template>
+          <div v-if="rowHide || showJapanese" class="jp-cell">
+            <span class="jp-text" :class="{ 'hidden-text': !isJpCellVisible(row.order) }">
+              <template v-if="!isJpCellVisible(row.order)">***隐藏***</template>
               <template v-else>
                 <div v-for="(line, index) in wordFormLines(row.word)" :key="`j-${index}`" class="form-line">
                   <span>{{ line.jp }}</span>
@@ -193,7 +238,7 @@ function speechOf(word: Word) {
             <div class="jp-actions">
               <el-button size="small" @click="onSpeak(row.word)">朗读</el-button>
               <el-button v-if="rowHide" size="small" @click="toggleHide(row.order)">
-                {{ isRowHidden(row.order) ? '显示' : '隐藏' }}
+                {{ isJpCellVisible(row.order) ? '隐藏' : '显示' }}
               </el-button>
             </div>
           </div>
