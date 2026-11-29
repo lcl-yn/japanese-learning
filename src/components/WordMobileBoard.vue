@@ -830,36 +830,36 @@ function showExpandedForms(word: Word) {
     <div class="cards" :class="{ 'is-grid': layout === 'grid' }">
     <article v-for="word in shownWords" :key="wordKey(word)" class="card">
       <div class="card-top">
-        <template v-if="promptIsChinese">
-          <p v-if="showChinese" class="write as-text">
-            {{ word.cn }}
-            <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
+        <div class="card-heading">
+          <template v-if="promptIsChinese">
+            <p v-if="showChinese" class="write as-text">
+              {{ word.cn }}
+              <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
+              <button
+                v-if="showExplain(word)"
+                type="button"
+                class="explain"
+                aria-label="单词说明"
+                @click.stop="explained = word"
+              >
+                释
+              </button>
+            </p>
+            <p v-else class="write as-text is-hidden">中文已隐藏</p>
+          </template>
+          <template v-else>
             <button
-              v-if="showExplain(word)"
+              v-if="showJpWrite && word.jp_write.trim()"
               type="button"
-              class="explain"
-              aria-label="单词说明"
-              @click.stop="explained = word"
+              class="write"
+              :aria-label="`放大${word.jp_write}`"
+              @click="zoomedWrite = word.jp_write"
             >
-              释
+              {{ word.jp_write }}
             </button>
-          </p>
-          <p v-else class="write as-text is-hidden">中文已隐藏</p>
-        </template>
-        <template v-else>
-          <button
-            v-if="showJpWrite && word.jp_write.trim()"
-            type="button"
-            class="write"
-            :aria-label="`放大${word.jp_write}`"
-            @click="zoomedWrite = word.jp_write"
-          >
-            {{ word.jp_write }}
-          </button>
-          <p v-else-if="showJpWrite" class="write as-text">{{ word.jp_write }}</p>
-          <p v-else class="write as-text is-hidden">书写已隐藏</p>
-        </template>
-        <div class="card-tools">
+            <p v-else-if="showJpWrite" class="write as-text">{{ word.jp_write }}</p>
+            <p v-else class="write as-text is-hidden">书写已隐藏</p>
+          </template>
           <button
             v-if="showFormChip(word)"
             type="button"
@@ -871,6 +871,8 @@ function showExpandedForms(word: Word) {
           >
             形
           </button>
+        </div>
+        <div class="card-tools">
           <button
             v-if="maskOn"
             type="button"
@@ -1532,6 +1534,24 @@ function showExpandedForms(word: Word) {
   align-items: flex-start;
   justify-content: space-between;
   gap: 12px;
+}
+
+.card-heading {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.card-heading .write {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.card-heading .form-chip {
+  flex: none;
+  margin-top: 2px;
 }
 
 .write {
