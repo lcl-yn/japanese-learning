@@ -5,7 +5,7 @@ import { useWordsStore } from '@/stores/words'
 import type { Word } from '@/types/word'
 import { speakJapanese } from '@/utils/speech'
 import { visibleDescribe } from '@/utils/wordDisplay'
-import { wordFormLines } from '@/utils/wordForms'
+import { hasExtraWordForms, wordFormLines } from '@/utils/wordForms'
 
 const props = withDefaults(
   defineProps<{
@@ -146,7 +146,12 @@ function speechOf(word: Word) {
               <template v-else>
                 <div v-for="(line, index) in wordFormLines(row.word)" :key="`w-${index}`" class="form-line">
                   <span>{{ line.jp_write }}</span>
-                  <span v-if="line.part_of_speech.trim()" class="cn-speech"> [{{ line.part_of_speech.trim() }}]</span>
+                  <span
+                    v-if="hasExtraWordForms(row.word) && line.part_of_speech.trim()"
+                    class="cn-speech"
+                  >
+                    [{{ line.part_of_speech.trim() }}]
+                  </span>
                 </div>
               </template>
             </span>
@@ -176,7 +181,12 @@ function speechOf(word: Word) {
               <template v-else>
                 <div v-for="(line, index) in wordFormLines(row.word)" :key="`j-${index}`" class="form-line">
                   <span>{{ line.jp }}</span>
-                  <span v-if="line.part_of_speech.trim()" class="cn-speech"> [{{ line.part_of_speech.trim() }}]</span>
+                  <span
+                    v-if="hasExtraWordForms(row.word) && line.part_of_speech.trim()"
+                    class="cn-speech"
+                  >
+                    [{{ line.part_of_speech.trim() }}]
+                  </span>
                 </div>
               </template>
             </span>

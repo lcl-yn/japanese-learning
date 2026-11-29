@@ -858,7 +858,12 @@ function displayFormLines(word: Word) {
             >
               <div v-for="(line, index) in displayFormLines(word)" :key="`tw-${index}`" class="form-line">
                 <span>{{ line.jp_write }}</span>
-                <span v-if="line.part_of_speech.trim()" class="speech"> [{{ line.part_of_speech.trim() }}]</span>
+                <span
+                  v-if="hasExtraWordForms(word) && line.part_of_speech.trim()"
+                  class="speech"
+                >
+                  [{{ line.part_of_speech.trim() }}]
+                </span>
               </div>
             </button>
             <button
@@ -877,7 +882,12 @@ function displayFormLines(word: Word) {
             <p class="write as-text">
               <span v-for="(line, index) in displayFormLines(word)" :key="`tw2-${index}`" class="form-line">
                 <span>{{ line.jp_write }}</span>
-                <span v-if="line.part_of_speech.trim()" class="speech"> [{{ line.part_of_speech.trim() }}]</span>
+                <span
+                  v-if="hasExtraWordForms(word) && line.part_of_speech.trim()"
+                  class="speech"
+                >
+                  [{{ line.part_of_speech.trim() }}]
+                </span>
               </span>
             </p>
             <button
@@ -928,7 +938,12 @@ function displayFormLines(word: Word) {
           <div v-if="showJapanese" class="kana is-stack">
             <span v-for="(line, index) in displayFormLines(word)" :key="`tj-${index}`" class="form-line kana-form">
               <span>{{ line.jp }}</span>
-              <span v-if="line.part_of_speech.trim()" class="speech"> [{{ line.part_of_speech.trim() }}]</span>
+              <span
+                v-if="hasExtraWordForms(word) && line.part_of_speech.trim()"
+                class="speech"
+              >
+                [{{ line.part_of_speech.trim() }}]
+              </span>
               <span v-if="index === 0 && word.scale" class="scale">{{ word.scale }}</span>
             </span>
           </div>
@@ -943,7 +958,12 @@ function displayFormLines(word: Word) {
               >
                 <div v-for="(line, index) in displayFormLines(word)" :key="`aw-${index}`" class="form-line">
                   <span>{{ line.jp_write }}</span>
-                  <span v-if="line.part_of_speech.trim()" class="speech"> [{{ line.part_of_speech.trim() }}]</span>
+                  <span
+                    v-if="hasExtraWordForms(word) && line.part_of_speech.trim()"
+                    class="speech"
+                  >
+                    [{{ line.part_of_speech.trim() }}]
+                  </span>
                 </div>
               </button>
               <button
@@ -962,7 +982,12 @@ function displayFormLines(word: Word) {
               <p class="write in-answer as-text">
                 <span v-for="(line, index) in displayFormLines(word)" :key="`aw2-${index}`" class="form-line">
                   <span>{{ line.jp_write }}</span>
-                  <span v-if="line.part_of_speech.trim()" class="speech"> [{{ line.part_of_speech.trim() }}]</span>
+                  <span
+                    v-if="hasExtraWordForms(word) && line.part_of_speech.trim()"
+                    class="speech"
+                  >
+                    [{{ line.part_of_speech.trim() }}]
+                  </span>
                 </span>
               </p>
               <button
