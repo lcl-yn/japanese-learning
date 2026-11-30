@@ -77,7 +77,7 @@
 - 🔊 **全方位语音**：单词本、五十音图、底部朗读条均使用 `speechSynthesis`，优先日语引擎；底部朗读条支持循环复读与拖拽。
 - ✍️ **富文本编辑器**：课文与语法用 Tiptap 编辑，支持标题、字体字号、文字颜色、对齐、表格、引用、分割线、音频块，开发时可直接写回 JSON。
 - 📱 **响应式**：≤959px 切换手机布局，顶栏滚动收起、目录抽屉化、朗读条收成气泡。
-- 🔤 **桌面注音**：单词本和带词表的单元页，主词书写在假名可见时标上振假名。能按读音表唯一切开就一字一音，切不开就整段盖在汉字上。
+- 🔤 **桌面注音**：单词本和带词表的单元页有「显示注音」，默认关闭。打开后，主词书写在假名可见时标上振假名。能按读音表唯一切开就一字一音，切不开就整段盖在汉字上。
 - 🔍 **SEO 完善**：动态 `title`/`description`/`canonical`/`og`/`twitter` 标签，逐课生成可区分的简介。
 
 ---
@@ -297,7 +297,7 @@ interface UnitMeta {
 
 - 册 → 单元 → 课三级筛选 + 中文释义前缀搜索（按逗号/顿号/分号拆义项）。
 - 三个显隐开关：中文 / 日文 / 假名。
-- **桌面振假名**：假名列开着、且这一行没有隐藏假名时，主词书写上方显示注音。连用形、ます形和放大弹层不标；手机词表仍是纯书写。带词表的单元页共用这张表。
+- **桌面振假名**：工具栏「显示注音」默认关闭，打开后记在本机。假名列开着、且这一行没有隐藏假名时，主词书写上方才显示注音。连用形、ます形和放大弹层不标；手机词表仍是纯书写。带词表的单元页共用这张表和同一个开关。
 - **考试模式**：把当前列出的词开考，可返回词表。
 - **开发模式**：添加 / 修改单词对话框，写回 JSON。
 
@@ -442,7 +442,7 @@ src/stores/words.spec.ts
 src/services/{wordsLoader,grammarLoader,wordSave}.spec.ts
 src/utils/{answerCheck,cnSearch,examChoices,examQueue,examSound,
            grammarDocument,grammarOutline,kanaConfusion,lessonAudio,
-           quoteEnter,rubyAlign,seo,speech,unitPages,weightedRandom,
+           quoteEnter,rubyAlign,seo,speech,unitPages,weightedRandom,writeFurigana,
            wordAppend,wordDisplay}.spec.ts
 vite/wordSavePlugin.spec.ts
 ```

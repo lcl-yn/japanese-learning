@@ -12,6 +12,7 @@ import { parseWordAppendBody, parseWordUpdateBody } from '@/utils/wordAppend'
 import { matchesCnPrefix } from '@/utils/cnSearch'
 import { wordPages } from '@/utils/unitPages'
 import { loadVoices, preferredJapaneseVoice, type VoiceOption } from '@/utils/speech'
+import { readWriteFurigana, writeWriteFurigana } from '@/utils/writeFurigana'
 import { phoneLayout } from '@/utils/phoneLayout'
 import { WORDS_DESCRIPTION } from '@/utils/seo'
 
@@ -319,6 +320,12 @@ onUnmounted(() => {
 const showChinese = ref(true)
 const showJpWrite = ref(true)
 const showJapanese = ref(true)
+const showFurigana = ref(readWriteFurigana())
+
+function toggleFurigana() {
+  showFurigana.value = !showFurigana.value
+  writeWriteFurigana(showFurigana.value)
+}
 const voiceOptions = ref<VoiceOption[]>([])
 const selectedVoiceUri = ref('')
 const hasJapaneseVoice = ref(false)
@@ -443,6 +450,13 @@ onMounted(async () => {
             <el-switch v-model="showJapanese" aria-label="显示或隐藏假名" />
             <span>{{ showJapanese ? '显示假名' : '隐藏假名' }}</span>
           </span>
+          <el-button
+            :type="showFurigana ? 'primary' : 'default'"
+            :aria-pressed="showFurigana"
+            @click="toggleFurigana"
+          >
+            {{ showFurigana ? '关闭注音' : '显示注音' }}
+          </el-button>
         </template>
         <div v-if="!examMode" class="voice">
           <span>语音选择:</span>
@@ -475,6 +489,7 @@ onMounted(async () => {
       :show-chinese="showChinese"
       :show-jp-write="showJpWrite"
       :show-japanese="showJapanese"
+      :show-furigana="showFurigana"
       :voice-uri="selectedVoiceUri"
       :editable="canAddWord"
       @edit="openEditDialog"

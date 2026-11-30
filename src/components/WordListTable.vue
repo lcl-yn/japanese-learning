@@ -15,6 +15,8 @@ const props = withDefaults(
     showChinese: boolean
     showJpWrite: boolean
     showJapanese: boolean
+    /** 为 true 时，主词书写上方显示对照假名。 */
+    showFurigana?: boolean
     voiceUri?: string
     /** 传入时用这批词，不再跟练习当前课走。 */
     words?: Word[]
@@ -24,7 +26,7 @@ const props = withDefaults(
     /** 为 false 时不显示中文、书写、假名的行内隐藏，并直接列出原文。 */
     rowHide?: boolean
   }>(),
-  { voiceUri: '', scopeKey: '', editable: false, rowHide: true },
+  { voiceUri: '', scopeKey: '', editable: false, rowHide: true, showFurigana: false },
 )
 
 const emit = defineEmits<{
@@ -243,7 +245,7 @@ function rubyOf(line: WordFormLine) {
               <template v-if="!isWriteCellVisible(row.order)">***隐藏***</template>
               <template v-else>
                 <div v-for="(line, index) in wordFormLines(row.word)" :key="`w-${index}`" class="form-line">
-                  <template v-if="index === 0 && isJpCellVisible(row.order)">
+                  <template v-if="index === 0 && showFurigana && isJpCellVisible(row.order)">
                     <template v-for="(span, spanIndex) in rubyOf(line)" :key="`r-${spanIndex}`">
                       <ruby v-if="span.reading">{{ span.base }}<rt>{{ span.reading }}</rt></ruby>
                       <span v-else>{{ span.base }}</span>

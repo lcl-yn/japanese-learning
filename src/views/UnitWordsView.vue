@@ -4,6 +4,7 @@ import { useRoute } from 'vue-router'
 import WordListTable from '@/components/WordListTable.vue'
 import { useWordsStore } from '@/stores/words'
 import { loadVoices, preferredJapaneseVoice, type VoiceOption } from '@/utils/speech'
+import { readWriteFurigana, writeWriteFurigana } from '@/utils/writeFurigana'
 
 const props = defineProps<{
   lesson: number
@@ -24,6 +25,12 @@ const words = computed(() =>
 const showChinese = ref(true)
 const showJpWrite = ref(true)
 const showJapanese = ref(true)
+const showFurigana = ref(readWriteFurigana())
+
+function toggleFurigana() {
+  showFurigana.value = !showFurigana.value
+  writeWriteFurigana(showFurigana.value)
+}
 const voiceOptions = ref<VoiceOption[]>([])
 const selectedVoiceUri = ref('')
 const hasJapaneseVoice = ref(false)
@@ -55,6 +62,13 @@ onMounted(async () => {
           <el-switch v-model="showJapanese" aria-label="显示或隐藏假名" />
           <span>{{ showJapanese ? '显示假名' : '隐藏假名' }}</span>
         </span>
+        <el-button
+          :type="showFurigana ? 'primary' : 'default'"
+          :aria-pressed="showFurigana"
+          @click="toggleFurigana"
+        >
+          {{ showFurigana ? '关闭注音' : '显示注音' }}
+        </el-button>
       </div>
       <div class="voice">
         <span>语音选择:</span>
@@ -82,6 +96,7 @@ onMounted(async () => {
       :show-chinese="showChinese"
       :show-jp-write="showJpWrite"
       :show-japanese="showJapanese"
+      :show-furigana="showFurigana"
       :voice-uri="selectedVoiceUri"
     />
   </div>
