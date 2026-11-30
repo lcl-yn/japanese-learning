@@ -6,7 +6,9 @@ import type { Word } from '@/types/word'
 import { isColumnCellVisible } from '@/utils/columnCellVisible'
 import { speakJapanese } from '@/utils/speech'
 import { visibleDescribe } from '@/utils/wordDisplay'
-import { hasExtraWordForms, wordFormLines } from '@/utils/wordForms'
+import { kanjiReadings } from '@/data/kanjiReadings'
+import { alignRuby } from '@/utils/rubyAlign'
+import { hasExtraWordForms, wordFormLines, type WordFormLine } from '@/utils/wordForms'
 
 const props = withDefaults(
   defineProps<{
@@ -201,6 +203,11 @@ function describeOf(word: Word) {
 function speechOf(word: Word) {
   return word.part_of_speech.trim()
 }
+
+/** 主词书写上的注音。假名不可见时不调用。 */
+function rubyOf(line: WordFormLine) {
+  return alignRuby(line.jp_write, line.jp, kanjiReadings)
+}
 </script>
 
 <template>
@@ -236,7 +243,13 @@ function speechOf(word: Word) {
               <template v-if="!isWriteCellVisible(row.order)">***隐藏***</template>
               <template v-else>
                 <div v-for="(line, index) in wordFormLines(row.word)" :key="`w-${index}`" class="form-line">
-                  <span>{{ line.jp_write }}</span>
+                  <template v-if="index === 0 && isJpCellVisible(row.order)">
+                    <template v-for="(span, spanIndex) in rubyOf(line)" :key="`r-${spanIndex}`">
+                      <ruby v-if="span.reading">{{ span.base }}<rt>{{ span.reading }}</rt></ruby>
+                      <span v-else>{{ span.base }}</span>
+                    </template>
+                  </template>
+                  <span v-else>{{ line.jp_write }}</span>
                   <span
                     v-if="hasExtraWordForms(row.word) && line.part_of_speech.trim()"
                     class="cn-speech"
@@ -397,6 +410,22 @@ function speechOf(word: Word) {
 
 .form-line {
   line-height: 1.45;
+}
+
+.form-line ruby {
+  ruby-position: over;
+  font-weight: 700;
+}
+
+.form-line rt {
+  font-size: 0.62em;
+  font-weight: 500;
+  line-height: 1;
+  color: #909399;
+}
+
+.form-line:has(ruby) {
+  line-height: 2;
 }
 
 .jp-actions {

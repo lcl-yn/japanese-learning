@@ -23,3 +23,11 @@ Task 8: complete (commits 3c2c434..975a814, review clean; minor: no ja voice env
 Task 9: complete (commits 975a814..b15fb15, review clean)
 Final review: merge-ready (no Critical/Important)
 
+# desktop-furigana
+Branch: master
+Started: 2026-11-30
+Task 1: complete (uncommitted, rubyAlign 12/12, no commit per plan)
+Task 2: complete (uncommitted, 648 kanji, missing only 々)
+Task 3: complete (uncommitted, desktop ruby on main write line)
+Task 4: complete (uncommitted, map updated, vue-tsc ok, 190 tests, browser checked)
+
