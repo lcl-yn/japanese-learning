@@ -203,7 +203,7 @@
         "cn": "贝多芬",
         "jp": "ベートーベン",
         "jp_write": "ベートーベン",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -211,7 +211,7 @@
         "cn": "肖邦",
         "jp": "ショパン",
         "jp_write": "ショパン",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -219,7 +219,7 @@
         "cn": "故宫",
         "jp": "こきゅう",
         "jp_write": "故宮",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -227,7 +227,7 @@
         "cn": "欧洲",
         "jp": "ヨーロッパ",
         "jp_write": "ヨーロッパ",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -235,7 +235,7 @@
         "cn": "香港",
         "jp": "ホンコン",
         "jp_write": "香港",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": "①"
     },
@@ -243,7 +243,7 @@
         "cn": "瑞士",
         "jp": "スイス",
         "jp_write": "スイス",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     }

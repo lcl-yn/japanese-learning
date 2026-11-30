@@ -14,6 +14,7 @@ import {
   writeForgotKeys,
 } from '@/utils/forgotWords'
 import { visibleDescribe } from '@/utils/wordDisplay'
+import { hasExtraWordForms, wordFormLines } from '@/utils/wordForms'
 import KanaExam from '@/components/KanaExam.vue'
 
 /** 与单词本一致：不对应清单里的某一册。 */
@@ -33,6 +34,9 @@ const LAYOUT_STORAGE_KEY = 'wordBoardLayout'
 
 /** 遮住答案时中文是否占着日文书写的位置。没遮住时不生效。 */
 const MASK_ORDER_KEY = 'wordBoardMaskOrder'
+
+/** 手机词表是否直接叠出连用形和ます形。缺省为关，用「形」展开。 */
+const FULL_CARD_STORAGE_KEY = 'jl.word-board-full-card'
 
 type BoardLayout = 'list' | 'grid'
 
@@ -79,7 +83,9 @@ const forgotKeys = ref<string[]>(readForgotKeys())
 const missedWords = ref<Word[]>([])
 const examDone = ref(0)
 const layout = ref<BoardLayout>(readBoardLayout())
+const fullCard = ref(readFullCard())
 const revealed = ref<string[]>([])
+const expandedFormKeys = ref<string[]>([])
 const searchOpen = ref(false)
 const searchDraft = ref('')
 const filterOpen = ref(false)
@@ -95,6 +101,7 @@ const draftLessonId = ref(0)
 const draftShowChinese = ref(true)
 const draftShowJpWrite = ref(true)
 const draftShowJapanese = ref(true)
+const draftFullCard = ref(false)
 const draftVoiceUri = ref('')
 
 const shownWords = computed(() => props.words.slice(0, visibleCount.value))
@@ -152,6 +159,15 @@ function readMaskOrder(): boolean {
   }
 }
 
+/** 读是否直接显示完整形态卡片。缺省为关。 */
+function readFullCard(): boolean {
+  try {
+    return localStorage.getItem(FULL_CARD_STORAGE_KEY) === '1'
+  } catch {
+    return false
+  }
+}
+
 function closeZoom() {
   zoomedWrite.value = ''
 }
@@ -199,6 +215,7 @@ watch(
   () => {
     visibleCount.value = PAGE_SIZE
     revealed.value = []
+    expandedFormKeys.value = []
   },
 )
 
@@ -361,6 +378,7 @@ function openDrawer(mode: 'course' | 'filter') {
   draftShowChinese.value = props.showChinese
   draftShowJpWrite.value = props.showJpWrite
   draftShowJapanese.value = props.showJapanese
+  draftFullCard.value = fullCard.value
   draftVoiceUri.value = props.voiceUri
   filterOpen.value = true
 }
@@ -396,6 +414,7 @@ function resetDraft() {
   draftShowChinese.value = true
   draftShowJpWrite.value = true
   draftShowJapanese.value = true
+  draftFullCard.value = false
 }
 
 function confirmFilter() {
@@ -408,6 +427,13 @@ function confirmFilter() {
     showJapanese: draftShowJapanese.value,
     voiceUri: draftVoiceUri.value,
   })
+  fullCard.value = draftFullCard.value
+  try {
+    localStorage.setItem(FULL_CARD_STORAGE_KEY, fullCard.value ? '1' : '0')
+  } catch {
+    /* 这一次打开仍然按刚选的来。 */
+  }
+  if (fullCard.value) expandedFormKeys.value = []
   filterOpen.value = false
 }
 
@@ -432,6 +458,28 @@ function speechOf(word: Word) {
 /** 卡片两列不直接铺说明。有说明、并且中文还显示着，才在词性后放「释」。 */
 function showExplain(word: Word) {
   return layout.value === 'grid' && props.showChinese && visibleDescribe(word.describe) !== ''
+}
+
+function showFormChip(word: Word) {
+  return !fullCard.value && hasExtraWordForms(word)
+}
+
+function isFormExpanded(word: Word) {
+  return expandedFormKeys.value.includes(wordKey(word))
+}
+
+function toggleFormExpand(word: Word) {
+  const key = wordKey(word)
+  if (isFormExpanded(word)) {
+    expandedFormKeys.value = expandedFormKeys.value.filter((item) => item !== key)
+    return
+  }
+  expandedFormKeys.value = [...expandedFormKeys.value, key]
+}
+
+/** 有附加形态，且完整卡片开着或点了「形」：答案区用书写[假名]词性列出各形态。 */
+function showExpandedForms(word: Word) {
+  return hasExtraWordForms(word) && (fullCard.value || isFormExpanded(word))
 }
 </script>
 
@@ -782,10 +830,28 @@ function showExplain(word: Word) {
     <div class="cards" :class="{ 'is-grid': layout === 'grid' }">
     <article v-for="word in shownWords" :key="wordKey(word)" class="card">
       <div class="card-top">
-        <template v-if="promptIsChinese">
-          <p v-if="showChinese" class="write as-text">
-            {{ word.cn }}
-            <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
+        <div class="card-heading">
+          <template v-if="promptIsChinese">
+            <p v-if="showChinese" class="write as-text">
+              {{ word.cn }}
+              <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
+            </p>
+            <p v-else class="write as-text is-hidden">中文已隐藏</p>
+          </template>
+          <template v-else>
+            <button
+              v-if="showJpWrite && word.jp_write.trim()"
+              type="button"
+              class="write"
+              :aria-label="`放大${word.jp_write}`"
+              @click="zoomedWrite = word.jp_write"
+            >
+              {{ word.jp_write }}
+            </button>
+            <p v-else-if="showJpWrite" class="write as-text">{{ word.jp_write }}</p>
+            <p v-else class="write as-text is-hidden">书写已隐藏</p>
+          </template>
+          <div v-if="showExplain(word) || showFormChip(word)" class="card-chips">
             <button
               v-if="showExplain(word)"
               type="button"
@@ -795,22 +861,19 @@ function showExplain(word: Word) {
             >
               释
             </button>
-          </p>
-          <p v-else class="write as-text is-hidden">中文已隐藏</p>
-        </template>
-        <template v-else>
-          <button
-            v-if="showJpWrite && word.jp_write.trim()"
-            type="button"
-            class="write"
-            :aria-label="`放大${word.jp_write}`"
-            @click="zoomedWrite = word.jp_write"
-          >
-            {{ word.jp_write }}
-          </button>
-          <p v-else-if="showJpWrite" class="write as-text">{{ word.jp_write }}</p>
-          <p v-else class="write as-text is-hidden">书写已隐藏</p>
-        </template>
+            <button
+              v-if="showFormChip(word)"
+              type="button"
+              class="explain form-chip"
+              :class="{ 'is-on': isFormExpanded(word) }"
+              :aria-pressed="isFormExpanded(word)"
+              aria-label="展开或收起动词形态"
+              @click.stop="toggleFormExpand(word)"
+            >
+              形
+            </button>
+          </div>
+        </div>
         <div class="card-tools">
           <button
             v-if="maskOn"
@@ -842,6 +905,29 @@ function showExplain(word: Word) {
 
       <div class="answer-slot">
         <div class="answer" :class="{ 'is-concealed': maskOn && !isRevealed(word) }">
+          <template v-if="showExpandedForms(word)">
+            <div class="form-detail" role="list">
+              <div
+                v-for="(line, index) in wordFormLines(word)"
+                :key="`fd-${index}`"
+                class="form-detail-line"
+                role="listitem"
+              >
+                <span class="form-write">{{ line.jp_write }}</span>
+                <span class="form-kana">{{ line.jp.trim() || '—' }}</span>
+                <span class="form-pos">
+                  <span v-if="line.part_of_speech.trim()">{{ line.part_of_speech.trim() }}</span>
+                  <span v-if="index === 0 && word.scale" class="scale">{{ word.scale }}</span>
+                </span>
+              </div>
+            </div>
+            <p v-if="showChinese" class="cn">{{ word.cn }}</p>
+            <p v-else class="cn is-hidden">中文已隐藏</p>
+            <p v-if="showChinese && visibleDescribe(word.describe)" class="describe">
+              {{ visibleDescribe(word.describe) }}
+            </p>
+          </template>
+          <template v-else>
           <p v-if="showJapanese" class="kana">
             <span>{{ word.jp }}</span>
             <span v-if="word.scale" class="scale">{{ word.scale }}</span>
@@ -880,6 +966,7 @@ function showExplain(word: Word) {
           <p v-if="layout === 'list' && showChinese && visibleDescribe(word.describe)" class="describe">
             {{ visibleDescribe(word.describe) }}
           </p>
+          </template>
         </div>
         <button
           v-if="maskOn"
@@ -975,6 +1062,23 @@ function showExplain(word: Word) {
       <div class="switch-row">
         <span>显示假名</span>
         <el-switch v-model="draftShowJapanese" aria-label="显示或隐藏假名" />
+      </div>
+      <div class="switch-row">
+        <span class="full-card-label">
+          <svg class="toon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="5" y="3.2" width="14" height="17.6" rx="3" fill="#fffdf8" stroke="#14b8a6" stroke-width="1.5" />
+            <path
+              fill="none"
+              stroke="#14b8a6"
+              stroke-width="1.35"
+              stroke-linecap="round"
+              d="M8.2 8h7.6M8.2 12h7.6M8.2 16h5.2"
+            />
+            <circle cx="16.6" cy="6.2" r="1.55" fill="#f6b429" stroke="#f8882c" stroke-width="0.6" />
+          </svg>
+          显示完整卡片
+        </span>
+        <el-switch v-model="draftFullCard" aria-label="显示完整卡片" />
       </div>
 
       <label class="field">
@@ -1422,6 +1526,30 @@ function showExplain(word: Word) {
   gap: 12px;
 }
 
+.card-heading {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.card-heading .write {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.card-chips {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+}
+
+.card-chips .explain {
+  margin-left: 0;
+}
+
 .write {
   flex: 1;
   margin: 0;
@@ -1433,6 +1561,56 @@ function showExplain(word: Word) {
   font-weight: 700;
   line-height: 1.3;
   text-align: left;
+}
+
+.form-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr) auto;
+  column-gap: 12px;
+  row-gap: 8px;
+  align-items: baseline;
+  margin: 0 0 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f7f3ec;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* 子项并入父级网格，三列跨行对齐。 */
+.form-detail-line {
+  display: contents;
+}
+
+.form-write {
+  color: var(--m-ink);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.form-kana {
+  color: #6f6a62;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.form-pos {
+  display: inline-flex;
+  align-items: center;
+  justify-self: end;
+  gap: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #fffdf8;
+  box-shadow: inset 0 0 0 1px #e6d9c8;
+  color: #9a9084;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.form-pos .scale {
+  top: 0;
 }
 
 .write.as-text {
@@ -1475,6 +1653,19 @@ function showExplain(word: Word) {
   column-gap: 14px;
   color: #6f6a62;
   font-size: 16px;
+}
+
+.kana.is-stack {
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 2px;
+}
+
+.kana.is-stack .kana-form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 8px;
 }
 
 .scale {
@@ -1521,6 +1712,24 @@ function showExplain(word: Word) {
   font-weight: 700;
   line-height: 1;
   vertical-align: middle;
+}
+
+.form-chip.is-on {
+  background: #fff7e6;
+  box-shadow: inset 0 0 0 1.25px #f8882c;
+  color: #d97706;
+}
+
+.full-card-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.full-card-label .toon {
+  width: 22px;
+  height: 22px;
+  flex: none;
 }
 
 .explain.is-front {

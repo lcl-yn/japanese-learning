@@ -1,4 +1,4 @@
-import type { Word, WordsManifest } from '@/types/word'
+import type { Word, WordForm, WordsManifest } from '@/types/word'
 import { wordPages } from '@/utils/unitPages'
 
 const DEFAULT_BASE = `${import.meta.env.BASE_URL}data/words`
@@ -10,6 +10,8 @@ interface LessonWord {
   describe?: string | null
   part_of_speech?: string
   scale?: string
+  renyou_form?: WordForm
+  verb_form?: WordForm
 }
 
 interface WordLocation {
@@ -20,14 +22,14 @@ interface WordLocation {
 
 /**
  * 把课次 JSON 收成 words 对象。
- * 书籍以清单的 code 写入 bookId。单元号用单元对象的 unit，课号用课对象的 lesson。describe 缺省或 null 时记为空字符串，并丢掉已废弃的 index。scale 缺省时记为空，不自己编高低音。
+ * 书籍以清单的 code 写入 bookId。单元号用单元对象的 unit，课号用课对象的 lesson。describe 缺省或 null 时记为空字符串，并丢掉已废弃的 index。scale 缺省时记为空，不自己编高低音。有 renyou_form / verb_form 时原样带入，没有则省略。
  *
  * @param raw 课次文件里的一条词
  * @param location 该课在清单中的书籍、单元和课号
  * @return 可供练习和单词本使用的 words 对象
  */
 function toWord(raw: LessonWord, location: WordLocation): Word {
-  return {
+  const word: Word = {
     cn: raw.cn,
     jp: raw.jp,
     jp_write: raw.jp_write ?? '',
@@ -38,6 +40,9 @@ function toWord(raw: LessonWord, location: WordLocation): Word {
     unit: location.unit,
     lesson: location.lesson,
   }
+  if (raw.renyou_form) word.renyou_form = raw.renyou_form
+  if (raw.verb_form) word.verb_form = raw.verb_form
+  return word
 }
 
 /**

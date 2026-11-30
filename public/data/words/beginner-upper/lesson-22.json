@@ -195,7 +195,7 @@
         "cn": "清水",
         "jp": "しみず",
         "jp_write": "清水",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": "⓪"
     },
@@ -203,7 +203,7 @@
         "cn": "太田",
         "jp": "おおた",
         "jp_write": "太田",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -211,7 +211,7 @@
         "cn": "莫扎特",
         "jp": "モーツァルト",
         "jp_write": "モーツァルト",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -219,7 +219,7 @@
         "cn": "迪斯尼乐园",
         "jp": "ディズニーランド",
         "jp_write": "ディズニーランド",
-        "describe": "专有名词",
+        "describe": "",
         "part_of_speech": "专",
         "scale": ""
     }

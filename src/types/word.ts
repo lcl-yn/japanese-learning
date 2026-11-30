@@ -1,6 +1,13 @@
 export type BookLevel = 'beginner' | 'intermediate' | 'advanced'
 export type BookVolume = 'upper' | 'lower'
 
+/** 词条上的附加形态（连用形或ます形）。 */
+export interface WordForm {
+  jp: string
+  jp_write: string
+  part_of_speech: string
+}
+
 export interface Word {
   cn: string
   jp: string
@@ -9,6 +16,10 @@ export interface Word {
   part_of_speech: string
   /** 东京音高低。⓪ 不降，① 表示第 1 拍之后下降。查不到则为空。 */
   scale: string
+  /** 连用形。没有则省略。 */
+  renyou_form?: WordForm
+  /** ます形（动词变形）。没有则省略；词性为动1 / 动2 / 动3。 */
+  verb_form?: WordForm
   bookId: string
   unit: number
   lesson: number

@@ -47,7 +47,7 @@ function setField(index: number, field: keyof PracticeAnswer, value: string) {
       <template #default="{ row }">
         <div v-if="row.word1" class="prompt-cell">
           <div :class="{ 'prompt-nowrap': !isCn2Jp }">{{ promptOf(row.word1) }}</div>
-          <div v-if="describeOf(row.word1)" class="prompt-describe">单词说明：{{ describeOf(row.word1) }}</div>
+          <div v-if="describeOf(row.word1)" class="prompt-describe">{{ describeOf(row.word1) }}</div>
         </div>
       </template>
     </el-table-column>
@@ -98,7 +98,7 @@ function setField(index: number, field: keyof PracticeAnswer, value: string) {
       <template #default="{ row }">
         <div v-if="row.word2" class="prompt-cell">
           <div :class="{ 'prompt-nowrap': !isCn2Jp }">{{ promptOf(row.word2) }}</div>
-          <div v-if="describeOf(row.word2)" class="prompt-describe">单词说明：{{ describeOf(row.word2) }}</div>
+          <div v-if="describeOf(row.word2)" class="prompt-describe">{{ describeOf(row.word2) }}</div>
         </div>
       </template>
     </el-table-column>
