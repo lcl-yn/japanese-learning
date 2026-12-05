@@ -27,7 +27,7 @@
         "cn": "昨天晚上",
         "jp": "ゆうべ",
         "jp_write": "ゆうべ",
-        "describe": "",
+        "describe": "口语化、日常、亲切。最常用的口语表达，男女老少通用，自然随意。",
         "part_of_speech": "名",
         "scale": "③"
     },
@@ -43,7 +43,7 @@
         "cn": "圣诞节",
         "jp": "クリスマス",
         "jp_write": "クリスマス",
-        "describe": "",
+        "describe": "Christmas\nChristmas Eve - クリスマス·イブ【圣诞节前夜】\nChristmas tree - クリスマス·ツリー【圣诞树】\nChristmas card - クリスマス·カード【圣诞贺卡】",
         "part_of_speech": "名",
         "scale": "③"
     },
@@ -59,7 +59,7 @@
         "cn": "儿童节",
         "jp": "こどものひ",
         "jp_write": "こどもの日",
-        "describe": "",
+        "describe": "子供の日/端午の節句 （たんごのせっく）\n上面两种说法都是 男孩节(5月5日)\n\n雛祭り （ひな まつ り）/桃の節句（もも の せっ く）\n上面两种说法都是 女儿节(3月3日)\n\n七五三（しちごさん）\n儿童节（11月15日）男孩女孩一起过。女孩3~7岁， 男孩3~5岁，过这个节日",
         "part_of_speech": "名",
         "scale": "⑤"
     },
@@ -67,6 +67,14 @@
         "cn": "暑假",
         "jp": "なつやすみ",
         "jp_write": "夏休み",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "寒假",
+        "jp": "ふゆやすみ",
+        "jp_write": "冬休み",
         "describe": "",
         "part_of_speech": "名",
         "scale": "③"
@@ -147,7 +155,7 @@
         "cn": "家",
         "jp": "うち",
         "jp_write": "うち",
-        "describe": "",
+        "describe": "家（庭）\n带有感情色彩\n\nいえ　家（房子）指房屋、住宅\n无感情色彩，主要强调建筑",
         "part_of_speech": "名",
         "scale": "⓪"
     },
@@ -177,33 +185,63 @@
     },
     {
         "cn": "去",
-        "jp": "いきます",
-        "jp_write": "行きます",
+        "jp": "いく",
+        "jp_write": "行く",
         "describe": "一类动词,自动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "⓪",
+        "renyou_form": {
+            "jp": "いき",
+            "jp_write": "行き",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "いきます",
+            "jp_write": "行きます",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "回来,回去",
-        "jp": "かえります",
-        "jp_write": "帰ります",
+        "jp": "かえる",
+        "jp_write": "帰る",
         "describe": "一类动词,自动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "①",
+        "renyou_form": {
+            "jp": "かえり",
+            "jp_write": "帰り",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "かえります",
+            "jp_write": "帰ります",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "来",
-        "jp": "きます",
-        "jp_write": "来ます",
+        "jp": "くる",
+        "jp_write": "来る",
         "describe": "三类动词,自动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "①",
+        "renyou_form": {
+            "jp": "き",
+            "jp_write": "来",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "きます",
+            "jp_write": "来ます",
+            "part_of_speech": "动3"
+        }
     },
     {
         "cn": "好像是,大概,的确",
         "jp": "たしか",
         "jp_write": "たしか",
-        "describe": "",
+        "describe": "基本释义\n\n副词（ふくし）​ 是日语中用于修饰用言（动词、形容词、形容动词）或其他副词、甚至整个句子的一类品词。它没有词形变化（活用），主要功能是表达动作的状态、程度、时间、频率、语气等。直接在句子中使用\n\n一般不加（助词）。除非要显摆（强调）",
         "part_of_speech": "副词",
         "scale": "①"
     },
@@ -299,7 +337,7 @@
         "cn": "银座",
         "jp": "ぎんざ",
         "jp_write": "銀座",
-        "describe": "",
+        "describe": "东京地区的一个街区地点",
         "part_of_speech": "专",
         "scale": "⓪"
     },
@@ -307,7 +345,7 @@
         "cn": "涩谷",
         "jp": "しぶや",
         "jp_write": "渋谷",
-        "describe": "",
+        "describe": "东京地区的一个街区地点",
         "part_of_speech": "专",
         "scale": ""
     },
@@ -315,15 +353,15 @@
         "cn": "新宿",
         "jp": "しんじゅく",
         "jp_write": "新宿",
-        "describe": "",
+        "describe": "东京地区的一个街区地点",
         "part_of_speech": "专",
         "scale": ""
     },
     {
-        "cn": "够累的",
+        "cn": "辛苦了,够累的",
         "jp": "おつかれさまでした",
         "jp_write": "お疲れ様でした",
-        "describe": "",
+        "describe": "大致意思就是 您辛苦啦 这种感觉。\n\n\n另一种说法辛苦了是上级对下级说。（类似有一种 高高在上的感觉）\nご苦労様でした。（ごくろうさまでした）",
         "part_of_speech": "寒暄语",
         "scale": ""
     },
@@ -347,7 +385,7 @@
         "cn": "真不容易,够受的,不得了",
         "jp": "たいへんですね",
         "jp_write": "大変ですね",
-        "describe": "",
+        "describe": "大変です 出大事啦",
         "part_of_speech": "词组",
         "scale": ""
     }
