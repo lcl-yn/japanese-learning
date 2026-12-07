@@ -35,7 +35,7 @@
         "cn": "音乐会",
         "jp": "コンサート",
         "jp_write": "コンサート",
-        "describe": "",
+        "describe": "concert",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -58,7 +58,7 @@
     {
         "cn": "儿童节",
         "jp": "こどものひ",
-        "jp_write": "こどもの日",
+        "jp_write": "子供の日",
         "describe": "子供の日/端午の節句 （たんごのせっく）\n上面两种说法都是 男孩节(5月5日)\n\n雛祭り （ひな まつ り）/桃の節句（もも の せっ く）\n上面两种说法都是 女儿节(3月3日)\n\n七五三（しちごさん）\n儿童节（11月15日）男孩女孩一起过。女孩3~7岁， 男孩3~5岁，过这个节日",
         "part_of_speech": "名",
         "scale": "⑤"
@@ -107,7 +107,7 @@
         "cn": "渡轮",
         "jp": "フェリー",
         "jp_write": "フェリー",
-        "describe": "",
+        "describe": "「フェリー」是「船」的一种，特指定期、载客/货物车的渡轮",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -147,7 +147,7 @@
         "cn": "公寓",
         "jp": "アパート",
         "jp_write": "アパート",
-        "describe": "",
+        "describe": "apartment house（公寓楼）的缩略形式",
         "part_of_speech": "名",
         "scale": "②"
     },
@@ -163,7 +163,7 @@
         "cn": "游泳池",
         "jp": "プール",
         "jp_write": "プール",
-        "describe": "",
+        "describe": "源自英语 pool\n人工建造的用于游泳或储水的水池。",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -202,10 +202,10 @@
         }
     },
     {
-        "cn": "回来,回去",
+        "cn": "回来,回去,回家",
         "jp": "かえる",
         "jp_write": "帰る",
-        "describe": "一类动词,自动词",
+        "describe": "回到原本所属的地方或状态。最常指“回家”。\n\n一类动词,自动词。\n看似二类，实为一类",
         "part_of_speech": "辞书形",
         "scale": "①",
         "renyou_form": {
@@ -256,7 +256,7 @@
     {
         "cn": "一起",
         "jp": "いっしょに",
-        "jp_write": "いっしょに",
+        "jp_write": "一緒に",
         "describe": "",
         "part_of_speech": "副词",
         "scale": ""
@@ -313,7 +313,7 @@
         "cn": "京都",
         "jp": "きょうと",
         "jp_write": "京都",
-        "describe": "",
+        "describe": "东京地区的一个街区地点",
         "part_of_speech": "专",
         "scale": "①"
     },
@@ -321,7 +321,7 @@
         "cn": "北海道",
         "jp": "ほっかいどう",
         "jp_write": "北海道",
-        "describe": "",
+        "describe": "东京地区的一个街区地点",
         "part_of_speech": "专",
         "scale": "③"
     },
@@ -329,7 +329,7 @@
         "cn": "箱根",
         "jp": "はこね",
         "jp_write": "箱根",
-        "describe": "",
+        "describe": "东京地区的一个街区地点",
         "part_of_speech": "专",
         "scale": ""
     },

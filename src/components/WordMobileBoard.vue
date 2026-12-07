@@ -455,7 +455,7 @@ function speechOf(word: Word) {
   return word.part_of_speech.trim()
 }
 
-/** 卡片两列不直接铺说明。有说明、并且中文还显示着，才在词性后放「释」。 */
+/** 卡片两列不直接铺说明。有说明、并且中文还显示着，才在书写旁和「形」同一排放「释」。 */
 function showExplain(word: Word) {
   return layout.value === 'grid' && props.showChinese && visibleDescribe(word.describe) !== ''
 }
@@ -477,7 +477,7 @@ function toggleFormExpand(word: Word) {
   expandedFormKeys.value = [...expandedFormKeys.value, key]
 }
 
-/** 有附加形态，且完整卡片开着或点了「形」：答案区用书写[假名]词性列出各形态。 */
+/** 有附加形态，且完整卡片开着或点了「形」：书写和假名各自叠出全部形态。 */
 function showExpandedForms(word: Word) {
   return hasExtraWordForms(word) && (fullCard.value || isFormExpanded(word))
 }
@@ -838,6 +838,40 @@ function showExpandedForms(word: Word) {
             </p>
             <p v-else class="write as-text is-hidden">中文已隐藏</p>
           </template>
+          <template v-else-if="showJpWrite && word.jp_write.trim() && showExpandedForms(word)">
+            <div class="write-stack">
+              <div v-for="(line, index) in wordFormLines(word)" :key="`w-${index}`" class="form-line">
+                <button
+                  type="button"
+                  class="write line-hit"
+                  :aria-label="`放大${word.jp_write}`"
+                  @click="zoomedWrite = word.jp_write"
+                >
+                  <span>{{ line.jp_write }}</span>
+                  <span v-if="line.part_of_speech.trim()" class="speech">[{{ line.part_of_speech.trim() }}]</span>
+                </button>
+                <button
+                  v-if="index === 0 && showExplain(word)"
+                  type="button"
+                  class="explain"
+                  aria-label="单词说明"
+                  @click.stop="explained = word"
+                >
+                  释
+                </button>
+                <button
+                  v-if="index === 0 && showFormChip(word)"
+                  type="button"
+                  class="explain form-chip is-on"
+                  aria-pressed="true"
+                  aria-label="展开或收起动词形态"
+                  @click.stop="toggleFormExpand(word)"
+                >
+                  形
+                </button>
+              </div>
+            </div>
+          </template>
           <template v-else>
             <button
               v-if="showJpWrite && word.jp_write.trim()"
@@ -851,7 +885,10 @@ function showExpandedForms(word: Word) {
             <p v-else-if="showJpWrite" class="write as-text">{{ word.jp_write }}</p>
             <p v-else class="write as-text is-hidden">书写已隐藏</p>
           </template>
-          <div v-if="showExplain(word) || showFormChip(word)" class="card-chips">
+          <div
+            v-if="!promptIsChinese && !showExpandedForms(word) && (showExplain(word) || showFormChip(word))"
+            class="card-chips"
+          >
             <button
               v-if="showExplain(word)"
               type="button"
@@ -865,8 +902,7 @@ function showExpandedForms(word: Word) {
               v-if="showFormChip(word)"
               type="button"
               class="explain form-chip"
-              :class="{ 'is-on': isFormExpanded(word) }"
-              :aria-pressed="isFormExpanded(word)"
+              :aria-pressed="false"
               aria-label="展开或收起动词形态"
               @click.stop="toggleFormExpand(word)"
             >
@@ -905,51 +941,71 @@ function showExpandedForms(word: Word) {
 
       <div class="answer-slot">
         <div class="answer" :class="{ 'is-concealed': maskOn && !isRevealed(word) }">
-          <template v-if="showExpandedForms(word)">
-            <div class="form-detail" role="list">
-              <div
+          <p v-if="showJapanese" class="kana" :class="{ 'is-stack': showExpandedForms(word) }">
+            <template v-if="showExpandedForms(word)">
+              <span
                 v-for="(line, index) in wordFormLines(word)"
-                :key="`fd-${index}`"
-                class="form-detail-line"
-                role="listitem"
+                :key="`j-${index}`"
+                class="kana-form"
               >
-                <span class="form-write">{{ line.jp_write }}</span>
-                <span class="form-kana">{{ line.jp.trim() || '—' }}</span>
-                <span class="form-pos">
-                  <span v-if="line.part_of_speech.trim()">{{ line.part_of_speech.trim() }}</span>
-                  <span v-if="index === 0 && word.scale" class="scale">{{ word.scale }}</span>
-                </span>
-              </div>
-            </div>
-            <p v-if="showChinese" class="cn">{{ word.cn }}</p>
-            <p v-else class="cn is-hidden">中文已隐藏</p>
-            <p v-if="showChinese && visibleDescribe(word.describe)" class="describe">
-              {{ visibleDescribe(word.describe) }}
-            </p>
-          </template>
-          <template v-else>
-          <p v-if="showJapanese" class="kana">
-            <span>{{ word.jp }}</span>
-            <span v-if="word.scale" class="scale">{{ word.scale }}</span>
+                <span>{{ line.jp.trim() || '—' }}</span>
+                <span v-if="line.part_of_speech.trim()" class="speech">[{{ line.part_of_speech.trim() }}]</span>
+                <span v-if="index === 0 && word.scale" class="scale">{{ word.scale }}</span>
+              </span>
+            </template>
+            <template v-else>
+              <span>{{ word.jp }}</span>
+              <span v-if="word.scale" class="scale">{{ word.scale }}</span>
+            </template>
           </p>
           <p v-else class="kana is-hidden">假名已隐藏</p>
           <template v-if="promptIsChinese">
-            <button
-              v-if="showJpWrite && word.jp_write.trim()"
-              type="button"
-              class="write in-answer"
-              :aria-label="`放大${word.jp_write}`"
-              @click="zoomedWrite = word.jp_write"
-            >
-              {{ word.jp_write }}
-            </button>
-            <p v-else-if="showJpWrite" class="write in-answer as-text">{{ word.jp_write }}</p>
-            <p v-else class="write in-answer as-text is-hidden">书写已隐藏</p>
-          </template>
-          <template v-else>
-            <p v-if="showChinese" class="cn">
-              {{ word.cn }}
-              <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
+            <div v-if="showJpWrite && word.jp_write.trim() && showExpandedForms(word)" class="write-stack in-answer">
+              <div v-for="(line, index) in wordFormLines(word)" :key="`aw-${index}`" class="form-line">
+                <button
+                  type="button"
+                  class="write in-answer line-hit"
+                  :aria-label="`放大${word.jp_write}`"
+                  @click="zoomedWrite = word.jp_write"
+                >
+                  <span>{{ line.jp_write }}</span>
+                  <span v-if="line.part_of_speech.trim()" class="speech">[{{ line.part_of_speech.trim() }}]</span>
+                </button>
+                <button
+                  v-if="index === 0 && showExplain(word)"
+                  type="button"
+                  class="explain"
+                  :class="{ 'is-front': maskOn && isRevealed(word) }"
+                  aria-label="单词说明"
+                  @click.stop="explained = word"
+                >
+                  释
+                </button>
+                <button
+                  v-if="index === 0 && showFormChip(word)"
+                  type="button"
+                  class="explain form-chip is-on"
+                  :class="{ 'is-front': maskOn && isRevealed(word) }"
+                  aria-pressed="true"
+                  aria-label="展开或收起动词形态"
+                  @click.stop="toggleFormExpand(word)"
+                >
+                  形
+                </button>
+              </div>
+            </div>
+            <div v-else class="answer-write">
+              <button
+                v-if="showJpWrite && word.jp_write.trim()"
+                type="button"
+                class="write in-answer"
+                :aria-label="`放大${word.jp_write}`"
+                @click="zoomedWrite = word.jp_write"
+              >
+                {{ word.jp_write }}
+              </button>
+              <p v-else-if="showJpWrite" class="write in-answer as-text">{{ word.jp_write }}</p>
+              <p v-else class="write in-answer as-text is-hidden">书写已隐藏</p>
               <button
                 v-if="showExplain(word)"
                 type="button"
@@ -960,13 +1016,29 @@ function showExpandedForms(word: Word) {
               >
                 释
               </button>
+              <button
+                v-if="showFormChip(word)"
+                type="button"
+                class="explain form-chip"
+                :class="{ 'is-front': maskOn && isRevealed(word) }"
+                :aria-pressed="false"
+                aria-label="展开或收起动词形态"
+                @click.stop="toggleFormExpand(word)"
+              >
+                形
+              </button>
+            </div>
+          </template>
+          <template v-else>
+            <p v-if="showChinese" class="cn">
+              {{ word.cn }}
+              <span v-if="speechOf(word)" class="speech">[{{ speechOf(word) }}]</span>
             </p>
             <p v-else class="cn is-hidden">中文已隐藏</p>
           </template>
           <p v-if="layout === 'list' && showChinese && visibleDescribe(word.describe)" class="describe">
             {{ visibleDescribe(word.describe) }}
           </p>
-          </template>
         </div>
         <button
           v-if="maskOn"
@@ -1415,6 +1487,21 @@ function showExpandedForms(word: Word) {
   overflow-wrap: anywhere;
 }
 
+.cards.is-grid .write-stack .line-hit {
+  flex-wrap: nowrap;
+  gap: 4px;
+  overflow-wrap: normal;
+  font-size: 20px;
+}
+
+.cards.is-grid .write-stack .line-hit > span {
+  white-space: nowrap;
+}
+
+.cards.is-grid .write-stack .line-hit .speech {
+  font-size: 12px;
+}
+
 .cards.is-grid .write.in-answer {
   font-size: 18px;
 }
@@ -1534,9 +1621,14 @@ function showExpandedForms(word: Word) {
   min-width: 0;
 }
 
-.card-heading .write {
+.card-heading .write,
+.card-heading .write-stack {
   flex: 0 1 auto;
   min-width: 0;
+}
+
+.card-heading .write-stack {
+  flex: 1 1 auto;
 }
 
 .card-chips {
@@ -1563,54 +1655,55 @@ function showExpandedForms(word: Word) {
   text-align: left;
 }
 
-.form-detail {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr) auto;
-  column-gap: 12px;
-  row-gap: 8px;
+.write-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 2px;
+  max-width: 100%;
+}
+
+.write-stack .form-line {
+  display: flex;
   align-items: baseline;
-  margin: 0 0 10px;
-  padding: 10px 12px;
-  border-radius: 12px;
-  background: #f7f3ec;
-  font-size: 15px;
-  line-height: 1.4;
-}
-
-/* 子项并入父级网格，三列跨行对齐。 */
-.form-detail-line {
-  display: contents;
-}
-
-.form-write {
-  color: var(--m-ink);
-  font-weight: 700;
-  overflow-wrap: anywhere;
-}
-
-.form-kana {
-  color: #6f6a62;
-  font-weight: 500;
-  overflow-wrap: anywhere;
-}
-
-.form-pos {
-  display: inline-flex;
-  align-items: center;
-  justify-self: end;
   gap: 6px;
-  padding: 2px 8px;
-  border-radius: 999px;
-  background: #fffdf8;
-  box-shadow: inset 0 0 0 1px #e6d9c8;
-  color: #9a9084;
-  font-size: 12px;
-  font-weight: 600;
-  white-space: nowrap;
+  max-width: 100%;
 }
 
-.form-pos .scale {
-  top: 0;
+.write-stack .line-hit {
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: normal;
+}
+
+.write-stack .explain {
+  flex: none;
+  align-self: center;
+  margin-left: 0;
+}
+
+.form-line .speech {
+  margin-left: 0;
+}
+
+.answer-write {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.answer-write .write {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.answer-write .explain {
+  margin-top: 4px;
+  margin-left: 0;
 }
 
 .write.as-text {
@@ -1622,11 +1715,17 @@ function showExpandedForms(word: Word) {
   font-size: 14px;
 }
 
+.write-stack .line-hit .speech {
+  margin-left: 0;
+}
+
 .write.in-answer {
   font-size: 22px;
 }
 
-.kana + .write.in-answer {
+.kana + .write.in-answer,
+.kana + .answer-write,
+.kana + .write-stack {
   margin-top: 6px;
 }
 
@@ -1665,7 +1764,9 @@ function showExpandedForms(word: Word) {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  column-gap: 8px;
+  column-gap: 6px;
+  width: 100%;
+  overflow-wrap: normal;
 }
 
 .scale {

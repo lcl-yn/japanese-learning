@@ -4,6 +4,8 @@ import { useRoute, useRouter } from 'vue-router'
 import { Close } from '@element-plus/icons-vue'
 import KanaChart from '@/components/KanaChart.vue'
 import { dakuonChart, handakuonChart, hiraganaChart, youonChart } from '@/data/kana'
+import { posGroups } from '@/data/partOfSpeech'
+import { specialGodanCore, specialGodanRest } from '@/data/specialGodan'
 import {
   collectQuestions,
   generateQuestion,
@@ -25,9 +27,17 @@ const kanaSections = [
   { id: 'marks', label: '符号' },
   { id: 'pitch', label: '高低音' },
   { id: 'counter', label: '量词' },
+  { id: 'pos', label: '词性解释' },
+  { id: 'special', label: '特殊一类动词' },
 ] as const
 
 type KanaSectionId = (typeof kanaSections)[number]['id']
+
+/** 特殊一类动词按复习顺序分两表。 */
+const specialGroups = [
+  { title: '常用', verbs: specialGodanCore },
+  { title: '其余也是一类', verbs: specialGodanRest },
+]
 
 const route = useRoute()
 const router = useRouter()
@@ -1016,6 +1026,100 @@ watch(activeSection, () => {
             </article>
           </div>
         </section>
+
+        <section v-else-if="activeSection === 'pos'" class="kana-pos">
+          <h3>词性解释</h3>
+          <p class="pos-lead">
+            单词本里，中文后面方括号中的字就是词性。动词展开后还会看到辞书形、连用形，以及动1、动2、动3。
+          </p>
+          <div v-for="group in posGroups" :key="group.id" class="pos-group">
+            <h4>{{ group.title }}</h4>
+            <div class="pos-list">
+              <article v-for="item in group.items" :key="item.tag" class="pos-card">
+                <header class="pos-head">
+                  <span class="pos-tag">{{ item.tag }}</span>
+                  <h5>{{ item.name }}</h5>
+                </header>
+                <p><span class="pos-kicker">说明</span>{{ item.explain }}</p>
+                <p><span class="pos-kicker">用法</span>{{ item.usage }}</p>
+                <ul class="pos-examples">
+                  <li v-for="(example, index) in item.examples" :key="index">
+                    <span class="pos-write" lang="ja">{{ example.write }}</span>
+                    <span v-if="example.kana" class="pos-kana" lang="ja">{{ example.kana }}</span>
+                    <span class="pos-cn">{{ example.cn }}</span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section v-else-if="activeSection === 'special'" class="kana-special">
+          <h3>特殊一类动词</h3>
+          <p class="special-lead">
+            辞书形以「いる」「える」结尾时，多半是二类：去掉る再加ます，如食べる→食べます。下面这些看着一样，词尾る要改成り，标记是动1。拿不准就看否定：一类是「らない」，二类是「ない」。复合词看最后一个动词。
+          </p>
+          <template v-for="group in specialGroups" :key="group.title">
+            <h4>{{ group.title }}</h4>
+            <div v-if="phoneLayout" class="special-list">
+              <article v-for="verb in group.verbs" :key="verb.write" class="special-card">
+                <p class="special-line">
+                  <span class="special-write" lang="ja">{{ verb.write }}</span>
+                  <span class="special-kana" lang="ja">{{ verb.kana }}</span>
+                  <span class="special-tag">辞书形</span>
+                </p>
+                <p class="special-line">
+                  <span class="special-write" lang="ja">{{ verb.renyou }}</span>
+                  <span class="special-kana" lang="ja">{{ verb.renyouKana }}</span>
+                  <span class="special-tag">连用形</span>
+                </p>
+                <p class="special-line">
+                  <span class="special-write" lang="ja">{{ verb.masu }}</span>
+                  <span class="special-kana" lang="ja">{{ verb.masuKana }}</span>
+                  <span class="special-tag is-class">动1</span>
+                </p>
+                <p class="special-cn">
+                  {{ verb.cn }}
+                  <span v-if="verb.unlike">{{ verb.unlike }}</span>
+                </p>
+              </article>
+            </div>
+            <div v-else class="special-scroll">
+              <table class="special-table">
+                <thead>
+                  <tr>
+                    <th>辞书形</th>
+                    <th>连用形</th>
+                    <th>ます形</th>
+                    <th>动</th>
+                    <th>意思</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr v-for="verb in group.verbs" :key="verb.write">
+                    <td>
+                      <span class="special-write" lang="ja">{{ verb.write }}</span>
+                      <span class="special-kana" lang="ja">{{ verb.kana }}</span>
+                    </td>
+                    <td>
+                      <span class="special-write" lang="ja">{{ verb.renyou }}</span>
+                      <span class="special-kana" lang="ja">{{ verb.renyouKana }}</span>
+                    </td>
+                    <td>
+                      <span class="special-write" lang="ja">{{ verb.masu }}</span>
+                      <span class="special-kana" lang="ja">{{ verb.masuKana }}</span>
+                    </td>
+                    <td class="special-class">动1</td>
+                    <td>
+                      {{ verb.cn }}
+                      <span v-if="verb.unlike" class="special-unlike">{{ verb.unlike }}</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </template>
+        </section>
       </div>
     </div>
 
@@ -1173,8 +1277,9 @@ html[data-layout='phone'] .kana-nav {
   position: sticky;
   top: 0;
   z-index: 3;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
   gap: 6px;
   max-height: none;
   margin: 0 0 2px;
@@ -1194,15 +1299,16 @@ html[data-layout='phone'] .kana-panel {
 }
 
 html[data-layout='phone'] .kana-nav button {
-  flex: none;
-  padding: 8px 0;
+  flex: 1 1 calc(33.333% - 6px);
+  padding: 8px 4px;
   border: 0;
   border-radius: 999px;
   background: #fff;
   color: #8a8478;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 650;
   text-align: center;
+  white-space: nowrap;
   box-shadow: 0 1px 2px rgb(44 40 36 / 8%);
 }
 
@@ -1346,8 +1452,17 @@ html[data-layout='phone'] .tap-hint {
 }
 
 html[data-layout='phone'] .kana-marks > h3,
-html[data-layout='phone'] .kana-pitch > h3 {
+html[data-layout='phone'] .kana-pitch > h3,
+html[data-layout='phone'] .kana-pos > h3,
+html[data-layout='phone'] .kana-special > h3 {
   display: none;
+}
+
+html[data-layout='phone'] .pos-card,
+html[data-layout='phone'] .special-card {
+  border: 0;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgb(92 72 40 / 6%);
 }
 
 html[data-layout='phone'] .pitch-grid {
@@ -1378,7 +1493,9 @@ html[data-layout='phone'] .pitch-chart circle.high {
 
 html[data-layout='phone'] .counter-lead,
 html[data-layout='phone'] .counter-note,
-html[data-layout='phone'] .counter-ask {
+html[data-layout='phone'] .counter-ask,
+html[data-layout='phone'] .pos-lead,
+html[data-layout='phone'] .special-lead {
   color: #6f6a62;
   text-align: left;
 }
@@ -2043,5 +2160,238 @@ html[data-layout='phone'] .irregular {
 
 .quiz-again:active {
   background: #e57a1f;
+}
+
+.kana-pos h3 {
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.pos-lead {
+  margin: 0 0 16px;
+  color: #57534e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.pos-group {
+  margin: 0 0 18px;
+}
+
+.pos-group h4 {
+  margin: 0 0 8px;
+  color: #1c1917;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.pos-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.pos-card {
+  margin: 0;
+  padding: 14px 16px;
+  border: 1px solid #e7e5e4;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.pos-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.pos-head h5 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.pos-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #f3e4df;
+  color: #9f3d2f;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.pos-card p {
+  margin: 0 0 6px;
+  color: #44403c;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.pos-kicker {
+  margin-right: 6px;
+  color: #9f3d2f;
+  font-weight: 700;
+}
+
+.pos-examples {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 8px 0 0;
+  padding: 8px 0 0;
+  border-top: 1px solid #f3e4df;
+  list-style: none;
+}
+
+.pos-examples li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+}
+
+.pos-write {
+  color: #1c1917;
+  font-weight: 700;
+}
+
+.pos-kana,
+.pos-cn {
+  color: #78716c;
+  font-size: 13px;
+}
+
+.kana-special h3 {
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.kana-special h4 {
+  margin: 16px 0 8px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.special-lead {
+  margin: 0;
+  color: #57534e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.special-scroll {
+  overflow-x: auto;
+}
+
+.special-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.special-table th,
+.special-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #f3e4df;
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+.special-table th {
+  color: #78716c;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.special-table .special-write {
+  display: block;
+  font-weight: 700;
+}
+
+.special-table .special-kana {
+  display: block;
+  color: #78716c;
+  font-size: 12px;
+}
+
+.special-class {
+  color: #9f3d2f;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.special-unlike {
+  display: block;
+  margin-top: 2px;
+  color: #c2410c;
+  font-size: 12px;
+}
+
+.special-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.special-card {
+  padding: 14px 16px;
+  border: 1px solid #e7e5e4;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.special-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin: 0 0 4px;
+}
+
+.special-line .special-write {
+  font-weight: 700;
+}
+
+.special-line .special-kana {
+  color: #8a8478;
+  font-size: 13px;
+}
+
+.special-tag {
+  margin-left: auto;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: #f3e4df;
+  color: #9f3d2f;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.special-tag.is-class {
+  background: #fff7f0;
+  color: #c2410c;
+}
+
+.special-cn {
+  margin: 6px 0 0;
+  color: #44403c;
+  font-size: 14px;
+}
+
+.special-cn span {
+  display: block;
+  margin-top: 2px;
+  color: #c2410c;
+  font-size: 12px;
 }
 </style>
