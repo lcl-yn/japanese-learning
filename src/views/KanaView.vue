@@ -391,6 +391,9 @@ const counterJumps = [
   { id: 'age', label: '年龄' },
   { id: 'hour', label: '时间' },
   { id: 'minute', label: '分' },
+  { id: 'month', label: '月' },
+  { id: 'day', label: '日' },
+  { id: 'year', label: '年' },
 ] as const
 
 const activeCounterJump = ref<(typeof counterJumps)[number]['id']>('ones')
@@ -533,9 +536,86 @@ const minuteExtras: CounterCell[] = [
   { label: '何分', readings: ['なんぷん'], irregular: true },
 ]
 
+/** 月按课本三列排。4、7、9 用し、しち、く，标成特殊读音。 */
+const monthRows: CounterCell[][] = [
+  [
+    { label: '1月', readings: ['いちがつ'] },
+    { label: '5月', readings: ['ごがつ'] },
+    { label: '9月', readings: ['くがつ'], irregular: true },
+  ],
+  [
+    { label: '2月', readings: ['にがつ'] },
+    { label: '6月', readings: ['ろくがつ'] },
+    { label: '10月', readings: ['じゅうがつ'] },
+  ],
+  [
+    { label: '3月', readings: ['さんがつ'] },
+    { label: '7月', readings: ['しちがつ'], irregular: true },
+    { label: '11月', readings: ['じゅういちがつ'] },
+  ],
+  [
+    { label: '4月', readings: ['しがつ'], irregular: true },
+    { label: '8月', readings: ['はちがつ'] },
+    { label: '12月', readings: ['じゅうにがつ'] },
+  ],
+  [{ label: '何月', readings: ['なんがつ'] }],
+]
+
+const weekdays = ['日曜日', '月曜日', '火曜日', '水曜日', '木曜日', '金曜日', '土曜日']
+
+/** 日的一天一格。1 到 10、14、20、24 是特殊读音。 */
+const dayCells: CounterCell[] = [
+  { label: '1日', readings: ['ついたち'], irregular: true },
+  { label: '2日', readings: ['ふつか'], irregular: true },
+  { label: '3日', readings: ['みっか'], irregular: true },
+  { label: '4日', readings: ['よっか'], irregular: true },
+  { label: '5日', readings: ['いつか'], irregular: true },
+  { label: '6日', readings: ['むいか'], irregular: true },
+  { label: '7日', readings: ['なのか'], irregular: true },
+  { label: '8日', readings: ['ようか'], irregular: true },
+  { label: '9日', readings: ['ここのか'], irregular: true },
+  { label: '10日', readings: ['とおか'], irregular: true },
+  { label: '11日', readings: ['じゅういちにち'] },
+  { label: '12日', readings: ['じゅうににち'] },
+  { label: '13日', readings: ['じゅうさんにち'] },
+  { label: '14日', readings: ['じゅうよっか'], irregular: true },
+  { label: '15日', readings: ['じゅうごにち'] },
+  { label: '16日', readings: ['じゅうろくにち'] },
+  { label: '17日', readings: ['じゅうしちにち'] },
+  { label: '18日', readings: ['じゅうはちにち'] },
+  { label: '19日', readings: ['じゅうくにち'] },
+  { label: '20日', readings: ['はつか'], irregular: true },
+  { label: '21日', readings: ['にじゅういちにち'] },
+  { label: '22日', readings: ['にじゅうににち'] },
+  { label: '23日', readings: ['にじゅうさんにち'] },
+  { label: '24日', readings: ['にじゅうよっか'], irregular: true },
+  { label: '25日', readings: ['にじゅうごにち'] },
+  { label: '26日', readings: ['にじゅうろくにち'] },
+  { label: '27日', readings: ['にじゅうしちにち'] },
+  { label: '28日', readings: ['にじゅうはちにち'] },
+  { label: '29日', readings: ['にじゅうくにち'] },
+  { label: '30日', readings: ['さんじゅうにち'] },
+  { label: '31日', readings: ['さんじゅういちにち'] },
+]
+
+/** 日按一周七格排列，最后一排不足七格的留空。 */
+const dayRows: Array<Array<CounterCell | null>> = []
+for (let index = 0; index < dayCells.length; index += 7) {
+  const row: Array<CounterCell | null> = dayCells.slice(index, index + 7)
+  while (row.length < 7) row.push(null)
+  dayRows.push(row)
+}
+
+/** 年没有变音，只留一个年份样例。 */
+const yearExample: CounterCell = {
+  label: '1999年',
+  readings: ['せんきゅうひゃくきゅうじゅうきゅうねん'],
+}
+
 const phoneAgeCells = ageBands.flat()
 const phoneHourCells = inReadingOrder(hourRows.flat())
 const phoneMinuteCells = inReadingOrder([...minuteRows.flat(), ...minuteExtras])
+const phoneMonthCells = inReadingOrder(monthRows.flat())
 
 onMounted(async () => {
   const voices = await loadVoices()
@@ -916,6 +996,62 @@ watch(activeSection, () => {
               </tbody>
             </table>
           </div>
+
+          <h4>月</h4>
+          <div class="counter-scroll">
+            <table class="counter-table" lang="ja">
+              <tbody>
+                <tr v-for="(row, rowIndex) in monthRows" :key="rowIndex">
+                  <template v-for="cell in row" :key="cell.label">
+                    <th scope="row">{{ cell.label }}</th>
+                    <td :class="{ irregular: cell.irregular }">
+                      <span v-for="(reading, readingIndex) in cell.readings" :key="readingIndex">{{ reading }}</span>
+                    </td>
+                  </template>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>日</h4>
+          <div class="counter-scroll">
+            <table class="counter-table day-table" lang="ja">
+              <thead>
+                <tr>
+                  <th v-for="day in weekdays" :key="day" scope="col">{{ day }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="(row, rowIndex) in dayRows" :key="rowIndex">
+                  <td v-for="(cell, cellIndex) in row" :key="cellIndex" :class="{ blank: !cell }">
+                    <template v-if="cell">
+                      <span class="day-num">{{ cell.label }}</span>
+                      <span
+                        v-for="(reading, readingIndex) in cell.readings"
+                        :key="readingIndex"
+                        :class="{ irregular: cell.irregular }"
+                      >{{ reading }}</span>
+                    </template>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>年</h4>
+          <p class="counter-note">没有特殊读音，数字后面加「ねん」。</p>
+          <div class="counter-scroll">
+            <table class="counter-table" lang="ja">
+              <tbody>
+                <tr>
+                  <th scope="row">{{ yearExample.label }}</th>
+                  <td>
+                    <span v-for="(reading, readingIndex) in yearExample.readings" :key="readingIndex">{{ reading }}</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           </template>
 
           <div v-else class="phone-counter">
@@ -1020,6 +1156,43 @@ watch(activeSection, () => {
                   <span class="count-label">{{ cell.label }}</span>
                   <span class="count-read" :class="{ irregular: cell.irregular }">
                     <span v-for="(reading, readingIndex) in cell.readings" :key="readingIndex">{{ reading }}</span>
+                  </span>
+                </p>
+              </div>
+            </article>
+
+            <article id="counter-month" class="count-card">
+              <h4>月</h4>
+              <div class="count-lines is-split">
+                <p v-for="cell in phoneMonthCells" :key="cell.label" class="count-line">
+                  <span class="count-label">{{ cell.label }}</span>
+                  <span class="count-read" :class="{ irregular: cell.irregular }">
+                    <span v-for="(reading, readingIndex) in cell.readings" :key="readingIndex">{{ reading }}</span>
+                  </span>
+                </p>
+              </div>
+            </article>
+
+            <article id="counter-day" class="count-card">
+              <h4>日</h4>
+              <div class="count-lines is-split">
+                <p v-for="cell in dayCells" :key="cell.label" class="count-line">
+                  <span class="count-label">{{ cell.label }}</span>
+                  <span class="count-read" :class="{ irregular: cell.irregular }">
+                    <span v-for="(reading, readingIndex) in cell.readings" :key="readingIndex">{{ reading }}</span>
+                  </span>
+                </p>
+              </div>
+            </article>
+
+            <article id="counter-year" class="count-card">
+              <h4>年</h4>
+              <p class="counter-note">没有特殊读音，数字后面加「ねん」。</p>
+              <div class="count-lines">
+                <p class="count-line">
+                  <span class="count-label">{{ yearExample.label }}</span>
+                  <span class="count-read">
+                    <span v-for="(reading, readingIndex) in yearExample.readings" :key="readingIndex">{{ reading }}</span>
                   </span>
                 </p>
               </div>
@@ -1830,6 +2003,26 @@ html[data-layout='phone'] .irregular {
 .counter-table td span {
   display: block;
   line-height: 1.5;
+}
+
+.day-table {
+  width: 100%;
+  min-width: 720px;
+}
+
+.day-table th,
+.day-table td {
+  white-space: normal;
+  vertical-align: top;
+  padding: 8px 6px;
+  font-size: 13px;
+}
+
+.day-num {
+  display: block;
+  margin-bottom: 2px;
+  color: #1c1917;
+  font-weight: 700;
 }
 
 .irregular {
