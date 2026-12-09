@@ -5,7 +5,10 @@ import { Close } from '@element-plus/icons-vue'
 import KanaChart from '@/components/KanaChart.vue'
 import { dakuonChart, handakuonChart, hiraganaChart, youonChart } from '@/data/kana'
 import { posGroups } from '@/data/partOfSpeech'
-import { specialGodanCore, specialGodanRest } from '@/data/specialGodan'
+import { specialGodanCore, specialGodanRest, type SpecialGodan } from '@/data/specialGodan'
+import { kanjiReadings } from '@/data/kanjiReadings'
+import { verbClassSheets } from '@/data/verbClass'
+import { alignRuby } from '@/utils/rubyAlign'
 import {
   collectQuestions,
   generateQuestion,
@@ -29,15 +32,12 @@ const kanaSections = [
   { id: 'counter', label: '量词' },
   { id: 'pos', label: '词性解释' },
   { id: 'special', label: '特殊一类动词' },
+  { id: 'verb3', label: '三类动词' },
+  { id: 'verb2', label: '二类动词' },
+  { id: 'verb1', label: '一类动词' },
 ] as const
 
 type KanaSectionId = (typeof kanaSections)[number]['id']
-
-/** 特殊一类动词按复习顺序分两表。 */
-const specialGroups = [
-  { title: '常用', verbs: specialGodanCore },
-  { title: '其余也是一类', verbs: specialGodanRest },
-]
 
 const route = useRoute()
 const router = useRouter()
@@ -53,6 +53,40 @@ function sectionFromQuery(value: unknown): KanaSectionId {
 }
 
 const activeSection = computed(() => sectionFromQuery(route.query.topic))
+
+/** 书写上的注音，和单词本同一套切分。纯假名上面不标。 */
+function rubyOf(write: string, kana: string) {
+  return alignRuby(write, kana, kanjiReadings)
+}
+
+/** 这一行的动1、动2、动3。单条没写时用整页的标记。 */
+function verbMark(verb: { write: string; tag?: '动1' | '动2' | '动3' }, fallback: '动1' | '动2' | '动3') {
+  return verb.tag ?? fallback
+}
+
+/** 特殊一类动词对照说明，和三类页的 note 用同一格。 */
+function specialNote(verb: SpecialGodan) {
+  return { ...verb, note: verb.unlike }
+}
+
+/** 特殊一类、三类、二类、一类共用一张表。当前页签不是这些时为空。 */
+const verbSheet = computed(() => {
+  if (activeSection.value === 'special') {
+    return {
+      title: '特殊一类动词',
+      lead: '辞书形以「いる」「える」结尾时，多半是二类：去掉る再加ます，如食べる→食べます。下面这些看着一样，词尾る要改成り，标记是动1。拿不准就看否定：一类是「らない」，二类是「ない」。复合词看最后一个动词。',
+      classTag: '动1' as const,
+      groups: [
+        { title: '常用', verbs: specialGodanCore.map(specialNote) },
+        { title: '其余也是一类', verbs: specialGodanRest.map(specialNote) },
+      ],
+    }
+  }
+  if (activeSection.value === 'verb3' || activeSection.value === 'verb2' || activeSection.value === 'verb1') {
+    return verbClassSheets[activeSection.value]
+  }
+  return null
+})
 
 function openSection(id: KanaSectionId) {
   if (id === activeSection.value) return
@@ -1227,33 +1261,43 @@ watch(activeSection, () => {
           </div>
         </section>
 
-        <section v-else-if="activeSection === 'special'" class="kana-special">
-          <h3>特殊一类动词</h3>
-          <p class="special-lead">
-            辞书形以「いる」「える」结尾时，多半是二类：去掉る再加ます，如食べる→食べます。下面这些看着一样，词尾る要改成り，标记是动1。拿不准就看否定：一类是「らない」，二类是「ない」。复合词看最后一个动词。
-          </p>
-          <template v-for="group in specialGroups" :key="group.title">
+        <section v-else-if="verbSheet" class="kana-special">
+          <h3>{{ verbSheet.title }}</h3>
+          <p class="special-lead">{{ verbSheet.lead }}</p>
+          <template v-for="group in verbSheet.groups" :key="group.title">
             <h4>{{ group.title }}</h4>
             <div v-if="phoneLayout" class="special-list">
               <article v-for="verb in group.verbs" :key="verb.write" class="special-card">
                 <p class="special-line">
-                  <span class="special-write" lang="ja">{{ verb.write }}</span>
-                  <span class="special-kana" lang="ja">{{ verb.kana }}</span>
+                  <span class="special-write" lang="ja">
+                    <template v-for="(span, spanIndex) in rubyOf(verb.write, verb.kana)" :key="spanIndex">
+                      <ruby v-if="span.reading">{{ span.base }}<rt>{{ span.reading }}</rt></ruby>
+                      <span v-else>{{ span.base }}</span>
+                    </template>
+                  </span>
                   <span class="special-tag">辞书形</span>
                 </p>
                 <p class="special-line">
-                  <span class="special-write" lang="ja">{{ verb.renyou }}</span>
-                  <span class="special-kana" lang="ja">{{ verb.renyouKana }}</span>
+                  <span class="special-write" lang="ja">
+                    <template v-for="(span, spanIndex) in rubyOf(verb.renyou, verb.renyouKana)" :key="spanIndex">
+                      <ruby v-if="span.reading">{{ span.base }}<rt>{{ span.reading }}</rt></ruby>
+                      <span v-else>{{ span.base }}</span>
+                    </template>
+                  </span>
                   <span class="special-tag">连用形</span>
                 </p>
                 <p class="special-line">
-                  <span class="special-write" lang="ja">{{ verb.masu }}</span>
-                  <span class="special-kana" lang="ja">{{ verb.masuKana }}</span>
-                  <span class="special-tag is-class">动1</span>
+                  <span class="special-write" lang="ja">
+                    <template v-for="(span, spanIndex) in rubyOf(verb.masu, verb.masuKana)" :key="spanIndex">
+                      <ruby v-if="span.reading">{{ span.base }}<rt>{{ span.reading }}</rt></ruby>
+                      <span v-else>{{ span.base }}</span>
+                    </template>
+                  </span>
+                  <span class="special-tag is-class">{{ verbMark(verb, verbSheet.classTag) }}</span>
                 </p>
                 <p class="special-cn">
                   {{ verb.cn }}
-                  <span v-if="verb.unlike">{{ verb.unlike }}</span>
+                  <span v-if="verb.note">{{ verb.note }}</span>
                 </p>
               </article>
             </div>
@@ -1271,21 +1315,33 @@ watch(activeSection, () => {
                 <tbody>
                   <tr v-for="verb in group.verbs" :key="verb.write">
                     <td>
-                      <span class="special-write" lang="ja">{{ verb.write }}</span>
-                      <span class="special-kana" lang="ja">{{ verb.kana }}</span>
+                      <span class="special-write" lang="ja">
+                        <template v-for="(span, spanIndex) in rubyOf(verb.write, verb.kana)" :key="spanIndex">
+                          <ruby v-if="span.reading">{{ span.base }}<rt>{{ span.reading }}</rt></ruby>
+                          <span v-else>{{ span.base }}</span>
+                        </template>
+                      </span>
                     </td>
                     <td>
-                      <span class="special-write" lang="ja">{{ verb.renyou }}</span>
-                      <span class="special-kana" lang="ja">{{ verb.renyouKana }}</span>
+                      <span class="special-write" lang="ja">
+                        <template v-for="(span, spanIndex) in rubyOf(verb.renyou, verb.renyouKana)" :key="spanIndex">
+                          <ruby v-if="span.reading">{{ span.base }}<rt>{{ span.reading }}</rt></ruby>
+                          <span v-else>{{ span.base }}</span>
+                        </template>
+                      </span>
                     </td>
                     <td>
-                      <span class="special-write" lang="ja">{{ verb.masu }}</span>
-                      <span class="special-kana" lang="ja">{{ verb.masuKana }}</span>
+                      <span class="special-write" lang="ja">
+                        <template v-for="(span, spanIndex) in rubyOf(verb.masu, verb.masuKana)" :key="spanIndex">
+                          <ruby v-if="span.reading">{{ span.base }}<rt>{{ span.reading }}</rt></ruby>
+                          <span v-else>{{ span.base }}</span>
+                        </template>
+                      </span>
                     </td>
-                    <td class="special-class">动1</td>
+                    <td class="special-class">{{ verbMark(verb, verbSheet.classTag) }}</td>
                     <td>
                       {{ verb.cn }}
-                      <span v-if="verb.unlike" class="special-unlike">{{ verb.unlike }}</span>
+                      <span v-if="verb.note" class="special-unlike">{{ verb.note }}</span>
                     </td>
                   </tr>
                 </tbody>
@@ -2505,15 +2561,24 @@ html[data-layout='phone'] .irregular {
   font-weight: 700;
 }
 
-.special-table .special-write {
-  display: block;
+.special-write {
   font-weight: 700;
 }
 
-.special-table .special-kana {
-  display: block;
-  color: #78716c;
-  font-size: 12px;
+.special-write:has(ruby) {
+  line-height: 2;
+}
+
+.special-write ruby {
+  ruby-position: over;
+  font-weight: 700;
+}
+
+.special-write rt {
+  font-size: 0.62em;
+  font-weight: 500;
+  line-height: 1;
+  color: #909399;
 }
 
 .special-class {
@@ -2548,15 +2613,6 @@ html[data-layout='phone'] .irregular {
   align-items: baseline;
   gap: 4px 8px;
   margin: 0 0 4px;
-}
-
-.special-line .special-write {
-  font-weight: 700;
-}
-
-.special-line .special-kana {
-  color: #8a8478;
-  font-size: 13px;
 }
 
 .special-tag {
