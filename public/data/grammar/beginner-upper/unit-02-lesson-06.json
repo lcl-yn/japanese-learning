@@ -26,11 +26,7 @@
         },
         {
           "type": "text",
-          "text": "へ",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -38,8 +34,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "へ"
         },
         {
           "type": "text",
@@ -47,11 +47,7 @@
         },
         {
           "type": "text",
-          "text": "え",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -59,8 +55,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "え"
         },
         {
           "type": "text",
@@ -80,11 +80,7 @@
         },
         {
           "type": "text",
-          "text": "场所名词 + へ + 移动动词",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -92,8 +88,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "场所名词 + へ + 移动动词"
         }
       ]
     },
@@ -133,12 +133,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -162,12 +162,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -184,7 +184,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -207,7 +208,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -235,7 +237,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -258,7 +261,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -286,7 +290,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -309,7 +314,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -337,7 +343,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -360,7 +367,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -406,11 +414,7 @@
         },
         {
           "type": "text",
-          "text": "どこへ",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -418,8 +422,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "どこへ"
         },
         {
           "type": "text",
@@ -451,12 +459,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -480,12 +488,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -502,7 +510,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -525,7 +534,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -553,7 +563,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -576,7 +587,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -604,7 +616,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -627,7 +640,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -655,7 +669,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -678,7 +693,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -735,12 +751,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -764,12 +780,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -786,7 +802,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -821,7 +838,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -861,7 +879,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -896,7 +915,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -936,7 +956,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -971,7 +992,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1011,7 +1033,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1046,7 +1069,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1115,12 +1139,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -1144,12 +1168,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -1166,7 +1190,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1201,7 +1226,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1255,11 +1281,7 @@
       "content": [
         {
           "type": "text",
-          "text": "と",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -1267,8 +1289,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "と"
         },
         {
           "type": "text",
@@ -1288,11 +1314,7 @@
         },
         {
           "type": "text",
-          "text": "人名 + と + 动词",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -1300,8 +1322,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "人名 + と + 动词"
         }
       ]
     },
@@ -1317,11 +1343,7 @@
         },
         {
           "type": "text",
-          "text": "いっしょに",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -1329,8 +1351,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "いっしょに"
         },
         {
           "type": "text",
@@ -1362,12 +1388,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -1391,12 +1417,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -1413,7 +1439,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1436,7 +1463,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1464,7 +1492,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1487,7 +1516,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1515,7 +1545,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1538,7 +1569,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1584,11 +1616,7 @@
         },
         {
           "type": "text",
-          "text": "だれと",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -1596,8 +1624,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "だれと"
         },
         {
           "type": "text",
@@ -1629,12 +1661,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -1658,12 +1690,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -1680,7 +1712,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1715,7 +1748,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1755,7 +1789,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1790,7 +1825,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1830,7 +1866,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1865,7 +1902,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -1923,11 +1961,7 @@
         },
         {
           "type": "text",
-          "text": "で",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -1935,8 +1969,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "で"
         },
         {
           "type": "text",
@@ -1956,11 +1994,7 @@
         },
         {
           "type": "text",
-          "text": "交通工具 + で + 动词",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -1968,8 +2002,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "交通工具 + で + 动词"
         }
       ]
     },
@@ -1997,12 +2035,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -2026,12 +2064,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -2048,7 +2086,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2071,7 +2110,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2099,7 +2139,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2122,7 +2163,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2150,7 +2192,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2173,7 +2216,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2219,11 +2263,7 @@
         },
         {
           "type": "text",
-          "text": "歩いて",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -2231,8 +2271,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "歩いて"
         },
         {
           "type": "text",
@@ -2240,12 +2284,12 @@
         },
         {
           "type": "text",
-          "text": "不加「で」",
           "marks": [
             {
               "type": "bold"
             }
-          ]
+          ],
+          "text": "不加「で」"
         },
         {
           "type": "text",
@@ -2277,12 +2321,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "说法",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "说法"
                     }
                   ]
                 }
@@ -2306,12 +2350,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "例子",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "例子"
                     }
                   ]
                 }
@@ -2335,12 +2379,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "说明",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "说明"
                     }
                   ]
                 }
@@ -2357,7 +2401,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2372,11 +2417,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "歩いて",
                       "marks": [
-                        {
-                          "type": "bold"
-                        },
                         {
                           "type": "textStyle",
                           "attrs": {
@@ -2384,8 +2425,12 @@
                             "fontFamily": null,
                             "fontSize": null
                           }
+                        },
+                        {
+                          "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "歩いて"
                     },
                     {
                       "type": "text",
@@ -2401,7 +2446,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2424,7 +2470,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2452,7 +2499,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2475,7 +2523,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2498,7 +2547,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2526,7 +2576,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2549,7 +2600,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2572,7 +2624,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2618,11 +2671,7 @@
         },
         {
           "type": "text",
-          "text": "何で",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -2630,8 +2679,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "何で"
         },
         {
           "type": "text",
@@ -2639,11 +2692,7 @@
         },
         {
           "type": "text",
-          "text": "なに/なん 都可以，但是推荐读 なに",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -2651,8 +2700,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "なに/なん 都可以，但是推荐读 なに"
         },
         {
           "type": "text",
@@ -2684,12 +2737,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -2713,12 +2766,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -2735,7 +2788,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2770,7 +2824,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2810,7 +2865,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2845,7 +2901,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2885,7 +2942,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2920,7 +2978,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2960,7 +3019,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -2983,7 +3043,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3025,11 +3086,7 @@
       "content": [
         {
           "type": "text",
-          "text": "から",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -3037,8 +3094,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "から"
         },
         {
           "type": "text",
@@ -3046,11 +3107,7 @@
         },
         {
           "type": "text",
-          "text": "まで",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -3058,8 +3115,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "まで"
         },
         {
           "type": "text",
@@ -3079,11 +3140,7 @@
         },
         {
           "type": "text",
-          "text": "场所 + から + 场所 + まで + 动词",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -3091,8 +3148,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "场所 + から + 场所 + まで + 动词"
         }
       ]
     },
@@ -3132,12 +3193,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "类型",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "类型"
                     }
                   ]
                 }
@@ -3161,12 +3222,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -3190,12 +3251,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -3212,7 +3273,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3235,7 +3297,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3258,7 +3321,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3286,7 +3350,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3309,7 +3374,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3332,7 +3398,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3360,7 +3427,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3383,7 +3451,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3406,7 +3475,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3463,12 +3533,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -3492,12 +3562,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -3514,7 +3584,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3537,7 +3608,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3565,7 +3637,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3588,7 +3661,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3616,7 +3690,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3639,7 +3714,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3681,11 +3757,7 @@
       "content": [
         {
           "type": "text",
-          "text": "へ",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -3693,8 +3765,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "へ"
         },
         {
           "type": "text",
@@ -3702,11 +3778,7 @@
         },
         {
           "type": "text",
-          "text": "まで",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -3714,8 +3786,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "まで"
         },
         {
           "type": "text",
@@ -3723,11 +3799,7 @@
         },
         {
           "type": "text",
-          "text": "から",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -3735,12 +3807,180 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "から"
         },
         {
           "type": "text",
           "text": "强调出发地。"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "content": [
+        {
+          "type": "tableRow",
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "colwidth": null,
+                "align": "left",
+                "backgroundColor": null
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "どこまで行きましたか"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "colwidth": null,
+                "align": "left",
+                "backgroundColor": null
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "强调“到哪个范围/尽头”，带一点“走了多远”的意味；也常等于“去哪儿了”"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "colwidth": null,
+                "align": "left",
+                "backgroundColor": null
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "どこへ行きましたか"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "colwidth": null,
+                "align": "left",
+                "backgroundColor": null
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "单纯问方向、目的地，最中性"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "colwidth": null,
+                "align": "left",
+                "backgroundColor": null
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "どこに行きましたか"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "colwidth": null,
+                "align": "left",
+                "backgroundColor": null
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "textAlign": null
+                  },
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "问去了哪里，和「へ」接近，口语更常见"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -3768,12 +4008,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -3797,12 +4037,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -3826,12 +4066,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "侧重点",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "侧重点"
                     }
                   ]
                 }
@@ -3848,7 +4088,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3871,7 +4112,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3894,7 +4136,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3922,7 +4165,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3945,7 +4189,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3968,7 +4213,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -3996,7 +4242,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4019,7 +4266,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4042,7 +4290,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4070,7 +4319,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4093,7 +4343,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4116,7 +4367,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4174,11 +4426,7 @@
         },
         {
           "type": "text",
-          "text": "时间 → 同伴 → 方式 → 目的地",
           "marks": [
-            {
-              "type": "bold"
-            },
             {
               "type": "textStyle",
               "attrs": {
@@ -4186,8 +4434,12 @@
                 "fontFamily": null,
                 "fontSize": null
               }
+            },
+            {
+              "type": "bold"
             }
-          ]
+          ],
+          "text": "时间 → 同伴 → 方式 → 目的地"
         },
         {
           "type": "text",
@@ -4219,12 +4471,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -4248,12 +4500,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -4270,7 +4522,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4293,7 +4546,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4321,7 +4575,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4344,7 +4599,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4415,12 +4671,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "日语",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "日语"
                     }
                   ]
                 }
@@ -4444,12 +4700,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "中文",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "中文"
                     }
                   ]
                 }
@@ -4466,7 +4722,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4489,7 +4746,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4517,7 +4775,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4540,7 +4799,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4568,7 +4828,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4591,7 +4852,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4619,7 +4881,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4642,7 +4905,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4700,12 +4964,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "问",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "问"
                     }
                   ]
                 }
@@ -4729,12 +4993,12 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "答",
                       "marks": [
                         {
                           "type": "bold"
                         }
-                      ]
+                      ],
+                      "text": "答"
                     }
                   ]
                 }
@@ -4751,7 +5015,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4786,7 +5051,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4826,7 +5092,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4861,7 +5128,8 @@
                 "colspan": 1,
                 "rowspan": 1,
                 "colwidth": null,
-                "align": null
+                "align": null,
+                "backgroundColor": null
               },
               "content": [
                 {
@@ -4893,6 +5161,12 @@
           ]
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      }
     }
   ]
 }
