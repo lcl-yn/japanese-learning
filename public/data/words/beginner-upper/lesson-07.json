@@ -32,6 +32,78 @@
         "scale": "①"
     },
     {
+        "cn": "果汁",
+        "jp": "ジュース",
+        "jp_write": "ジュース",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "牛奶",
+        "jp": "ぎゅうにゅう",
+        "jp_write": "牛乳",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "乌龙茶",
+        "jp": "ウーロンちゃ",
+        "jp_write": "ウーロン茶",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "红茶",
+        "jp": "こうちゃ",
+        "jp_write": "紅茶",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "绿茶",
+        "jp": "りょくちゃ",
+        "jp_write": "緑茶",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "抹茶",
+        "jp": "まっちゃ",
+        "jp_write": "抹茶",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "清酒",
+        "jp": "せいしゅ",
+        "jp_write": "清酒",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": ""
+    },
+    {
+        "cn": "烧酒",
+        "jp": "しょうちゅう",
+        "jp_write": "焼酎",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "青梅酒",
+        "jp": "うめしゅ",
+        "jp_write": "梅酒",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": ""
+    },
+    {
         "cn": "面包",
         "jp": "パン",
         "jp_write": "パン",
@@ -64,6 +136,46 @@
         "scale": "③"
     },
     {
+        "cn": "早饭",
+        "jp": "あさごはん",
+        "jp_write": "朝ご飯",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "晚饭",
+        "jp": "ばんごはん",
+        "jp_write": "晩ご飯",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "早餐",
+        "jp": "ちょうしょく",
+        "jp_write": "朝食",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "午餐",
+        "jp": "ちゅうしょく",
+        "jp_write": "昼食",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "晚餐",
+        "jp": "ゆうしょく",
+        "jp_write": "夕食",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
         "cn": "盒饭",
         "jp": "おべんとう",
         "jp_write": "お弁当",
@@ -94,6 +206,38 @@
         "describe": "",
         "part_of_speech": "名",
         "scale": ""
+    },
+    {
+        "cn": "牛肉盖饭",
+        "jp": "ぎゅうどん",
+        "jp_write": "牛丼",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": ""
+    },
+    {
+        "cn": "天妇罗盖饭",
+        "jp": "てんどん",
+        "jp_write": "天丼",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": ""
+    },
+    {
+        "cn": "鳗鱼盖饭",
+        "jp": "うなどん",
+        "jp_write": "鰻丼",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": ""
+    },
+    {
+        "cn": "套餐",
+        "jp": "ていしょく",
+        "jp_write": "定食",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
     },
     {
         "cn": "咖喱(饭)",
@@ -192,6 +336,22 @@
         "scale": "⓪"
     },
     {
+        "cn": "信,书信",
+        "jp": "レター",
+        "jp_write": "レター",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "情书",
+        "jp": "ラブレター",
+        "jp_write": "ラブレター",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": ""
+    },
+    {
         "cn": "CD",
         "jp": "シーディー",
         "jp_write": "ＣＤ",
@@ -233,83 +393,183 @@
     },
     {
         "cn": "喝",
-        "jp": "のみます",
-        "jp_write": "飲みます",
+        "jp": "のむ",
+        "jp_write": "飲む",
         "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "①",
+        "renyou_form": {
+            "jp": "のみ",
+            "jp_write": "飲み",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "のみます",
+            "jp_write": "飲みます",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "买",
-        "jp": "かいます",
-        "jp_write": "買います",
+        "jp": "かう",
+        "jp_write": "買う",
         "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "⓪",
+        "renyou_form": {
+            "jp": "かい",
+            "jp_write": "買い",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "かいます",
+            "jp_write": "買います",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "拍照,拍摄",
-        "jp": "とります",
-        "jp_write": "撮ります",
+        "jp": "とる",
+        "jp_write": "撮る",
         "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "①",
+        "renyou_form": {
+            "jp": "とり",
+            "jp_write": "撮り",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "とります",
+            "jp_write": "撮ります",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "写",
-        "jp": "かきます",
-        "jp_write": "書きます",
+        "jp": "かく",
+        "jp_write": "書く",
         "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "①",
+        "renyou_form": {
+            "jp": "かき",
+            "jp_write": "書き",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "かきます",
+            "jp_write": "書きます",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "读",
-        "jp": "よみます",
-        "jp_write": "読みます",
-        "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "jp": "よむ",
+        "jp_write": "読む",
+        "describe": "一类动词,他动词\n强调看或阅读，文字性的东西",
+        "part_of_speech": "辞书形",
+        "scale": "①",
+        "renyou_form": {
+            "jp": "よみ",
+            "jp_write": "読み",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "よみます",
+            "jp_write": "読みます",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "听",
-        "jp": "ききます",
-        "jp_write": "聞きます",
+        "jp": "きく",
+        "jp_write": "聞く",
         "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "⓪",
+        "renyou_form": {
+            "jp": "きき",
+            "jp_write": "聞き",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "ききます",
+            "jp_write": "聞きます",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "吃",
-        "jp": "たべます",
-        "jp_write": "食べます",
+        "jp": "たべる",
+        "jp_write": "食べる",
         "describe": "二类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "②",
+        "renyou_form": {
+            "jp": "たべ",
+            "jp_write": "食べ",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "たべます",
+            "jp_write": "食べます",
+            "part_of_speech": "动2"
+        }
     },
     {
         "cn": "看",
-        "jp": "みます",
-        "jp_write": "見ます",
-        "describe": "二类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "jp": "みる",
+        "jp_write": "見る",
+        "describe": "二类动词,他动词\n强调影像类或事实存在的东西，如看电影",
+        "part_of_speech": "辞书形",
+        "scale": "①",
+        "renyou_form": {
+            "jp": "み",
+            "jp_write": "見",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "みます",
+            "jp_write": "見ます",
+            "part_of_speech": "动2"
+        }
     },
     {
         "cn": "干,做",
-        "jp": "します",
-        "jp_write": "します",
+        "jp": "する",
+        "jp_write": "する",
         "describe": "三类动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "⓪",
+        "renyou_form": {
+            "jp": "し",
+            "jp_write": "し",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "します",
+            "jp_write": "します",
+            "part_of_speech": "动3"
+        }
     },
     {
         "cn": "打扫,扫除",
-        "jp": "そうじします",
-        "jp_write": "掃除します",
+        "jp": "そうじする",
+        "jp_write": "掃除する",
         "describe": "三类动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "そうじし",
+            "jp_write": "掃除し",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "そうじします",
+            "jp_write": "掃除します",
+            "part_of_speech": "动3"
+        }
     },
     {
         "cn": "从现在起,今后",
@@ -403,7 +663,7 @@
         "cn": "我知道了",
         "jp": "かしこまりました",
         "jp_write": "かしこまりました",
-        "describe": "",
+        "describe": "更常用于服务业中",
         "part_of_speech": "寒暄语",
         "scale": ""
     },
@@ -427,7 +687,7 @@
         "cn": "上午",
         "jp": "ごぜんちゅう",
         "jp_write": "午前中",
-        "describe": "",
+        "describe": "主要表达上午的某一时段，主要表达时间范围",
         "part_of_speech": "词组",
         "scale": "⓪"
     }
