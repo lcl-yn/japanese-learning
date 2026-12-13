@@ -163,7 +163,7 @@
         "cn": "车",
         "jp": "くるま",
         "jp_write": "車",
-        "describe": "",
+        "describe": "日常大多指小汽车、私家车",
         "part_of_speech": "名",
         "scale": "⓪"
     },
@@ -216,10 +216,10 @@
         "scale": "⓪"
     },
     {
-        "cn": "(敬称)位,人",
+        "cn": "人",
         "jp": "かた",
         "jp_write": "方",
-        "describe": "人的敬称，比「人」客气",
+        "describe": "人（ひと）​ 的尊敬语，比「ひと」客气",
         "part_of_speech": "名",
         "scale": "②"
     },
@@ -283,7 +283,7 @@
         "cn": "那,那个(靠近对方)",
         "jp": "それ",
         "jp_write": "それ",
-        "describe": "指离听话人近的事物",
+        "describe": "指离听话人近的事物\n拓展：\nそれでは：那么、接下来",
         "part_of_speech": "代词",
         "scale": "①"
     },

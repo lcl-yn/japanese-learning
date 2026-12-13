@@ -27,7 +27,7 @@
         "cn": "葡萄酒",
         "jp": "ワイン",
         "jp_write": "ワイン",
-        "describe": "",
+        "describe": "外来语：wain",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -35,7 +35,7 @@
         "cn": "果汁",
         "jp": "ジュース",
         "jp_write": "ジュース",
-        "describe": "",
+        "describe": "外来语：Juice",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -43,7 +43,7 @@
         "cn": "牛奶",
         "jp": "ぎゅうにゅう",
         "jp_write": "牛乳",
-        "describe": "",
+        "describe": "「ミルク」来自英语 milk，外来语，口语或商品名中常用；也可泛指奶类原料",
         "part_of_speech": "名",
         "scale": "⓪"
     },
@@ -88,14 +88,6 @@
         "scale": ""
     },
     {
-        "cn": "烧酒",
-        "jp": "しょうちゅう",
-        "jp_write": "焼酎",
-        "describe": "",
-        "part_of_speech": "名",
-        "scale": "③"
-    },
-    {
         "cn": "青梅酒",
         "jp": "うめしゅ",
         "jp_write": "梅酒",
@@ -104,10 +96,18 @@
         "scale": ""
     },
     {
+        "cn": "烧酒",
+        "jp": "しょうちゅう",
+        "jp_write": "焼酎",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
         "cn": "面包",
         "jp": "パン",
         "jp_write": "パン",
-        "describe": "",
+        "describe": "外来语：葡萄牙语 pão",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -115,7 +115,7 @@
         "cn": "蛋糕",
         "jp": "ケーキ",
         "jp_write": "ケーキ",
-        "describe": "",
+        "describe": "外来语：cake",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -128,17 +128,17 @@
         "scale": "⓪"
     },
     {
-        "cn": "午饭",
-        "jp": "ひるごはん",
-        "jp_write": "昼ご飯",
+        "cn": "早饭",
+        "jp": "あさごはん",
+        "jp_write": "朝ご飯",
         "describe": "",
         "part_of_speech": "名",
         "scale": "③"
     },
     {
-        "cn": "早饭",
-        "jp": "あさごはん",
-        "jp_write": "朝ご飯",
+        "cn": "午饭",
+        "jp": "ひるごはん",
+        "jp_write": "昼ご飯",
         "describe": "",
         "part_of_speech": "名",
         "scale": "③"
