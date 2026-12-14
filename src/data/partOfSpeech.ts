@@ -1,3 +1,5 @@
+import type { Word } from '@/types/word'
+
 /** 一条例句。纯假名时 kana 留空，页面不再重复读音。 */
 export interface PosExample {
   write: string
@@ -272,3 +274,50 @@ export const posGroups: PosGroup[] = [
     ],
   },
 ]
+
+/** 词性标记里的分隔符：词条上会写成「感叹词,副词」这样的组合。 */
+const PART_SEPARATOR = /[,，]/
+
+/** 词性解释里出现的标记，也是筛选下拉框里的顺序。 */
+const POS_ORDER = posGroups.flatMap((group) => group.items).map((item) => item.tag)
+
+/**
+ * 把词性标记拆开，去掉空白。
+ *
+ * @param value 词条上的词性标记
+ * @return 组合标记拆成的一项或多项
+ */
+export function splitPartOfSpeech(value: string): string[] {
+  return value
+    .split(PART_SEPARATOR)
+    .map((tag) => tag.trim())
+    .filter(Boolean)
+}
+
+/**
+ * 一条词在主词、连用形和ます形上出现的全部词性。
+ *
+ * @param word 词条
+ * @return 三个位置上的词性标记，不去重
+ */
+export function wordPartOfSpeech(word: Word): string[] {
+  return [
+    ...splitPartOfSpeech(word.part_of_speech),
+    ...splitPartOfSpeech(word.renyou_form?.part_of_speech ?? ''),
+    ...splitPartOfSpeech(word.verb_form?.part_of_speech ?? ''),
+  ]
+}
+
+/**
+ * 下拉框里的词性选项，先按词性解释的顺序，再补上词库里多出来的标记。
+ *
+ * @param words 词库里的全部词条
+ * @return 去重后的词性标记
+ */
+export function partOfSpeechOptions(words: Word[]): string[] {
+  const found = new Set(words.flatMap(wordPartOfSpeech))
+  const extra = [...found]
+    .filter((tag) => !POS_ORDER.includes(tag))
+    .sort((a, b) => a.localeCompare(b, 'zh'))
+  return [...POS_ORDER.filter((tag) => found.has(tag)), ...extra]
+}

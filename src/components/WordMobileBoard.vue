@@ -23,6 +23,9 @@ const ALL_BOOKS = 'all'
 /** 与单词本一致：不缩到某一个单元。 */
 const ALL_UNITS = 0
 
+/** 与单词本一致：不限定词性。 */
+const ALL_PARTS = 'all'
+
 /** 输入法组字时回车的 keyCode，只确认候选，不关闭搜索。 */
 const IME_PROCESS_KEY = 229
 
@@ -48,6 +51,8 @@ const props = defineProps<{
   bookId: string
   unitId: number
   lessonId: number
+  partId: string
+  partOptions: string[]
   showChinese: boolean
   showJpWrite: boolean
   showJapanese: boolean
@@ -63,6 +68,7 @@ const emit = defineEmits<{
       bookId: string
       unitId: number
       lessonId: number
+      partId: string
       showChinese: boolean
       showJpWrite: boolean
       showJapanese: boolean
@@ -98,6 +104,7 @@ let moreObserver: IntersectionObserver | null = null
 const draftBookId = ref(ALL_BOOKS)
 const draftUnitId = ref(ALL_UNITS)
 const draftLessonId = ref(0)
+const draftPartId = ref(ALL_PARTS)
 const draftShowChinese = ref(true)
 const draftShowJpWrite = ref(true)
 const draftShowJapanese = ref(true)
@@ -121,6 +128,7 @@ const scopeLabel = computed(() => {
   const parts = [book?.name ?? '全部册']
   if (props.bookId !== ALL_BOOKS) parts.push(unit?.name ?? '全部单元')
   if (props.bookId !== ALL_BOOKS && props.unitId !== ALL_UNITS) parts.push(lessonName ?? '全部课')
+  if (props.partId !== ALL_PARTS) parts.push(props.partId)
   return parts.join(' · ')
 })
 
@@ -369,12 +377,13 @@ function clearSearch() {
   emit('search', '')
 }
 
-/** 顶栏选课只改册、单元、课；筛选只改显示和语音。打开时先抄上当前值，避免确定时把另一组清掉。 */
+/** 顶栏选课改册、单元、课和词性；筛选只改显示和语音。打开时先抄上当前值，避免确定时把另一组清掉。 */
 function openDrawer(mode: 'course' | 'filter') {
   drawerMode.value = mode
   draftBookId.value = props.bookId
   draftUnitId.value = props.unitId
   draftLessonId.value = props.lessonId
+  draftPartId.value = props.partId
   draftShowChinese.value = props.showChinese
   draftShowJpWrite.value = props.showJpWrite
   draftShowJapanese.value = props.showJapanese
@@ -404,11 +413,16 @@ function onDraftLesson(nextLessonId: number) {
   draftLessonId.value = nextLessonId
 }
 
+function onDraftPart(nextPartId: string) {
+  draftPartId.value = nextPartId
+}
+
 function resetDraft() {
   if (drawerMode.value === 'course') {
     draftBookId.value = ALL_BOOKS
     draftUnitId.value = ALL_UNITS
     draftLessonId.value = 0
+    draftPartId.value = ALL_PARTS
     return
   }
   draftShowChinese.value = true
@@ -422,6 +436,7 @@ function confirmFilter() {
     bookId: draftBookId.value,
     unitId: draftBookId.value === ALL_BOOKS ? ALL_UNITS : draftUnitId.value,
     lessonId: draftBookId.value === ALL_BOOKS || draftUnitId.value === ALL_UNITS ? 0 : draftLessonId.value,
+    partId: draftPartId.value,
     showChinese: draftShowChinese.value,
     showJpWrite: draftShowJpWrite.value,
     showJapanese: draftShowJapanese.value,
@@ -1118,6 +1133,13 @@ function showExpandedForms(word: Word) {
         >
           <el-option label="全部" :value="0" />
           <el-option v-for="lesson in draftLessons" :key="lesson.key" :label="lesson.name" :value="lesson.lesson" />
+        </el-select>
+      </label>
+      <label class="field">
+        <span>词性</span>
+        <el-select :model-value="draftPartId" @change="onDraftPart">
+          <el-option label="全部词性" :value="ALL_PARTS" />
+          <el-option v-for="part in partOptions" :key="part" :label="part" :value="part" />
         </el-select>
       </label>
       </template>

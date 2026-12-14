@@ -5,6 +5,7 @@ import { CircleClose, Search } from '@element-plus/icons-vue'
 import PracticeSession from '@/components/PracticeSession.vue'
 import WordListTable from '@/components/WordListTable.vue'
 import WordMobileBoard from '@/components/WordMobileBoard.vue'
+import { partOfSpeechOptions, wordPartOfSpeech } from '@/data/partOfSpeech'
 import { saveNewWord, saveUpdatedWord } from '@/services/wordSave'
 import { useWordsStore } from '@/stores/words'
 import type { Word } from '@/types/word'
@@ -24,6 +25,9 @@ const ALL_BOOKS = 'all'
 
 /** 单词本里「全部单元」的取值。 */
 const ALL_UNITS = 0
+
+/** 单词本里「全部词性」的取值。 */
+const ALL_PARTS = 'all'
 
 const wordsStore = useWordsStore()
 
@@ -46,6 +50,7 @@ function startingUnit(nextBookId: string) {
 const bookId = ref(startingBook())
 const unitId = ref(startingUnit(bookId.value))
 const lessonId = ref(0)
+const partId = ref(ALL_PARTS)
 
 const canAddWord = import.meta.env.DEV
 
@@ -226,16 +231,21 @@ const lessons = computed(() => {
 const cnDraft = ref('')
 const cnQuery = ref('')
 
+const partOptions = computed(() => partOfSpeechOptions(wordsStore.allWords))
+
 const listedWords = computed(() =>
   wordsStore.allWords.filter((word) => {
     if (bookId.value !== ALL_BOOKS && word.bookId !== bookId.value) return false
     if (unitId.value !== ALL_UNITS && word.unit !== unitId.value) return false
     if (lessonId.value !== 0 && word.lesson !== lessonId.value) return false
+    if (partId.value !== ALL_PARTS && !wordPartOfSpeech(word).includes(partId.value)) return false
     return matchesCnPrefix(word.cn, cnQuery.value)
   }),
 )
 
-const scopeKey = computed(() => `${bookId.value}:${unitId.value}:${lessonId.value}:${cnQuery.value}`)
+const scopeKey = computed(
+  () => `${bookId.value}:${unitId.value}:${lessonId.value}:${partId.value}:${cnQuery.value}`,
+)
 
 function applyCnSearch() {
   cnQuery.value = cnDraft.value.trim()
@@ -272,6 +282,10 @@ function onLessonChange(nextLessonId: number) {
   lessonId.value = nextLessonId
 }
 
+function onPartChange(nextPartId: string) {
+  partId.value = nextPartId
+}
+
 const examMode = ref(false)
 
 function onMobileSearch(query: string) {
@@ -283,6 +297,7 @@ function applyMobileFilter(value: {
   bookId: string
   unitId: number
   lessonId: number
+  partId: string
   showChinese: boolean
   showJpWrite: boolean
   showJapanese: boolean
@@ -291,6 +306,7 @@ function applyMobileFilter(value: {
   bookId.value = value.bookId
   unitId.value = value.unitId
   lessonId.value = value.lessonId
+  partId.value = value.partId
   showChinese.value = value.showChinese
   showJpWrite.value = value.showJpWrite
   showJapanese.value = value.showJapanese
@@ -356,6 +372,8 @@ onMounted(async () => {
         :book-id="bookId"
         :unit-id="unitId"
         :lesson-id="lessonId"
+        :part-id="partId"
+        :part-options="partOptions"
         :show-chinese="showChinese"
         :show-jp-write="showJpWrite"
         :show-japanese="showJapanese"
@@ -403,6 +421,15 @@ onMounted(async () => {
         >
           <el-option label="全部" :value="0" />
           <el-option v-for="lesson in lessons" :key="lesson.key" :label="lesson.name" :value="lesson.lesson" />
+        </el-select>
+        <el-select
+          class="scope-select part-select"
+          :model-value="partId"
+          placeholder="词性"
+          @change="onPartChange"
+        >
+          <el-option label="全部词性" :value="ALL_PARTS" />
+          <el-option v-for="part in partOptions" :key="part" :label="part" :value="part" />
         </el-select>
         <el-input
           v-model="cnDraft"
@@ -603,6 +630,10 @@ onMounted(async () => {
 
 .lesson-select {
   width: 200px;
+}
+
+.part-select {
+  width: 120px;
 }
 
 .cn-search {
