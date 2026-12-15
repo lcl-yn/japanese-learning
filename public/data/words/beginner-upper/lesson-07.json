@@ -392,6 +392,42 @@
         "scale": "①"
     },
     {
+        "cn": "干,做",
+        "jp": "する",
+        "jp_write": "する",
+        "describe": "三类动词",
+        "part_of_speech": "辞书形",
+        "scale": "⓪",
+        "renyou_form": {
+            "jp": "し",
+            "jp_write": "し",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "します",
+            "jp_write": "します",
+            "part_of_speech": "动3"
+        }
+    },
+    {
+        "cn": "吃",
+        "jp": "たべる",
+        "jp_write": "食べる",
+        "describe": "二类动词,他动词",
+        "part_of_speech": "辞书形",
+        "scale": "②",
+        "renyou_form": {
+            "jp": "たべ",
+            "jp_write": "食べ",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "たべます",
+            "jp_write": "食べます",
+            "part_of_speech": "动2"
+        }
+    },
+    {
         "cn": "喝",
         "jp": "のむ",
         "jp_write": "飲む",
@@ -424,6 +460,24 @@
         "verb_form": {
             "jp": "かいます",
             "jp_write": "買います",
+            "part_of_speech": "动1"
+        }
+    },
+    {
+        "cn": "卖",
+        "jp": "うる",
+        "jp_write": "売る",
+        "describe": "一类动词,他动词",
+        "part_of_speech": "辞书形",
+        "scale": "①",
+        "renyou_form": {
+            "jp": "うり",
+            "jp_write": "売り",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "うります",
+            "jp_write": "売ります",
             "part_of_speech": "动1"
         }
     },
@@ -500,24 +554,6 @@
         }
     },
     {
-        "cn": "吃",
-        "jp": "たべる",
-        "jp_write": "食べる",
-        "describe": "二类动词,他动词",
-        "part_of_speech": "辞书形",
-        "scale": "②",
-        "renyou_form": {
-            "jp": "たべ",
-            "jp_write": "食べ",
-            "part_of_speech": "连用形"
-        },
-        "verb_form": {
-            "jp": "たべます",
-            "jp_write": "食べます",
-            "part_of_speech": "动2"
-        }
-    },
-    {
         "cn": "看",
         "jp": "みる",
         "jp_write": "見る",
@@ -533,24 +569,6 @@
             "jp": "みます",
             "jp_write": "見ます",
             "part_of_speech": "动2"
-        }
-    },
-    {
-        "cn": "干,做",
-        "jp": "する",
-        "jp_write": "する",
-        "describe": "三类动词",
-        "part_of_speech": "辞书形",
-        "scale": "⓪",
-        "renyou_form": {
-            "jp": "し",
-            "jp_write": "し",
-            "part_of_speech": "连用形"
-        },
-        "verb_form": {
-            "jp": "します",
-            "jp_write": "します",
-            "part_of_speech": "动3"
         }
     },
     {
