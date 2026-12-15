@@ -482,38 +482,38 @@
         }
     },
     {
-        "cn": "拍照,拍摄",
-        "jp": "とる",
-        "jp_write": "撮る",
+        "cn": "听",
+        "jp": "きく",
+        "jp_write": "聞く",
         "describe": "一类动词,他动词",
         "part_of_speech": "辞书形",
-        "scale": "①",
+        "scale": "⓪",
         "renyou_form": {
-            "jp": "とり",
-            "jp_write": "撮り",
+            "jp": "きき",
+            "jp_write": "聞き",
             "part_of_speech": "连用形"
         },
         "verb_form": {
-            "jp": "とります",
-            "jp_write": "撮ります",
+            "jp": "ききます",
+            "jp_write": "聞きます",
             "part_of_speech": "动1"
         }
     },
     {
-        "cn": "写",
-        "jp": "かく",
-        "jp_write": "書く",
+        "cn": "说",
+        "jp": "いう",
+        "jp_write": "言う",
         "describe": "一类动词,他动词",
         "part_of_speech": "辞书形",
-        "scale": "①",
+        "scale": "⓪",
         "renyou_form": {
-            "jp": "かき",
-            "jp_write": "書き",
+            "jp": "いい",
+            "jp_write": "言い",
             "part_of_speech": "连用形"
         },
         "verb_form": {
-            "jp": "かきます",
-            "jp_write": "書きます",
+            "jp": "いいます",
+            "jp_write": "言います",
             "part_of_speech": "动1"
         }
     },
@@ -536,20 +536,20 @@
         }
     },
     {
-        "cn": "听",
-        "jp": "きく",
-        "jp_write": "聞く",
+        "cn": "写",
+        "jp": "かく",
+        "jp_write": "書く",
         "describe": "一类动词,他动词",
         "part_of_speech": "辞书形",
-        "scale": "⓪",
+        "scale": "①",
         "renyou_form": {
-            "jp": "きき",
-            "jp_write": "聞き",
+            "jp": "かき",
+            "jp_write": "書き",
             "part_of_speech": "连用形"
         },
         "verb_form": {
-            "jp": "ききます",
-            "jp_write": "聞きます",
+            "jp": "かきます",
+            "jp_write": "書きます",
             "part_of_speech": "动1"
         }
     },
@@ -569,6 +569,24 @@
             "jp": "みます",
             "jp_write": "見ます",
             "part_of_speech": "动2"
+        }
+    },
+    {
+        "cn": "拍照,拍摄",
+        "jp": "とる",
+        "jp_write": "撮る",
+        "describe": "一类动词,他动词",
+        "part_of_speech": "辞书形",
+        "scale": "①",
+        "renyou_form": {
+            "jp": "とり",
+            "jp_write": "撮り",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "とります",
+            "jp_write": "撮ります",
+            "part_of_speech": "动1"
         }
     },
     {
