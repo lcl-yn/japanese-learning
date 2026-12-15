@@ -256,10 +256,10 @@
         "scale": "②"
     },
     {
-        "cn": "干酪",
+        "cn": "奶酪",
         "jp": "チーズ",
         "jp_write": "チーズ",
-        "describe": "",
+        "describe": "奶酪 / 芝士",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -299,7 +299,7 @@
         "cn": "慢跑,跑步",
         "jp": "ジョギング",
         "jp_write": "ジョギング",
-        "describe": "",
+        "describe": "外来语：jogging",
         "part_of_speech": "名",
         "scale": "⓪"
     },
@@ -331,7 +331,7 @@
         "cn": "信",
         "jp": "てがみ",
         "jp_write": "手紙",
-        "describe": "",
+        "describe": "和语词，日常说“信”就用它，最自然",
         "part_of_speech": "名",
         "scale": "⓪"
     },
@@ -339,7 +339,7 @@
         "cn": "信,书信",
         "jp": "レター",
         "jp_write": "レター",
-        "describe": "",
+        "describe": "外来语，单说“信”较少，多出现在复合词、商品名、正式/广告语境。letter",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -347,7 +347,7 @@
         "cn": "情书",
         "jp": "ラブレター",
         "jp_write": "ラブレター",
-        "describe": "",
+        "describe": "外来语：由 love + letter​ 复合而成。",
         "part_of_speech": "名",
         "scale": ""
     },
