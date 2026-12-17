@@ -14,9 +14,13 @@ import { PRACTICE_DESCRIPTION } from '@/utils/seo'
 </template>
 
 <style scoped>
+.practice-view {
+  color: #1f2937;
+}
+
 .page-lead {
   margin: 0 0 16px;
-  color: #57534e;
+  color: #4b5563;
   font-size: 14px;
   line-height: 1.6;
 }

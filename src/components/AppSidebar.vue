@@ -153,9 +153,9 @@ function onSelect(index: string) {
   border-right: none;
   background: transparent;
   --el-menu-bg-color: transparent;
-  --el-menu-text-color: #e8e2d9;
-  --el-menu-hover-bg-color: rgba(255, 255, 255, 0.06);
-  --el-menu-active-color: #f6ddd4;
+  --el-menu-text-color: #1f2937;
+  --el-menu-hover-bg-color: #e8f3f8;
+  --el-menu-active-color: #165e83;
   --el-menu-item-height: 44px;
   --el-menu-sub-item-height: 44px;
   --el-menu-base-level-padding: 16px;
@@ -168,12 +168,16 @@ function onSelect(index: string) {
 
 .side-menu :deep(.el-menu-item),
 .side-menu :deep(.el-sub-menu__title) {
+  border-radius: 10px;
+  margin: 2px 8px;
   cursor: pointer;
   transition: background-color 180ms ease, color 180ms ease;
 }
 
 .side-menu :deep(.el-menu-item.is-active) {
-  background: rgba(159, 61, 47, 0.45);
+  background: #e8f3f8;
+  color: #165e83;
+  font-weight: 600;
 }
 
 .side-menu :deep(.el-menu-item.is-disabled) {

@@ -386,107 +386,138 @@ onMounted(async () => {
       />
     </template>
     <template v-else>
-    <h2>单词本</h2>
+    <div class="page-heading">
+      <h2>单词本</h2>
+      <span class="companion" aria-hidden="true" title="学伴">
+        <svg viewBox="0 0 48 48" width="40" height="40">
+          <circle cx="24" cy="24" r="22" fill="#e8f3f8" />
+          <circle cx="24" cy="22" r="12" fill="#fff" stroke="#165e83" stroke-width="1.5" />
+          <circle cx="19.5" cy="20.5" r="1.6" fill="#165e83" />
+          <circle cx="28.5" cy="20.5" r="1.6" fill="#165e83" />
+          <path d="M19 27c1.6 2.2 8.4 2.2 10 0" fill="none" stroke="#165e83" stroke-width="1.5" stroke-linecap="round" />
+          <circle cx="36" cy="14" r="3" fill="#f9a8d4" opacity="0.85" />
+        </svg>
+      </span>
+    </div>
     <p class="page-lead">{{ WORDS_DESCRIPTION }}</p>
     <div class="toolbar">
-      <div class="filters">
-        <el-select
-          class="scope-select"
-          :model-value="bookId"
-          placeholder="册"
-          @change="onBookChange"
-        >
-          <el-option label="全部" :value="ALL_BOOKS" />
-          <el-option
-            v-for="book in wordsStore.manifest.books"
-            :key="book.code"
-            :label="book.name"
-            :value="book.code"
-          />
-        </el-select>
-        <el-select
-          class="scope-select"
-          :model-value="unitId"
-          placeholder="单元"
-          @change="onUnitChange"
-        >
-          <el-option label="全部" :value="ALL_UNITS" />
-          <el-option v-for="unit in units" :key="unit.unit" :label="unit.name" :value="unit.unit" />
-        </el-select>
-        <el-select
-          class="scope-select lesson-select"
-          :model-value="lessonId"
-          placeholder="课"
-          @change="onLessonChange"
-        >
-          <el-option label="全部" :value="0" />
-          <el-option v-for="lesson in lessons" :key="lesson.key" :label="lesson.name" :value="lesson.lesson" />
-        </el-select>
-        <el-select
-          class="scope-select part-select"
-          :model-value="partId"
-          placeholder="词性"
-          @change="onPartChange"
-        >
-          <el-option label="全部词性" :value="ALL_PARTS" />
-          <el-option v-for="part in partOptions" :key="part" :label="part" :value="part" />
-        </el-select>
-        <el-input
-          v-model="cnDraft"
-          class="cn-search"
-          placeholder="搜索中文释义"
-          aria-label="按中文释义搜索"
-          @keydown.enter="onCnSearchEnter"
-        >
-          <template #suffix>
-            <button
-              v-if="cnDraft"
-              type="button"
-              class="cn-search-icon"
-              aria-label="清空"
-              @mousedown.prevent
-              @click="clearCnSearch"
-            >
-              <el-icon :size="14"><CircleClose /></el-icon>
-            </button>
-            <button type="button" class="cn-search-icon" aria-label="搜索" @click="applyCnSearch">
-              <el-icon :size="16"><Search /></el-icon>
-            </button>
-          </template>
-        </el-input>
-      </div>
-      <div class="switches">
-        <el-button v-if="canAddWord" type="primary" @click="openAddDialog">添加单词</el-button>
-        <el-button
-          type="primary"
-          :disabled="!examMode && listedWords.length === 0"
-          @click="toggleExam"
-        >
-          {{ examMode ? '返回词表' : '考试模式' }}
-        </el-button>
-        <template v-if="!examMode">
-          <span class="visibility">
-            <el-switch v-model="showChinese" aria-label="显示或隐藏中文" />
-            <span>{{ showChinese ? '显示中文' : '隐藏中文' }}</span>
-          </span>
-          <span class="visibility">
-            <el-switch v-model="showJpWrite" aria-label="显示或隐藏日文" />
-            <span>{{ showJpWrite ? '显示日文' : '隐藏日文' }}</span>
-          </span>
-          <span class="visibility">
-            <el-switch v-model="showJapanese" aria-label="显示或隐藏假名" />
-            <span>{{ showJapanese ? '显示假名' : '隐藏假名' }}</span>
-          </span>
-          <el-button
-            :type="showFurigana ? 'primary' : 'default'"
-            :aria-pressed="showFurigana"
-            @click="toggleFurigana"
+      <div class="toolbar-primary">
+        <div class="filters">
+          <el-select
+            class="scope-select"
+            :model-value="bookId"
+            placeholder="册"
+            @change="onBookChange"
           >
-            {{ showFurigana ? '关闭注音' : '显示注音' }}
+            <el-option label="全部" :value="ALL_BOOKS" />
+            <el-option
+              v-for="book in wordsStore.manifest.books"
+              :key="book.code"
+              :label="book.name"
+              :value="book.code"
+            />
+          </el-select>
+          <el-select
+            class="scope-select"
+            :model-value="unitId"
+            placeholder="单元"
+            @change="onUnitChange"
+          >
+            <el-option label="全部" :value="ALL_UNITS" />
+            <el-option v-for="unit in units" :key="unit.unit" :label="unit.name" :value="unit.unit" />
+          </el-select>
+          <el-select
+            class="scope-select lesson-select"
+            :model-value="lessonId"
+            placeholder="课"
+            @change="onLessonChange"
+          >
+            <el-option label="全部" :value="0" />
+            <el-option v-for="lesson in lessons" :key="lesson.key" :label="lesson.name" :value="lesson.lesson" />
+          </el-select>
+          <el-select
+            class="scope-select part-select"
+            :model-value="partId"
+            placeholder="词性"
+            @change="onPartChange"
+          >
+            <el-option label="全部词性" :value="ALL_PARTS" />
+            <el-option v-for="part in partOptions" :key="part" :label="part" :value="part" />
+          </el-select>
+          <el-input
+            v-model="cnDraft"
+            class="cn-search"
+            placeholder="搜索中文释义"
+            aria-label="按中文释义搜索"
+            @keydown.enter="onCnSearchEnter"
+          >
+            <template #suffix>
+              <button
+                v-if="cnDraft"
+                type="button"
+                class="cn-search-icon"
+                aria-label="清空"
+                @mousedown.prevent
+                @click="clearCnSearch"
+              >
+                <el-icon :size="14"><CircleClose /></el-icon>
+              </button>
+              <button type="button" class="cn-search-icon" aria-label="搜索" @click="applyCnSearch">
+                <el-icon :size="16"><Search /></el-icon>
+              </button>
+            </template>
+          </el-input>
+        </div>
+        <div class="primary-actions">
+          <el-button v-if="canAddWord" type="primary" @click="openAddDialog">添加单词</el-button>
+          <el-button
+            type="primary"
+            :disabled="!examMode && listedWords.length === 0"
+            @click="toggleExam"
+          >
+            {{ examMode ? '返回词表' : '考试模式' }}
           </el-button>
-        </template>
-        <div v-if="!examMode" class="voice">
-          <span>语音选择:</span>
+        </div>
+      </div>
+      <div v-if="!examMode" class="toolbar-secondary">
+        <button
+          type="button"
+          class="chip-toggle"
+          :class="{ 'is-on': showChinese }"
+          :aria-pressed="showChinese"
+          @click="showChinese = !showChinese"
+        >
+          中
+        </button>
+        <button
+          type="button"
+          class="chip-toggle"
+          :class="{ 'is-on': showJpWrite }"
+          :aria-pressed="showJpWrite"
+          @click="showJpWrite = !showJpWrite"
+        >
+          日
+        </button>
+        <button
+          type="button"
+          class="chip-toggle"
+          :class="{ 'is-on': showJapanese }"
+          :aria-pressed="showJapanese"
+          @click="showJapanese = !showJapanese"
+        >
+          假名
+        </button>
+        <button
+          type="button"
+          class="chip-toggle"
+          :class="{ 'is-on': showFurigana }"
+          :aria-pressed="showFurigana"
+          @click="toggleFurigana"
+        >
+          {{ showFurigana ? '注音开' : '注音' }}
+        </button>
+        <div class="voice">
+          <span>语音</span>
           <el-select
             v-model="selectedVoiceUri"
             class="voice-select"
@@ -586,9 +617,29 @@ onMounted(async () => {
 </template>
 
 <style scoped>
+.page-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.page-heading h2 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.companion {
+  display: inline-flex;
+  flex: none;
+  line-height: 0;
+}
+
 .page-lead {
   margin: 0 0 16px;
-  color: #57534e;
+  color: #4b5563;
   font-size: 14px;
   line-height: 1.6;
 }
@@ -596,32 +647,78 @@ onMounted(async () => {
 .toolbar {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 16px;
+  gap: 12px;
   margin-bottom: 16px;
+  padding: 14px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgb(31 41 55 / 4%);
 }
 
-.filters,
-.switches {
+.toolbar-primary {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 16px;
+  justify-content: space-between;
+  gap: 12px;
 }
 
-.visibility {
+.filters,
+.primary-actions,
+.toolbar-secondary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.toolbar-secondary {
+  padding-top: 4px;
+  border-top: 1px dashed #e5e7eb;
+}
+
+.chip-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  color: #57534e;
-  font-size: 14px;
-  white-space: nowrap;
+  justify-content: center;
+  min-height: 36px;
+  min-width: 44px;
+  padding: 6px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #123f57;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.chip-toggle:hover {
+  background: #e8f3f8;
+  border-color: #c8deea;
+}
+
+.chip-toggle.is-on {
+  background: #e8f3f8;
+  border-color: #165e83;
+  color: #165e83;
+  font-weight: 600;
+}
+
+.chip-toggle:focus-visible {
+  outline: 2px solid #165e83;
+  outline-offset: 2px;
 }
 
 .voice {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
+  color: #123f57;
+  font-size: 13px;
 }
 
 .scope-select {
@@ -664,16 +761,16 @@ onMounted(async () => {
 }
 
 .cn-search-icon:hover {
-  color: #57534e;
+  color: #1f2937;
 }
 
 .voice-select {
-  width: 280px;
+  width: 240px;
 }
 
 .voice-hint {
   margin: 0 0 16px;
-  color: #909399;
+  color: #6b7280;
   font-size: 13px;
 }
 
@@ -692,5 +789,11 @@ onMounted(async () => {
   color: #f8882c;
   font: inherit;
   font-size: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chip-toggle {
+    transition: none;
+  }
 }
 </style>
