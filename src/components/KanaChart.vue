@@ -84,8 +84,8 @@ h3 {
   margin: 0 0 15px;
   text-align: center;
   font-size: 18px;
-  font-weight: 600;
-  color: var(--text-h, #08060d);
+  font-weight: 700;
+  color: #1f2937;
 }
 
 .kana-pair {
@@ -97,16 +97,32 @@ h3 {
 
 .kana-btn {
   margin: 0;
-  padding: 4px 2px;
-  border: 0;
+  padding: 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 8px;
   background: transparent;
-  color: inherit;
+  color: #1f2937;
   font: inherit;
+  font-weight: 600;
   cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
 }
 
 .kana-btn:hover {
-  color: var(--accent, #aa3bff);
+  color: #165e83;
+  background: #e8f3f8;
+  border-color: #c8deea;
+}
+
+.kana-btn:focus-visible {
+  outline: 2px solid #165e83;
+  outline-offset: 2px;
+}
+
+.kana-chart :deep(.el-table th.el-table__cell) {
+  background: #e8f3f8;
+  color: #1f2937;
+  font-weight: 600;
 }
 
 .kana-board {
@@ -123,7 +139,7 @@ h3 {
 }
 
 .vowel-row span {
-  color: #f8882c;
+  color: #165e83;
   font-size: 12px;
   font-weight: 700;
   text-align: center;
@@ -136,10 +152,10 @@ h3 {
   width: 100%;
   min-width: 0;
   padding: 6px 0 5px;
-  border: 0;
-  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
   background: #fff;
-  box-shadow: 0 6px 16px rgb(92 72 40 / 6%);
+  box-shadow: 0 1px 2px rgb(31 41 55 / 4%);
   color: inherit;
   font: inherit;
 }
@@ -150,16 +166,17 @@ button.kana-tile {
 
 .kana-tile:active .hira,
 .kana-tile:active .kata {
-  color: #f8882c;
+  color: #165e83;
 }
 
 .kana-tile:focus-visible {
-  outline: 2px solid #f8882c;
+  outline: 2px solid #165e83;
   outline-offset: 2px;
 }
 
 .kana-tile.is-empty {
   background: transparent;
+  border-color: transparent;
   box-shadow: none;
 }
 
@@ -178,19 +195,19 @@ button.kana-tile {
 
 .hira,
 .kata {
-  color: #2c2824;
+  color: #1f2937;
   font-size: 13px;
-  font-weight: 400;
+  font-weight: 500;
   line-height: 1.15;
 }
 
 .kata {
-  color: #6f6a62;
+  color: #4b5563;
 }
 
 .roma {
   margin-top: 2px;
-  color: #b0a89c;
+  color: #9ca3af;
   font-size: 10px;
   letter-spacing: 0.02em;
 }
@@ -198,9 +215,15 @@ button.kana-tile {
 html[data-layout='phone'] h3 {
   margin: 14px 0 8px;
   text-align: left;
-  color: #8a8478;
+  color: #6b7280;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.12em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kana-btn {
+    transition: none;
+  }
 }
 </style>

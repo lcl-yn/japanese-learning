@@ -1419,7 +1419,7 @@ watch(activeSection, () => {
 <style scoped>
 .page-lead {
   margin: 0 0 16px;
-  color: #57534e;
+  color: #4b5563;
   font-size: 14px;
   line-height: 1.6;
 }
@@ -1447,16 +1447,16 @@ watch(activeSection, () => {
   border: 0;
   border-left: 2px solid transparent;
   background: transparent;
-  color: #44403c;
+  color: #2a2a35;
   font: inherit;
   text-align: left;
   cursor: pointer;
 }
 
 .kana-nav button.active {
-  border-left-color: #9f3d2f;
-  background: #f3e4df;
-  color: #1c1917;
+  border-left-color: #165e83;
+  background: #e8f3f8;
+  color: #1f2937;
   font-weight: 600;
 }
 
@@ -1474,7 +1474,7 @@ html[data-layout='phone'] .kana-stick {
   z-index: 4;
   display: block;
   margin: 0 0 8px;
-  background: #f6f1e8;
+  background: #f7f8fa;
   transition: top 0.2s ease;
 }
 
@@ -1513,7 +1513,7 @@ html[data-layout='phone'] .kana-nav {
   max-height: none;
   margin: 0 0 2px;
   padding: 8px 16px 10px;
-  background: #f6f1e8;
+  background: #f7f8fa;
 }
 
 html[data-layout='phone'] .kana-stick,
@@ -1533,7 +1533,7 @@ html[data-layout='phone'] .kana-nav button {
   border: 0;
   border-radius: 999px;
   background: #fff;
-  color: #8a8478;
+  color: #6b7280;
   font-size: 12px;
   font-weight: 650;
   text-align: center;
@@ -1543,7 +1543,7 @@ html[data-layout='phone'] .kana-nav button {
 
 html[data-layout='phone'] .kana-nav button.active {
   border: 0;
-  background: #f8882c;
+  background: #165e83;
   color: #fff;
 }
 
@@ -1582,7 +1582,7 @@ html[data-layout='phone'] .kana-nav button.active {
   border: 0;
   border-radius: 999px;
   background: #fff;
-  color: #8a8478;
+  color: #6b7280;
   font: inherit;
   font-size: 12px;
   line-height: 1.5;
@@ -1590,9 +1590,9 @@ html[data-layout='phone'] .kana-nav button.active {
 }
 
 .counter-jump button.is-on {
-  background: #fff7f0;
-  color: #f8882c;
-  box-shadow: inset 0 0 0 1.5px #f8882c;
+  background: #e8f3f8;
+  color: #165e83;
+  box-shadow: inset 0 0 0 1.5px #165e83;
 }
 
 .counter-jump .jump-more {
@@ -1616,13 +1616,13 @@ html[data-layout='phone'] .kana-nav button.active {
   width: 6px;
   height: 6px;
   box-sizing: border-box;
-  border: 1.5px solid #1c1917;
+  border: 1.5px solid #1f2937;
   border-radius: 1px;
   background: transparent;
 }
 
 .jump-more.is-on .jump-more-grid i {
-  border-color: #f8882c;
+  border-color: #165e83;
 }
 
 .jump-menu {
@@ -1658,7 +1658,7 @@ html[data-layout='phone'] .voice {
 }
 
 html[data-layout='phone'] .voice span {
-  color: #8a8478;
+  color: #6b7280;
   font-size: 13px;
 }
 
@@ -1674,7 +1674,7 @@ html[data-layout='phone'] .voice-select :deep(.el-select__input) {
 html[data-layout='phone'] .voice-hint,
 html[data-layout='phone'] .tap-hint {
   margin: 0 0 4px;
-  color: #8a8478;
+  color: #6b7280;
   font-size: 13px;
   line-height: 1.5;
   text-align: left;
@@ -1716,8 +1716,8 @@ html[data-layout='phone'] .pitch-chart {
 
 html[data-layout='phone'] .dot.high,
 html[data-layout='phone'] .pitch-chart circle.high {
-  background: #f8882c;
-  fill: #f8882c;
+  background: #165e83;
+  fill: #165e83;
 }
 
 html[data-layout='phone'] .counter-lead,
@@ -1725,7 +1725,7 @@ html[data-layout='phone'] .counter-note,
 html[data-layout='phone'] .counter-ask,
 html[data-layout='phone'] .pos-lead,
 html[data-layout='phone'] .special-lead {
-  color: #6f6a62;
+  color: #4b5563;
   text-align: left;
 }
 
@@ -1740,7 +1740,7 @@ html[data-layout='phone'] .counter-ask .ask {
 }
 
 html[data-layout='phone'] .irregular {
-  color: #f8882c;
+  color: #165e83;
 }
 
 .toolbar {
@@ -1804,7 +1804,7 @@ html[data-layout='phone'] .irregular {
   justify-content: center;
   gap: 6px;
   margin: 0 0 12px;
-  color: #57534e;
+  color: #4b5563;
   font-size: 13px;
 }
 
@@ -1829,7 +1829,7 @@ html[data-layout='phone'] .irregular {
 
 .pitch-card p {
   margin: 0 0 4px;
-  color: #57534e;
+  color: #4b5563;
   font-size: 14px;
   line-height: 1.6;
   min-height: 4.8em;
@@ -1846,7 +1846,7 @@ html[data-layout='phone'] .irregular {
 }
 
 .dot.high {
-  background: #c2410c;
+  background: #165e83;
 }
 
 .dot.low {
@@ -1861,12 +1861,12 @@ html[data-layout='phone'] .irregular {
 
 .pitch-chart polyline {
   fill: none;
-  stroke: #44403c;
+  stroke: #2a2a35;
   stroke-width: 1.5;
 }
 
 .pitch-chart circle.high {
-  fill: #c2410c;
+  fill: #165e83;
 }
 
 .pitch-chart circle.low {
@@ -1911,15 +1911,15 @@ html[data-layout='phone'] .irregular {
   border: 1px solid #e4e7ed;
   border-radius: 6px;
   background: #fff;
-  color: #1c1917;
+  color: #1f2937;
   font: inherit;
   font-size: 14px;
   cursor: pointer;
 }
 
 .counter-heading > button[aria-expanded='true'] {
-  border-color: #c2410c;
-  color: #c2410c;
+  border-color: #165e83;
+  color: #165e83;
 }
 
 .quiz-kinds {
@@ -1961,14 +1961,14 @@ html[data-layout='phone'] .irregular {
 
 .quiz-reading > span {
   display: block;
-  color: #1c1917;
+  color: #1f2937;
   font-size: 15px;
   font-weight: 600;
   line-height: 1.5;
 }
 
 .quiz-reading .is-changed {
-  color: #c2410c;
+  color: #165e83;
 }
 
 .kana-counter h4 {
@@ -1980,7 +1980,7 @@ html[data-layout='phone'] .irregular {
 .counter-lead,
 .counter-note {
   margin: 0;
-  color: #57534e;
+  color: #4b5563;
   font-size: 14px;
   line-height: 1.7;
 }
@@ -1995,7 +1995,7 @@ html[data-layout='phone'] .irregular {
 
 .counter-ask {
   margin: 0 0 8px;
-  color: #57534e;
+  color: #4b5563;
   font-size: 14px;
   line-height: 1.7;
 }
@@ -2046,8 +2046,8 @@ html[data-layout='phone'] .irregular {
 }
 
 .counter-table th {
-  background: #f3e4df;
-  color: #1c1917;
+  background: #e8f3f8;
+  color: #1f2937;
   font-weight: 600;
 }
 
@@ -2077,12 +2077,12 @@ html[data-layout='phone'] .irregular {
 .day-num {
   display: block;
   margin-bottom: 2px;
-  color: #1c1917;
+  color: #1f2937;
   font-weight: 700;
 }
 
 .irregular {
-  color: #c2410c;
+  color: #165e83;
   font-weight: 600;
 }
 
@@ -2117,8 +2117,8 @@ html[data-layout='phone'] .irregular {
   height: 52px;
   margin: 0;
   border-radius: 16px;
-  background: #fff7f0;
-  color: #f8882c;
+  background: #e8f3f8;
+  color: #165e83;
   font-size: 26px;
   font-weight: 700;
 }
@@ -2132,14 +2132,14 @@ html[data-layout='phone'] .irregular {
 
 .mark-card .mark-effect {
   margin: 0;
-  color: #2c2824;
+  color: #1f2937;
   font-size: 14px;
   line-height: 1.65;
 }
 
 .mark-example {
   margin: 6px 0 0;
-  color: #8a8478;
+  color: #6b7280;
   font-size: 13px;
   line-height: 1.55;
 }
@@ -2158,7 +2158,7 @@ html[data-layout='phone'] .irregular {
   width: 100%;
   height: 44px;
   border-radius: 14px;
-  background: #f8882c;
+  background: #165e83;
   color: #fff;
   font-size: 15px;
   font-weight: 700;
@@ -2220,14 +2220,14 @@ html[data-layout='phone'] .irregular {
 
 .count-label {
   flex: none;
-  color: #2c2824;
+  color: #1f2937;
   font-weight: 700;
 }
 
 .count-read {
   flex: 1;
   min-width: 0;
-  color: #6f6a62;
+  color: #4b5563;
   font-size: 14px;
   text-align: right;
   word-break: keep-all;
@@ -2271,7 +2271,7 @@ html[data-layout='phone'] .irregular {
 .sheet-head p,
 .quiz-kicker {
   margin: 0;
-  color: #f8882c;
+  color: #165e83;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -2279,7 +2279,7 @@ html[data-layout='phone'] .irregular {
 
 .sheet-lead {
   margin: 0 0 8px;
-  color: #8a8478;
+  color: #6b7280;
   font-size: 13px;
   line-height: 1.5;
 }
@@ -2293,7 +2293,7 @@ html[data-layout='phone'] .irregular {
   height: 40px;
   border-radius: 999px;
   background: #fff;
-  color: #2c2824;
+  color: #1f2937;
   box-shadow: inset 0 0 0 1.5px #efe6d8;
 }
 
@@ -2304,7 +2304,7 @@ html[data-layout='phone'] .irregular {
   padding: 14px 16px;
   border-radius: 14px;
   background: #fff;
-  color: #2c2824;
+  color: #1f2937;
   font-size: 16px;
   font-weight: 700;
   text-align: left;
@@ -2312,9 +2312,9 @@ html[data-layout='phone'] .irregular {
 }
 
 .kind-btn:active {
-  background: #fff7f0;
-  color: #f8882c;
-  box-shadow: inset 0 0 0 1.5px #f8882c;
+  background: #e8f3f8;
+  color: #165e83;
+  box-shadow: inset 0 0 0 1.5px #165e83;
 }
 
 .quiz-layer {
@@ -2322,7 +2322,7 @@ html[data-layout='phone'] .irregular {
   flex-direction: column;
   overflow: hidden;
   padding: 12px 16px 0;
-  background: #f6f1e8;
+  background: #f7f8fa;
 }
 
 .quiz-head {
@@ -2377,8 +2377,8 @@ html[data-layout='phone'] .irregular {
   margin-top: 0;
   padding: 8px 0;
   border-radius: 999px;
-  background: #fff7f0;
-  color: #f8882c;
+  background: #e8f3f8;
+  color: #165e83;
   font-size: 14px;
   font-weight: 700;
 }
@@ -2399,7 +2399,7 @@ html[data-layout='phone'] .irregular {
   width: 100%;
   height: 48px;
   border-radius: 999px;
-  background: #f8882c;
+  background: #165e83;
   color: #fff;
   font-size: 16px;
   font-weight: 700;
@@ -2420,7 +2420,7 @@ html[data-layout='phone'] .irregular {
 
 .pos-lead {
   margin: 0 0 16px;
-  color: #57534e;
+  color: #4b5563;
   font-size: 14px;
   line-height: 1.7;
 }
@@ -2431,7 +2431,7 @@ html[data-layout='phone'] .irregular {
 
 .pos-group h4 {
   margin: 0 0 8px;
-  color: #1c1917;
+  color: #1f2937;
   font-size: 15px;
   font-weight: 700;
 }
@@ -2468,8 +2468,8 @@ html[data-layout='phone'] .irregular {
   align-items: center;
   padding: 1px 8px;
   border-radius: 999px;
-  background: #f3e4df;
-  color: #9f3d2f;
+  background: #e8f3f8;
+  color: #165e83;
   font-size: 13px;
   font-weight: 700;
   line-height: 1.6;
@@ -2477,14 +2477,14 @@ html[data-layout='phone'] .irregular {
 
 .pos-card p {
   margin: 0 0 6px;
-  color: #44403c;
+  color: #2a2a35;
   font-size: 14px;
   line-height: 1.7;
 }
 
 .pos-kicker {
   margin-right: 6px;
-  color: #9f3d2f;
+  color: #165e83;
   font-weight: 700;
 }
 
@@ -2494,7 +2494,7 @@ html[data-layout='phone'] .irregular {
   gap: 4px;
   margin: 8px 0 0;
   padding: 8px 0 0;
-  border-top: 1px solid #f3e4df;
+  border-top: 1px solid #e8f3f8;
   list-style: none;
 }
 
@@ -2506,7 +2506,7 @@ html[data-layout='phone'] .irregular {
 }
 
 .pos-write {
-  color: #1c1917;
+  color: #1f2937;
   font-weight: 700;
 }
 
@@ -2531,7 +2531,7 @@ html[data-layout='phone'] .irregular {
 
 .special-lead {
   margin: 0;
-  color: #57534e;
+  color: #4b5563;
   font-size: 14px;
   line-height: 1.7;
 }
@@ -2549,7 +2549,7 @@ html[data-layout='phone'] .irregular {
 .special-table th,
 .special-table td {
   padding: 8px 10px;
-  border-bottom: 1px solid #f3e4df;
+  border-bottom: 1px solid #e8f3f8;
   text-align: left;
   vertical-align: top;
   font-size: 14px;
@@ -2582,7 +2582,7 @@ html[data-layout='phone'] .irregular {
 }
 
 .special-class {
-  color: #9f3d2f;
+  color: #165e83;
   font-weight: 700;
   white-space: nowrap;
 }
@@ -2590,7 +2590,7 @@ html[data-layout='phone'] .irregular {
 .special-unlike {
   display: block;
   margin-top: 2px;
-  color: #c2410c;
+  color: #165e83;
   font-size: 12px;
 }
 
@@ -2619,28 +2619,28 @@ html[data-layout='phone'] .irregular {
   margin-left: auto;
   padding: 0 8px;
   border-radius: 999px;
-  background: #f3e4df;
-  color: #9f3d2f;
+  background: #e8f3f8;
+  color: #165e83;
   font-size: 12px;
   font-weight: 700;
   line-height: 1.6;
 }
 
 .special-tag.is-class {
-  background: #fff7f0;
-  color: #c2410c;
+  background: #e8f3f8;
+  color: #165e83;
 }
 
 .special-cn {
   margin: 6px 0 0;
-  color: #44403c;
+  color: #2a2a35;
   font-size: 14px;
 }
 
 .special-cn span {
   display: block;
   margin-top: 2px;
-  color: #c2410c;
+  color: #165e83;
   font-size: 12px;
 }
 </style>

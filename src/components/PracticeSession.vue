@@ -77,13 +77,21 @@ const accuracy = computed(() => {
 </template>
 
 <style scoped>
+.practice-session {
+  color: #1f2937;
+}
+
 .mode-switch {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: flex-start;
-  gap: 20px;
+  gap: 16px;
   margin-bottom: 20px;
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
 }
 
 .card-header,
@@ -92,10 +100,13 @@ const accuracy = computed(() => {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
+  color: #1f2937;
+  font-weight: 600;
 }
 
 .result-header {
   justify-content: flex-start;
+  flex-wrap: wrap;
 }
 
 .new-test {
@@ -107,8 +118,17 @@ const accuracy = computed(() => {
   margin-top: 20px;
 }
 
+.result-card :deep(.el-card__header) {
+  background: #e8f3f8;
+  border-bottom-color: #e5e7eb;
+}
+
 .result-card :deep(.el-card__body) {
   display: none;
   padding: 0;
+}
+
+.practice-session :deep(.el-card__header) {
+  border-bottom-color: #e5e7eb;
 }
 </style>

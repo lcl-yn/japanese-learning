@@ -417,7 +417,7 @@ function onInputEnter(event: KeyboardEvent) {
   width: min(760px, calc(100% - 32px));
   margin: 0;
   padding: 8px;
-  background: #fbf8f3;
+  background: #ffffff;
   border: 1px solid #e4ddd2;
   border-radius: 12px;
   box-shadow: 0 8px 24px rgba(28, 25, 23, 0.12);
@@ -460,12 +460,12 @@ function onInputEnter(event: KeyboardEvent) {
 }
 
 .drag:hover {
-  background: #f3e4df;
+  background: #e8f3f8;
   color: #57534e;
 }
 
 .drag:focus-visible {
-  outline: 2px solid #9f3d2f;
+  outline: 2px solid #165e83;
   outline-offset: 2px;
 }
 
@@ -483,8 +483,8 @@ function onInputEnter(event: KeyboardEvent) {
   padding: 0;
   border: 1px solid #e4ddd2;
   border-radius: 8px;
-  background: #fbf8f3;
-  color: #9f3d2f;
+  background: #ffffff;
+  color: #165e83;
   cursor: pointer;
   transition:
     background 0.15s ease,
@@ -495,17 +495,17 @@ function onInputEnter(event: KeyboardEvent) {
 
 @media (hover: hover) and (pointer: fine) {
   .speak:hover {
-    background: #f3e4df;
-    border-color: #9f3d2f;
+    background: #e8f3f8;
+    border-color: #165e83;
     color: #7f3126;
   }
 }
 
 .speak.is-settled,
 .speak.is-settled:hover {
-  background: #fbf8f3;
+  background: #ffffff;
   border-color: #e4ddd2;
-  color: #9f3d2f;
+  color: #165e83;
   transform: none;
   box-shadow: none;
 }
@@ -516,9 +516,9 @@ function onInputEnter(event: KeyboardEvent) {
 .speak.is-pressed,
 .speak.is-pressed:hover,
 .speak.is-settled.is-pressed {
-  background: #9f3d2f;
+  background: #165e83;
   border-color: #7f3126;
-  color: #fbf8f3;
+  color: #ffffff;
   transform: translateY(1px);
   box-shadow: inset 0 2px 4px rgba(28, 25, 23, 0.28);
   transition: none;
@@ -527,7 +527,7 @@ function onInputEnter(event: KeyboardEvent) {
 .speak:focus-visible,
 .speaker-launcher:focus-visible,
 .speaker-collapse:focus-visible {
-  outline: 2px solid #9f3d2f;
+  outline: 2px solid #165e83;
   outline-offset: 2px;
 }
 
@@ -537,8 +537,8 @@ function onInputEnter(event: KeyboardEvent) {
   align-items: center;
   justify-content: center;
   border: 1px solid #e4ddd2;
-  background: #fbf8f3;
-  color: #9f3d2f;
+  background: #ffffff;
+  color: #165e83;
   cursor: pointer;
 }
 
