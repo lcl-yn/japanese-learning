@@ -5,7 +5,7 @@ import { useWordsStore } from '@/stores/words'
 import type { Word } from '@/types/word'
 import { isColumnCellVisible } from '@/utils/columnCellVisible'
 import { speakJapanese } from '@/utils/speech'
-import { visibleDescribe } from '@/utils/wordDisplay'
+import { cnPartOfSpeech, visibleDescribe } from '@/utils/wordDisplay'
 import { kanjiReadings } from '@/data/kanjiReadings'
 import { alignRuby } from '@/utils/rubyAlign'
 import { hasExtraWordForms, wordFormLines, type WordFormLine } from '@/utils/wordForms'
@@ -203,7 +203,7 @@ function describeOf(word: Word) {
 }
 
 function speechOf(word: Word) {
-  return word.part_of_speech.trim()
+  return cnPartOfSpeech(word.part_of_speech)
 }
 
 /** 主词书写上的注音。假名不可见时不调用。 */

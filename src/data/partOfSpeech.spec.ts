@@ -25,7 +25,12 @@ describe('partOfSpeech', () => {
   })
 
   it('主词和变形上的词性都收进来', () => {
-    expect(wordPartOfSpeech(makeWord('辞书形', '连用形', '动1'))).toEqual(['辞书形', '连用形', '动1'])
+    expect(wordPartOfSpeech(makeWord('名'))).toEqual(['名'])
+    expect(wordPartOfSpeech(makeWord('动词'))).toEqual(['动词'])
+  })
+
+  it('辞书形在筛选里也算动词', () => {
+    expect(wordPartOfSpeech(makeWord('辞书形', '连用形', '动1'))).toEqual(['辞书形', '连用形', '动1', '动词'])
   })
 
   it('下拉选项按词性解释排序，并补上词库里的额外标记', () => {

@@ -1,5 +1,18 @@
 import { describe, expect, it } from 'vitest'
-import { japanesePrompt, visibleDescribe } from './wordDisplay'
+import { cnPartOfSpeech, japanesePrompt, visibleDescribe } from './wordDisplay'
+
+describe('cnPartOfSpeech', () => {
+  it('shows 动词 in the Chinese column when the entry is marked 辞书形', () => {
+    expect(cnPartOfSpeech('辞书形')).toBe('动词')
+    expect(cnPartOfSpeech('  辞书形  ')).toBe('动词')
+  })
+
+  it('keeps other marks', () => {
+    expect(cnPartOfSpeech('名')).toBe('名')
+    expect(cnPartOfSpeech('动词')).toBe('动词')
+    expect(cnPartOfSpeech('')).toBe('')
+  })
+})
 
 describe('visibleDescribe', () => {
   it('returns empty for blank or null describe', () => {

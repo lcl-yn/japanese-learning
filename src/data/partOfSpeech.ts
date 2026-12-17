@@ -71,7 +71,7 @@ export const posGroups: PosGroup[] = [
       {
         tag: '动词',
         name: '动词',
-        explain: '表示动作、作用或变化，词尾会变。还没细分类别时，单词本就标「动词」。',
+        explain: '表示动作、作用或变化，词尾会变。单词本的中文释义旁标「动词」。',
         usage: '对别人说话，句末多用ます形。否定、过去都从辞书形出发去变。分得清类别时，改看下面的动1、动2、动3。',
         examples: [
           { write: '行きます', kana: 'いきます', cn: '去' },
@@ -81,7 +81,7 @@ export const posGroups: PosGroup[] = [
       {
         tag: '辞书形',
         name: '辞书形',
-        explain: '词典上的原形，也是给动词分类的依据。单词本把动词主词标成辞书形。',
+        explain: '词典上的原形，也是给动词分类的依据。日文书写和假名上，动词主词这一行标辞书形。',
         usage: '查词典、接「な」表示禁止、接「ことができる」时用这一形。礼貌说法不要停在辞书形，要改成ます形。',
         examples: [
           { write: '行く', kana: 'いく', cn: '去' },
@@ -296,16 +296,21 @@ export function splitPartOfSpeech(value: string): string[] {
 
 /**
  * 一条词在主词、连用形和ます形上出现的全部词性。
+ * 主词标着辞书形时，中文栏显示动词，按动词筛选也要能命中。
  *
  * @param word 词条
- * @return 三个位置上的词性标记，不去重
+ * @return 三个位置上的词性标记；辞书形另附动词
  */
 export function wordPartOfSpeech(word: Word): string[] {
-  return [
+  const tags = [
     ...splitPartOfSpeech(word.part_of_speech),
     ...splitPartOfSpeech(word.renyou_form?.part_of_speech ?? ''),
     ...splitPartOfSpeech(word.verb_form?.part_of_speech ?? ''),
   ]
+  if (splitPartOfSpeech(word.part_of_speech).includes('辞书形') && !tags.includes('动词')) {
+    tags.push('动词')
+  }
+  return tags
 }
 
 /**

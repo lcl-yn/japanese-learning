@@ -233,115 +233,255 @@
     },
     {
         "cn": "拿到,得到",
-        "jp": "もらいます",
-        "jp_write": "もらいます",
+        "jp": "もらう",
+        "jp_write": "もらう",
         "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "もらい",
+            "jp_write": "もらい",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "もらいます",
+            "jp_write": "もらいます",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "见",
-        "jp": "あいます",
-        "jp_write": "会います",
+        "jp": "あう",
+        "jp_write": "会う",
         "describe": "一类动词,自动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "あい",
+            "jp_write": "会い",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "あいます",
+            "jp_write": "会います",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "寄",
-        "jp": "おくります",
-        "jp_write": "送ります",
+        "jp": "おくる",
+        "jp_write": "送る",
         "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "おくり",
+            "jp_write": "送り",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "おくります",
+            "jp_write": "送ります",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "做,制造",
-        "jp": "つくります",
-        "jp_write": "作ります",
+        "jp": "つくる",
+        "jp_write": "作る",
         "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "つくり",
+            "jp_write": "作り",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "つくります",
+            "jp_write": "作ります",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "胖",
-        "jp": "ふとります",
-        "jp_write": "太ります",
+        "jp": "ふとる",
+        "jp_write": "太る",
         "describe": "一类动词,自动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "ふとり",
+            "jp_write": "太り",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "ふとります",
+            "jp_write": "太ります",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "寄(信)",
-        "jp": "だします",
-        "jp_write": "出します",
+        "jp": "だす",
+        "jp_write": "出す",
         "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "だし",
+            "jp_write": "出し",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "だします",
+            "jp_write": "出します",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "收到,送到,寄到",
-        "jp": "とどきます",
-        "jp_write": "届きます",
+        "jp": "とどく",
+        "jp_write": "届く",
         "describe": "一类动词,自动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "とどき",
+            "jp_write": "届き",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "とどきます",
+            "jp_write": "届きます",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "画",
-        "jp": "かきます",
-        "jp_write": "かきます",
+        "jp": "かく",
+        "jp_write": "かく",
         "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "かき",
+            "jp_write": "かき",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "かきます",
+            "jp_write": "かきます",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "借出,借给",
-        "jp": "かします",
-        "jp_write": "貸します",
+        "jp": "かす",
+        "jp_write": "貸す",
         "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "かし",
+            "jp_write": "貸し",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "かします",
+            "jp_write": "貸します",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "学习",
-        "jp": "ならいます",
-        "jp_write": "習います",
+        "jp": "ならう",
+        "jp_write": "習う",
         "describe": "一类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "ならい",
+            "jp_write": "習い",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "ならいます",
+            "jp_write": "習います",
+            "part_of_speech": "动1"
+        }
     },
     {
         "cn": "给",
-        "jp": "あげます",
-        "jp_write": "あげます",
+        "jp": "あげる",
+        "jp_write": "あげる",
         "describe": "二类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "あげ",
+            "jp_write": "あげ",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "あげます",
+            "jp_write": "あげます",
+            "part_of_speech": "动2"
+        }
     },
     {
         "cn": "打(电话)",
-        "jp": "かけます",
-        "jp_write": "かけます",
+        "jp": "かける",
+        "jp_write": "かける",
         "describe": "二类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "かけ",
+            "jp_write": "かけ",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "かけます",
+            "jp_write": "かけます",
+            "part_of_speech": "动2"
+        }
     },
     {
         "cn": "(向别人)借",
-        "jp": "かります",
-        "jp_write": "借ります",
+        "jp": "かりる",
+        "jp_write": "借りる",
         "describe": "二类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "かり",
+            "jp_write": "借り",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "かります",
+            "jp_write": "借ります",
+            "part_of_speech": "动2"
+        }
     },
     {
         "cn": "教",
-        "jp": "おしえます",
-        "jp_write": "教えます",
+        "jp": "おしえる",
+        "jp_write": "教える",
         "describe": "二类动词,他动词",
-        "part_of_speech": "动词",
-        "scale": ""
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "おしえ",
+            "jp_write": "教え",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "おしえます",
+            "jp_write": "教えます",
+            "part_of_speech": "动2"
+        }
     },
     {
         "cn": "已经",

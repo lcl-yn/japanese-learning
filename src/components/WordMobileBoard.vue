@@ -13,7 +13,7 @@ import {
   toggleForgotKey,
   writeForgotKeys,
 } from '@/utils/forgotWords'
-import { visibleDescribe } from '@/utils/wordDisplay'
+import { cnPartOfSpeech, visibleDescribe } from '@/utils/wordDisplay'
 import { hasExtraWordForms, wordFormLines } from '@/utils/wordForms'
 import KanaExam from '@/components/KanaExam.vue'
 
@@ -467,7 +467,7 @@ function speak(word: Word) {
 }
 
 function speechOf(word: Word) {
-  return word.part_of_speech.trim()
+  return cnPartOfSpeech(word.part_of_speech)
 }
 
 /** 卡片两列不直接铺说明。有说明、并且中文还显示着，才在书写旁和「形」同一排放「释」。 */
