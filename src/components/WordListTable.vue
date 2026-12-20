@@ -285,7 +285,11 @@ function rubyOf(line: WordFormLine) {
             <span class="jp-text" :class="{ 'hidden-text': !isJpCellVisible(row.order) }">
               <template v-if="!isJpCellVisible(row.order)">***隐藏***</template>
               <template v-else>
-                <div v-for="(line, index) in wordFormLines(row.word)" :key="`j-${index}`" class="form-line">
+                <div
+                  v-for="(line, index) in wordFormLines(row.word)"
+                  :key="`j-${index}`"
+                  class="form-line is-kana"
+                >
                   <span>{{ line.jp }}</span>
                   <span
                     v-if="hasExtraWordForms(row.word) && line.part_of_speech.trim()"
@@ -293,6 +297,7 @@ function rubyOf(line: WordFormLine) {
                   >
                     [{{ line.part_of_speech.trim() }}]
                   </span>
+                  <span v-if="index === 0 && row.word.scale" class="scale">{{ row.word.scale }}</span>
                 </div>
               </template>
             </span>
@@ -412,6 +417,19 @@ function rubyOf(line: WordFormLine) {
 
 .form-line {
   line-height: 1.45;
+}
+
+.form-line.is-kana {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 12px;
+}
+
+.scale {
+  color: #f8882c;
+  letter-spacing: 0.08em;
+  font-weight: 500;
 }
 
 .form-line ruby {
