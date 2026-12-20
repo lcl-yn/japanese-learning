@@ -242,6 +242,8 @@ const class2Groups: VerbGroup[] = [
       ichidan('出かける', 'でかける', '出门'),
       ichidan('できる', 'できる', '会、能、完成'),
       ichidan('くれる', 'くれる', '给（我）'),
+      ichidan('痩せる', 'やせる', '瘦'),
+      ichidan('届ける', 'とどける', '投递、提交'),
     ],
   },
   {
