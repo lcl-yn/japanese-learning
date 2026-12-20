@@ -1,0 +1,2227 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 1
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "第七课练习题"
+        }
+      ]
+    },
+    {
+      "type": "lessonAudio",
+      "attrs": {
+        "src": "/data/audio/beginner-upper/第7课课后练习.m4a"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "一、練習Ⅰ（题目）"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "1. 仿照例句替换画线部分进行练习"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "【例1】",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " リンゴを 食べます。　→　"
+        },
+        {
+          "type": "text",
+          "text": "【例2】",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " リンゴを 食べません。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）コーヒー ／ 飲みます"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）手紙 ／ 書きます"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）本 ／ 読みます"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（4）CD ／ 聞きます"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（5）映画 ／ 見ます"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "2. 仿照例句替换画线部分进行练习"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "【例1】",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " 李さんは 家で パンを 食べました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）喫茶店 ／ コーヒー ／ 飲みました"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）電車の 中 ／ 新聞 ／ 読みました"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）本屋 ／ 地図 ／ 買いました"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（4）公園 ／ テニス ／ しました"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "【例2】",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " 毎朝 何を 食べますか。（パン／お粥）　→　パンか お粥を 食べます。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（5）今日 何時まで 働きますか。（5時／6時）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（6）日曜日 何を しますか。（サッカー／野球）"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "3. 听录音，仿照例句回答提问（听力练习）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "【例1】",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " 毎朝 コーヒーを 飲みますか。（いいえ）　→　いいえ、飲みません。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）今日 手紙を 書きますか。（いいえ）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）昨日 映画を 見ましたか。（いいえ）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）今晩 CDを 聞きますか。（いいえ）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（4）昨日の 新聞を 読みましたか。（はい）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（5）先週 テニスを しましたか。（いいえ）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "【例2】",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " 昨日 何を 買いましたか。（辞書）　→　辞書を 買いました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（6）昨日 何を 買いましたか。（パソコン）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（7）毎朝 何を 飲みますか。（何も……）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（8）毎晩 何を 聞きますか。（CD）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（9）日曜日 何を しましたか。（何も……）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（10）昨日の 朝 何を 食べましたか。（パンと 卵）"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "4. 看图并仿照例句介绍某人的一天，然后听录音确认（听力练习）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "【例】",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " 小野さんの 1日：今日 会社へ 行きませんでした ／ 午前中 部屋を 掃除しました ／ 午後 公園で 写真を 撮りました ／ 夜 手紙を 書きました ／ 10時から 11時まで 音楽を 聞きました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）李さんの 1日：今朝 6時に 起きます ／ 9時から 5時まで 働きます ／ 本屋で 本を 買います ／ 夜 テレビを 見ません ／ 11時に 寝ます。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）張さんの 1日：昨日の 日曜日 8時に 起きます ／ 午前中 日本語を 勉強しません ／ 午後 友達と サッカーを します ／ 夜 テレビを 見ます ／ 11時半に 寝ます。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "二、練習Ⅱ（题目）"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "1. 在（ ）中填入适当的词语"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "【例】",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " 昨日（ 何 ）を 買いましたか。　ーー 車の 雑誌を 買いました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）（　　　）上海へ 行きますか。　ーー 来週 行きます。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）毎日（　　　）に 起きますか。　ーー 6時半に 起きます。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）（　　　）と 図書館へ 行きますか。　ーー 小野さんと 行きます。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（4）駅へ（　　　）で 行きますか。　ーー バスで 行きます。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（5）小野さんの 家は（　　　）ですか。　ーー 横浜です。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "2. 在（ ）中填入适当的助词，完成句子"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "【例】",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " 毎日 6時（ に ）起きます。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）昨日 わたしは 友達（　　）銀座（　　）映画（　　）見ました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）いつも バス（　　）会社（　　）行きます。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）先週 公園（　　）サッカー（　　）しました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（4）昨日の 夜 8時（　　）10時まで テレビ（　　）見ました。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "3. 听力练习：先听录音「小野的一天」，然后根据录音内容从 a、b 中选择正确答案"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "【例】",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": " 小野さんは 何時に 起きましたか。　a. 6時　　b. 9時"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）小野さんは 何時から 何時まで 働きましたか。　a. 9時から 6時まで　　b. 9時から 5時まで"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）小野さんは 昼 何を 食べましたか。　a. パンと チーズ　　b. カレー"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）小野さんは 何で うちへ 帰りましたか。　a. バス　　b. 電車"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（4）小野さんは 夜 テレビを 見ましたか。　a. はい　　b. いいえ"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（5）小野さんは 何時に 寝ましたか。　a. 8時半　　b. 10時"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "4. 将下面的句子译成日语"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）小李在图书馆学习。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）小李每天喝咖啡。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）森先生今天早晨什么都没吃。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 1
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "参考答案"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "一、練習Ⅰ 参考答案"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "1. 替换练习答案"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）コーヒーを 飲みます。 ／ コーヒーを 飲みません。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）手紙を 書きます。 ／ 手紙を 書きません。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）本を 読みます。 ／ 本を 読みません。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（4）CDを 聞きます。 ／ CDを 聞きません。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（5）映画を 見ます。 ／ 映画を 見ません。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "2. 替换练习答案"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）李さんは 喫茶店で コーヒーを 飲みました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）李さんは 電車の 中で 新聞を 読みました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）李さんは 本屋で 地図を 買いました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（4）李さんは 公園で テニスを しました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（5）5時か 6時まで 働きます。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（6）サッカーか 野球を します。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "3. 听力回答答案"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）いいえ、書きません。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）いいえ、見ませんでした。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）いいえ、聞きません。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（4）はい、読みました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（5）いいえ、しませんでした。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（6）パソコンを 買いました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（7）何も 飲みません。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（8）CDを 聞きます。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（9）何も しませんでした。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（10）パンと 卵を 食べました。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "4. 介绍某人的一天答案"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）李さんの 1日です。李さんは 今朝 6時に 起きました。9時から 5時まで 働きました。本屋で 本を 買いました。夜 テレビを 見ませんでした。11時に 寝ました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）張さんの 1日です。昨日の 日曜日 8時に 起きました。午前中 日本語を 勉強しませんでした。午後 友達と サッカーを しました。夜 テレビを 見ました。11時半に 寝ました。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "二、練習Ⅱ 参考答案"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "1. 填空答案"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）"
+        },
+        {
+          "type": "text",
+          "text": "いつ",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）"
+        },
+        {
+          "type": "text",
+          "text": "何時",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）"
+        },
+        {
+          "type": "text",
+          "text": "だれ ／ どなた",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（4）"
+        },
+        {
+          "type": "text",
+          "text": "何",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（5）"
+        },
+        {
+          "type": "text",
+          "text": "どこ",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "2. 助词填空答案"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）昨日 わたしは 友達（"
+        },
+        {
+          "type": "text",
+          "text": "と",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "）銀座（"
+        },
+        {
+          "type": "text",
+          "text": "で",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "）映画（"
+        },
+        {
+          "type": "text",
+          "text": "を",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "）見ました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）いつも バス（"
+        },
+        {
+          "type": "text",
+          "text": "で",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "）会社（"
+        },
+        {
+          "type": "text",
+          "text": "へ",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "）行きます。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）先週 公園（"
+        },
+        {
+          "type": "text",
+          "text": "で",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "）サッカー（"
+        },
+        {
+          "type": "text",
+          "text": "を",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "）しました。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（4）昨日の 夜 8時（"
+        },
+        {
+          "type": "text",
+          "text": "から",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "）10時まで テレビ（"
+        },
+        {
+          "type": "text",
+          "text": "を",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "）見ました。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "3. 听力选择答案"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "【例】"
+        },
+        {
+          "type": "text",
+          "text": "a",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "（6時）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）"
+        },
+        {
+          "type": "text",
+          "text": "b",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "（9時から 5時まで）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）"
+        },
+        {
+          "type": "text",
+          "text": "a",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "（パンと チーズ）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）"
+        },
+        {
+          "type": "text",
+          "text": "a",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "（バス）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（4）"
+        },
+        {
+          "type": "text",
+          "text": "b",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "（いいえ）"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（5）"
+        },
+        {
+          "type": "text",
+          "text": "b",
+          "marks": [
+            {
+              "type": "textStyle",
+              "attrs": {
+                "color": "#1a90b9",
+                "fontFamily": null,
+                "fontSize": null
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "（10時）"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "4. 汉译日答案"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（1）李さんは 図書館で 勉強します。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（2）李さんは 毎日 コーヒーを 飲みます。"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "（3）森さんは 今朝 何も 食べませんでした。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 1
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "听力原文"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "練習Ⅱ 第3题 听力原文（小野さんの 1日）"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "小野さんの 1日"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "小野さんは、朝 6時に 起きました。朝、何も 食べませんでした。8時半に 会社へ 行きました。9時から 5時まで 働きました。昼、パンと チーズを 食べました。6時に バスで うちへ 帰りました。夜、カレーを 食べました。テレビを 見ませんでした。10時に 寝ました。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "中文参考翻译：",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": null
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "小野的一天：小野早上 6 点起床。早上什么都没吃。8 点半去公司。从 9 点工作到 5 点。中午吃了面包和奶酪。6 点坐公交车回家。晚上吃了咖喱。没有看电视。10 点睡觉。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "練習Ⅰ 第3题 听力原文"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "（1）今日 手紙を 書きますか。 ーー いいえ、書きません。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "（2）昨日 映画を 見ましたか。 ーー いいえ、見ませんでした。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "（3）今晩 CDを 聞きますか。 ーー いいえ、聞きません。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "（4）昨日の 新聞を 読みましたか。 ーー はい、読みました。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "（5）先週 テニスを しましたか。 ーー いいえ、しませんでした。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "（6）昨日 何を 買いましたか。 ーー パソコンを 買いました。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "（7）毎朝 何を 飲みますか。 ーー 何も 飲みません。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "（8）毎晩 何を 聞きますか。 ーー CDを 聞きます。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "（9）日曜日 何を しましたか。 ーー 何も しませんでした。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "（10）昨日の 朝 何を 食べましたか。 ーー パンと 卵を 食べました。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": null,
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "練習Ⅰ 第4题 听力原文"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "【例】小野さんの 1日です。小野さんは 今日 会社へ 行きませんでした。午前中 部屋を 掃除しました。午後 公園で 写真を 撮りました。夜 手紙を 書きました。10時から 11時まで 音楽を 聞きました。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "（1）李さんの 1日です。李さんは 今朝 6時に 起きました。9時から 5時まで 働きました。本屋で 本を 買いました。夜 テレビを 見ませんでした。11時に 寝ました。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": null
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "（2）張さんの 1日です。昨日の 日曜日 8時に 起きました。午前中 日本語を 勉強しませんでした。午後 友達と サッカーを しました。夜 テレビを 見ました。11時半に 寝ました。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -68,13 +68,25 @@
                             "id": 7,
                             "lesson": 7,
                             "name": "第7课",
-                            "file": "beginner-upper/lesson-07.json"
+                            "file": "beginner-upper/lesson-07.json",
+                            "pages": [
+                                {
+                                    "id": "lesson-07-exercise",
+                                    "name": "第七课练习题"
+                                }
+                            ]
                         },
                         {
                             "id": 8,
                             "lesson": 8,
                             "name": "第8课",
                             "file": "beginner-upper/lesson-08.json"
+                        }
+                    ],
+                    "pages": [
+                        {
+                            "id": "daily-life",
+                            "name": "某人一天的生活"
                         }
                     ]
                 },

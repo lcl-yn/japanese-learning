@@ -135,6 +135,13 @@ function onSelect(index: string) {
           <template #title>{{ lesson.name }}</template>
           <el-menu-item :index="`/study/${book.code}/${unit.unit}/${lesson.lesson}/reading`">课文</el-menu-item>
           <el-menu-item :index="`/study/${book.code}/${unit.unit}/${lesson.lesson}/grammar`">语法</el-menu-item>
+          <el-menu-item
+            v-for="page in lesson.pages ?? []"
+            :key="`${book.code}-${unit.unit}-${lesson.id}-${page.id}`"
+            :index="`/study/${book.code}/${unit.unit}/page/${page.id}`"
+          >
+            {{ page.name }}
+          </el-menu-item>
         </el-sub-menu>
         <el-menu-item
           v-for="page in unit.pages ?? []"

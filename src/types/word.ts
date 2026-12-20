@@ -33,6 +33,8 @@ export interface LessonMeta {
   lesson: number
   name: string
   file: string
+  /** 课下附带的文档页，排在语法后面。 */
+  pages?: UnitPageMeta[]
 }
 
 export interface UnitPageMeta {
