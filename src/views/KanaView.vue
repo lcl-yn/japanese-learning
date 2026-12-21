@@ -4,6 +4,7 @@ import { useRoute, useRouter } from 'vue-router'
 import { Close } from '@element-plus/icons-vue'
 import KanaChart from '@/components/KanaChart.vue'
 import { dakuonChart, handakuonChart, hiraganaChart, youonChart } from '@/data/kana'
+import { particleGroups, particleLessonLabel, particleLessonPath, sortedParticleUsages } from '@/data/particles'
 import { posGroups } from '@/data/partOfSpeech'
 import { specialGodanCore, specialGodanRest, type SpecialGodan } from '@/data/specialGodan'
 import { kanjiReadings } from '@/data/kanjiReadings'
@@ -31,6 +32,7 @@ const kanaSections = [
   { id: 'pitch', label: '高低音' },
   { id: 'counter', label: '量词' },
   { id: 'pos', label: '词性解释' },
+  { id: 'particle', label: '助词' },
   { id: 'special', label: '特殊一类动词' },
   { id: 'verb3', label: '三类动词' },
   { id: 'verb2', label: '二类动词' },
@@ -91,6 +93,14 @@ const verbSheet = computed(() => {
 function openSection(id: KanaSectionId) {
   if (id === activeSection.value) return
   void router.push({ path: '/kana', query: id === 'chart' ? {} : { topic: id } })
+}
+
+const particleRows = sortedParticleUsages()
+const particleCards = particleGroups()
+
+/** 打开这一条助词学到的课文或语法。 */
+function openParticleLesson(path: string) {
+  void router.push(path)
 }
 
 type PitchLevel = 'low' | 'high'
@@ -1261,6 +1271,49 @@ watch(activeSection, () => {
           </div>
         </section>
 
+        <section v-else-if="activeSection === 'particle'" class="kana-particle">
+          <h3>助词</h3>
+          <p class="particle-lead">目前整理初级上册第1到第8课。按助词排列，学到新的用法后继续补上。</p>
+          <div v-if="phoneLayout" class="particle-list">
+            <article v-for="group in particleCards" :key="group.particle" class="particle-card">
+              <p class="particle-badge" lang="ja">{{ group.particle }}</p>
+              <div class="particle-uses">
+                <div v-for="(item, index) in group.rows" :key="`${item.particle}-${item.lesson}-${index}`" class="particle-use">
+                  <p class="particle-usage">{{ item.usage }}</p>
+                  <p class="particle-example" lang="ja">{{ item.example }}</p>
+                  <button type="button" class="particle-lesson" @click="openParticleLesson(particleLessonPath(item))">
+                    {{ particleLessonLabel(item) }}
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div v-else class="particle-scroll">
+            <table class="particle-table">
+              <thead>
+                <tr>
+                  <th>课程地址</th>
+                  <th>助词</th>
+                  <th>助词用法</th>
+                  <th>举例</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="(item, index) in particleRows" :key="`${item.particle}-${item.lesson}-${index}`">
+                  <td>
+                    <button type="button" class="particle-lesson" @click="openParticleLesson(particleLessonPath(item))">
+                      {{ particleLessonLabel(item) }}
+                    </button>
+                  </td>
+                  <td class="particle-name" lang="ja">{{ item.particle }}</td>
+                  <td>{{ item.usage }}</td>
+                  <td lang="ja">{{ item.example }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
         <section v-else-if="verbSheet" class="kana-special">
           <h3>{{ verbSheet.title }}</h3>
           <p class="special-lead">{{ verbSheet.lead }}</p>
@@ -1683,6 +1736,7 @@ html[data-layout='phone'] .tap-hint {
 html[data-layout='phone'] .kana-marks > h3,
 html[data-layout='phone'] .kana-pitch > h3,
 html[data-layout='phone'] .kana-pos > h3,
+html[data-layout='phone'] .kana-particle > h3,
 html[data-layout='phone'] .kana-special > h3 {
   display: none;
 }
@@ -1724,6 +1778,7 @@ html[data-layout='phone'] .counter-lead,
 html[data-layout='phone'] .counter-note,
 html[data-layout='phone'] .counter-ask,
 html[data-layout='phone'] .pos-lead,
+html[data-layout='phone'] .particle-lead,
 html[data-layout='phone'] .special-lead {
   color: #6f6a62;
   text-align: left;
@@ -2641,6 +2696,123 @@ html[data-layout='phone'] .irregular {
   display: block;
   margin-top: 2px;
   color: #c2410c;
+  font-size: 12px;
+}
+
+.kana-particle h3 {
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.particle-lead {
+  margin: 0 0 16px;
+  color: #57534e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.particle-scroll {
+  overflow-x: auto;
+}
+
+.particle-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.particle-table th,
+.particle-table td {
+  padding: 8px 10px;
+  border: 1px solid #e4e7ed;
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.particle-table th {
+  background: #f3e4df;
+  color: #1c1917;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.particle-name {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.particle-lesson {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #9f3d2f;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.particle-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.particle-card {
+  display: flex;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(92 72 40 / 6%);
+}
+
+.particle-badge {
+  display: grid;
+  flex: none;
+  place-items: center;
+  min-width: 52px;
+  height: 52px;
+  margin: 0;
+  padding: 0 8px;
+  border-radius: 16px;
+  background: #fff7f0;
+  color: #f8882c;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.particle-uses {
+  min-width: 0;
+  flex: 1;
+}
+
+.particle-use + .particle-use {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #efe6d8;
+}
+
+.particle-usage {
+  margin: 0;
+  color: #2c2824;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.particle-example {
+  margin: 4px 0 0;
+  color: #44403c;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.particle-card .particle-lesson {
+  margin-top: 4px;
+  color: #8a8478;
   font-size: 12px;
 }
 </style>
