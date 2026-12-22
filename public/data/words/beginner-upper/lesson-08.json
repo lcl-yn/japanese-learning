@@ -104,7 +104,7 @@
         "scale": "⓪"
     },
     {
-        "cn": "速递,快件",
+        "cn": "速递,快件,快递",
         "jp": "そくたつ",
         "jp_write": "速達",
         "describe": "",
@@ -147,7 +147,7 @@
         "cn": "姓名",
         "jp": "なまえ",
         "jp_write": "名前",
-        "describe": "",
+        "describe": "名前 (​なまえ)\n口语、普通、日常。问姓名、填表格、日常对话\n​お名前は何ですか - 你叫什么名字\n\n名​(な)\n书面、古雅、文学、郑重。作品标题、诗歌、古典、正式称谓\n君の名は - 电影 你的名字",
         "part_of_speech": "名",
         "scale": "⓪"
     },
@@ -155,7 +155,7 @@
         "cn": "事件,事情",
         "jp": "けん",
         "jp_write": "件",
-        "describe": "",
+        "describe": "核心意思是 “事情、事件、案件”，也作量词，用于“～件事”\nこの件 - 这件事、此事项\nじけん - \t事件、案子",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -187,7 +187,7 @@
         "cn": "冰激凌",
         "jp": "アイスクリーム",
         "jp_write": "アイスクリーム",
-        "describe": "",
+        "describe": "外来语： ice cream",
         "part_of_speech": "名",
         "scale": "⑤"
     },
@@ -195,7 +195,7 @@
         "cn": "面粉",
         "jp": "こむぎこ",
         "jp_write": "小麦粉",
-        "describe": "",
+        "describe": "就是做面包、蛋糕、面条用的面粉",
         "part_of_speech": "名",
         "scale": "⓪"
     },
@@ -219,7 +219,7 @@
         "cn": "勺子",
         "jp": "スプーン",
         "jp_write": "スプーン",
-        "describe": "",
+        "describe": "外来语：spoon",
         "part_of_speech": "名",
         "scale": "②"
     },
@@ -227,7 +227,7 @@
         "cn": "叉子",
         "jp": "フォーク",
         "jp_write": "フォーク",
-        "describe": "",
+        "describe": "外来语：fork",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -235,7 +235,7 @@
         "cn": "餐刀",
         "jp": "ナイフ",
         "jp_write": "ナイフ",
-        "describe": "",
+        "describe": "外来语：knife",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -283,7 +283,7 @@
         "cn": "还,尚",
         "jp": "まだ",
         "jp_write": "まだ",
-        "describe": "经常和 もう （已经）配合出现",
+        "describe": "经常和 もう （已经）配合出现\n\n还没有 - 可用「まだありません」或「まだない」。前者礼貌，后者随意",
         "part_of_speech": "副词",
         "scale": "①"
     },
@@ -304,7 +304,7 @@
         "scale": "④"
     },
     {
-        "cn": "再一次",
+        "cn": "再来一次,再一次",
         "jp": "もういちど",
         "jp_write": "もう一度",
         "describe": "",
