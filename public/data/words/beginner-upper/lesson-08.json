@@ -272,6 +272,30 @@
         "scale": "③"
     },
     {
+        "cn": "黄金",
+        "jp": "おうごん",
+        "jp_write": "黄金",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "金钱",
+        "jp": "きんせん",
+        "jp_write": "金銭",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "有钱人,富人,大款",
+        "jp": "かねもち",
+        "jp_write": "金持ち",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
         "cn": "已经",
         "jp": "もう",
         "jp_write": "もう",
@@ -358,30 +382,6 @@
         "describe": "",
         "part_of_speech": "词组",
         "scale": ""
-    },
-    {
-        "cn": "黄金",
-        "jp": "おうごん",
-        "jp_write": "黄金",
-        "describe": "",
-        "part_of_speech": "名",
-        "scale": "⓪"
-    },
-    {
-        "cn": "金钱",
-        "jp": "きんせん",
-        "jp_write": "金銭",
-        "describe": "",
-        "part_of_speech": "名",
-        "scale": "①"
-    },
-    {
-        "cn": "有钱人,富人,大款",
-        "jp": "かねもち",
-        "jp_write": "金持ち",
-        "describe": "",
-        "part_of_speech": "名",
-        "scale": "③"
     },
     {
         "cn": "您叫什么名字",
