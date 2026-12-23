@@ -67,6 +67,30 @@
         "cn": "钱,金钱",
         "jp": "おかね",
         "jp_write": "お金",
+        "describe": "平时说话、写东西，基本都用“お金”\n\n比如“有钱/没钱”“收钱”“赚钱”这类表达，用「お金」才自然。",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "金钱",
+        "jp": "きんせん",
+        "jp_write": "金銭",
+        "describe": "规则、文件、正式表达用“金銭”\n\n金銭消費貸借契約（借款合同，贷款协议里的标准用语）\n金銭的な補償（经济赔偿）、金銭授受の禁止（禁止金钱往来，多用于防止贿赂）\n金銭感覚（金钱观）：这是少数日常也会用的说法",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "有钱人,富人,大款",
+        "jp": "かねもち",
+        "jp_write": "金持ち",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "黄金",
+        "jp": "おうごん",
+        "jp_write": "黄金",
         "describe": "",
         "part_of_speech": "名",
         "scale": "⓪"
@@ -267,30 +291,6 @@
         "cn": "午休",
         "jp": "ひるやすみ",
         "jp_write": "昼休み",
-        "describe": "",
-        "part_of_speech": "名",
-        "scale": "③"
-    },
-    {
-        "cn": "黄金",
-        "jp": "おうごん",
-        "jp_write": "黄金",
-        "describe": "",
-        "part_of_speech": "名",
-        "scale": "⓪"
-    },
-    {
-        "cn": "金钱",
-        "jp": "きんせん",
-        "jp_write": "金銭",
-        "describe": "",
-        "part_of_speech": "名",
-        "scale": "①"
-    },
-    {
-        "cn": "有钱人,富人,大款",
-        "jp": "かねもち",
-        "jp_write": "金持ち",
         "describe": "",
         "part_of_speech": "名",
         "scale": "③"
