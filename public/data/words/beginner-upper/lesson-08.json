@@ -360,74 +360,10 @@
         "scale": ""
     },
     {
-        "cn": "拜托了",
-        "jp": "おねがいします",
-        "jp_write": "お願いします",
-        "describe": "",
-        "part_of_speech": "寒暄语",
-        "scale": ""
-    },
-    {
-        "cn": "明白了",
-        "jp": "わかりました",
-        "jp_write": "分かりました",
-        "describe": "",
-        "part_of_speech": "词组",
-        "scale": ""
-    },
-    {
-        "cn": "太好了",
-        "jp": "よかったです",
-        "jp_write": "よかったです",
-        "describe": "",
-        "part_of_speech": "词组",
-        "scale": ""
-    },
-    {
-        "cn": "您叫什么名字",
-        "jp": "おなまえはなんですか",
-        "jp_write": "お名前は何ですか",
-        "describe": "",
-        "part_of_speech": "词组",
-        "scale": ""
-    },
-    {
-        "cn": "送礼物",
-        "jp": "プレゼントをおくります",
-        "jp_write": "プレゼントを送ります",
-        "describe": "",
-        "part_of_speech": "词组",
-        "scale": ""
-    },
-    {
-        "cn": "发邮件",
-        "jp": "メールをおくります",
-        "jp_write": "メールを送ります",
-        "describe": "",
-        "part_of_speech": "词组",
-        "scale": ""
-    },
-    {
-        "cn": "做菜",
-        "jp": "りょうりをつくります",
-        "jp_write": "料理を作ります",
-        "describe": "",
-        "part_of_speech": "词组",
-        "scale": ""
-    },
-    {
-        "cn": "做纸飞机",
-        "jp": "かみひこうきをつくります",
-        "jp_write": "紙飛行機を作ります",
-        "describe": "",
-        "part_of_speech": "词组",
-        "scale": ""
-    },
-    {
-        "cn": "拿到,得到",
+        "cn": "拿到,得到,领到,收到",
         "jp": "もらう",
         "jp_write": "もらう",
-        "describe": "一类动词,他动词",
+        "describe": "一类动词,他动词\n\n凡是\"东西从别人手里到了我手里\"，都可以用もらう\n\n从某人那里得到/收到物品、信息或好处（他动词，强调“接受”的动作）",
         "part_of_speech": "辞书形",
         "scale": "",
         "renyou_form": {
@@ -442,38 +378,20 @@
         }
     },
     {
-        "cn": "见",
-        "jp": "あう",
-        "jp_write": "会う",
-        "describe": "一类动词,自动词",
+        "cn": "收到,送到,寄到",
+        "jp": "とどく",
+        "jp_write": "届く",
+        "describe": "一类动词,自动词\n\n物品到达接收方手中（自动词，强调“送达”的结果状态）。\n\nならう - 强调向别人学习。\n勉強します - 强调自学",
         "part_of_speech": "辞书形",
         "scale": "",
         "renyou_form": {
-            "jp": "あい",
-            "jp_write": "会い",
+            "jp": "とどき",
+            "jp_write": "届き",
             "part_of_speech": "连用形"
         },
         "verb_form": {
-            "jp": "あいます",
-            "jp_write": "会います",
-            "part_of_speech": "动1"
-        }
-    },
-    {
-        "cn": "寄",
-        "jp": "おくる",
-        "jp_write": "送る",
-        "describe": "一类动词,他动词",
-        "part_of_speech": "辞书形",
-        "scale": "",
-        "renyou_form": {
-            "jp": "おくり",
-            "jp_write": "送り",
-            "part_of_speech": "连用形"
-        },
-        "verb_form": {
-            "jp": "おくります",
-            "jp_write": "送ります",
+            "jp": "とどきます",
+            "jp_write": "届きます",
             "part_of_speech": "动1"
         }
     },
@@ -481,7 +399,7 @@
         "cn": "做,制造",
         "jp": "つくる",
         "jp_write": "作る",
-        "describe": "一类动词,他动词",
+        "describe": "一类动词,他动词\n\"做、制作、创造\"​ —— 从无到有、或从材料到成品，把某物造出来。\n① 做饭、做菜（最常见）\n晩ご飯を作る。 - 做晚饭。\n\n② 制作（物品、作品）\n論文を作る。 - 写论文。\n\n③ 创造、建立（抽象事物）\n歴史を作る。 - 创造历史。\n貯金を作る。 - 攒钱（攒出一笔积蓄）。",
         "part_of_speech": "辞书形",
         "scale": "",
         "renyou_form": {
@@ -499,7 +417,7 @@
         "cn": "胖",
         "jp": "ふとる",
         "jp_write": "太る",
-        "describe": "一类动词,自动词",
+        "describe": "一类动词,自动词\n它是个自动词（不及物），描述的是\"身体自然变胖\"这个状态变化，不涉及\"把谁养胖\"的使动。\n\n①人变胖（最直接）\n最近、太った。 - 最近胖了。\n夏休みで3キロ太った。 - 暑假胖了3公斤。\nあまり太りたくない。 - 不太想变胖。\n\n② 形容\"胖\"的状态（太っている）\n形容\"已经是胖的状态/体型\"时，常用 ている​ 形：\nあの人はちょっと太っている。 - 那个人有点胖。\n太りすぎ。- 太胖了 / 超重了。\n\n③ 引申：变厚、变多（较少）\n財布が太る。- 钱包鼓了（钱变多）。\n本が太る。 - 书变厚了。",
         "part_of_speech": "辞书形",
         "scale": "",
         "renyou_form": {
@@ -514,10 +432,28 @@
         }
     },
     {
+        "cn": "学习",
+        "jp": "ならう",
+        "jp_write": "習う",
+        "describe": "一类动词,他动词\n李さんは先生に日本語を習います。",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "ならい",
+            "jp_write": "習い",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "ならいます",
+            "jp_write": "習います",
+            "part_of_speech": "动1"
+        }
+    },
+    {
         "cn": "寄(信)",
         "jp": "だす",
         "jp_write": "出す",
-        "describe": "一类动词,他动词",
+        "describe": "一类动词,他动词\n\"出す\" 不关心东西最终到没到，只关心\"从手里放出去\"这一步。\n出す​ 看的是\"出口\"",
         "part_of_speech": "辞书形",
         "scale": "",
         "renyou_form": {
@@ -532,20 +468,38 @@
         }
     },
     {
-        "cn": "收到,送到,寄到",
-        "jp": "とどく",
-        "jp_write": "届く",
-        "describe": "一类动词,自动词",
+        "cn": "寄",
+        "jp": "おくる",
+        "jp_write": "送る",
+        "describe": "一类动词,他动词\n核心是\"把某物/某人送往某处\"，强调传递的过程与接收方\n送る​ 看的是\"目的地\"",
         "part_of_speech": "辞书形",
         "scale": "",
         "renyou_form": {
-            "jp": "とどき",
-            "jp_write": "届き",
+            "jp": "おくり",
+            "jp_write": "送り",
             "part_of_speech": "连用形"
         },
         "verb_form": {
-            "jp": "とどきます",
-            "jp_write": "届きます",
+            "jp": "おくります",
+            "jp_write": "送ります",
+            "part_of_speech": "动1"
+        }
+    },
+    {
+        "cn": "见面,碰面,遇见",
+        "jp": "あう",
+        "jp_write": "会う",
+        "describe": "一类动词,自动词\n友達に会う - 和朋友见面",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "あい",
+            "jp_write": "会い",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "あいます",
+            "jp_write": "会います",
             "part_of_speech": "动1"
         }
     },
@@ -582,24 +536,6 @@
         "verb_form": {
             "jp": "かします",
             "jp_write": "貸します",
-            "part_of_speech": "动1"
-        }
-    },
-    {
-        "cn": "学习",
-        "jp": "ならう",
-        "jp_write": "習う",
-        "describe": "一类动词,他动词\n李さんは先生に日本語を習います。\n\nならう - 强调向别人学习。\n勉強します - 强调自学",
-        "part_of_speech": "辞书形",
-        "scale": "",
-        "renyou_form": {
-            "jp": "ならい",
-            "jp_write": "習い",
-            "part_of_speech": "连用形"
-        },
-        "verb_form": {
-            "jp": "ならいます",
-            "jp_write": "習います",
             "part_of_speech": "动1"
         }
     },
@@ -710,5 +646,69 @@
             "jp_write": "届けます",
             "part_of_speech": "动2"
         }
+    },
+    {
+        "cn": "送礼物",
+        "jp": "プレゼントをおくります",
+        "jp_write": "プレゼントを送ります",
+        "describe": "",
+        "part_of_speech": "词组",
+        "scale": ""
+    },
+    {
+        "cn": "发邮件",
+        "jp": "メールをおくります",
+        "jp_write": "メールを送ります",
+        "describe": "",
+        "part_of_speech": "词组",
+        "scale": ""
+    },
+    {
+        "cn": "做菜",
+        "jp": "りょうりをつくります",
+        "jp_write": "料理を作ります",
+        "describe": "",
+        "part_of_speech": "词组",
+        "scale": ""
+    },
+    {
+        "cn": "做纸飞机",
+        "jp": "かみひこうきをつくります",
+        "jp_write": "紙飛行機を作ります",
+        "describe": "",
+        "part_of_speech": "词组",
+        "scale": ""
+    },
+    {
+        "cn": "拜托了",
+        "jp": "おねがいします",
+        "jp_write": "お願いします",
+        "describe": "",
+        "part_of_speech": "寒暄语",
+        "scale": ""
+    },
+    {
+        "cn": "明白了",
+        "jp": "わかりました",
+        "jp_write": "分かりました",
+        "describe": "",
+        "part_of_speech": "词组",
+        "scale": ""
+    },
+    {
+        "cn": "太好了",
+        "jp": "よかったです",
+        "jp_write": "よかったです",
+        "describe": "",
+        "part_of_speech": "词组",
+        "scale": ""
+    },
+    {
+        "cn": "您叫什么名字",
+        "jp": "おなまえはなんですか",
+        "jp_write": "お名前は何ですか",
+        "describe": "",
+        "part_of_speech": "词组",
+        "scale": ""
     }
 ]
