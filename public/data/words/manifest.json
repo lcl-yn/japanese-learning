@@ -87,6 +87,11 @@
                         {
                             "id": "daily-life",
                             "name": "某人一天的生活"
+                        },
+                        {
+                            "id": "unit-exercise",
+                            "name": "单元练习",
+                            "kind": "exercise"
                         }
                     ]
                 },

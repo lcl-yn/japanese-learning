@@ -45,6 +45,8 @@ export interface UnitPageMeta {
   lesson?: number
   /** 词表文件，相对 public/data/words。 */
   file?: string
+  /** 单元练习页。打开后按题作答，答案默认隐藏。 */
+  kind?: 'exercise'
 }
 
 export interface UnitMeta {

@@ -28,3 +28,20 @@ export function isWordPage(page: UnitPageMeta): page is UnitPageMeta & { lesson:
 export function wordPages(unit: UnitMeta | undefined): Array<UnitPageMeta & { lesson: number; file: string }> {
   return (unit?.pages ?? []).filter(isWordPage)
 }
+
+/**
+ * 按页面 id 找出单元页。课下附页和单元同级页用同一套地址。
+ *
+ * @param unit 单元；没有单元时为空
+ * @param pageId 页面 id
+ * @return 找到的页面；没有则为空
+ */
+export function findUnitPage(unit: UnitMeta | undefined, pageId: string): UnitPageMeta | null {
+  const fromUnit = unit?.pages?.find((page) => page.id === pageId)
+  if (fromUnit) return fromUnit
+  for (const lesson of unit?.lessons ?? []) {
+    const fromLesson = lesson.pages?.find((page) => page.id === pageId)
+    if (fromLesson) return fromLesson
+  }
+  return null
+}

@@ -2,14 +2,16 @@
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useWordsStore } from '@/stores/words'
-import { wordPages } from '@/utils/unitPages'
+import { findUnitPage, isWordPage } from '@/utils/unitPages'
+import { isExercisePage } from '@/utils/unitExercise'
 import LessonDocumentView from '@/views/LessonDocumentView.vue'
+import UnitExerciseView from '@/views/UnitExerciseView.vue'
 import UnitWordsView from '@/views/UnitWordsView.vue'
 
 const route = useRoute()
 const wordsStore = useWordsStore()
 
-const wordPage = computed(() => {
+const currentPage = computed(() => {
   const bookId = route.params.bookId
   const unitRaw = route.params.unitId
   const pageId = route.params.pageId
@@ -17,13 +19,24 @@ const wordPage = computed(() => {
   const unit = wordsStore.manifest.books
     .find((book) => book.code === bookId)
     ?.units.find((item) => item.unit === Number(unitRaw))
-  return wordPages(unit).find((page) => page.id === pageId) ?? null
+  return findUnitPage(unit, pageId)
+})
+
+const wordPage = computed(() => {
+  const page = currentPage.value
+  return page && isWordPage(page) ? page : null
+})
+
+const exercisePage = computed(() => {
+  const page = currentPage.value
+  return page && isExercisePage(page) ? page : null
 })
 </script>
 
 <template>
   <p v-if="!wordsStore.loaded" class="status">加载中…</p>
   <UnitWordsView v-else-if="wordPage" :lesson="wordPage.lesson" :title="wordPage.name" />
+  <UnitExerciseView v-else-if="exercisePage" :title="exercisePage.name" />
   <LessonDocumentView v-else section="reading" />
 </template>
 
