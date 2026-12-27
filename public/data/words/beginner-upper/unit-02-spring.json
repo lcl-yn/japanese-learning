@@ -1,0 +1,566 @@
+[
+    {
+        "cn": "蛋包饭",
+        "jp": "おむらいす",
+        "jp_write": "オムライス",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "意大利面",
+        "jp": "ぱすた",
+        "jp_write": "パスタ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "咖喱饭",
+        "jp": "かれーらいす",
+        "jp_write": "カレーライス",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "④"
+    },
+    {
+        "cn": "油炸夹馅土豆团",
+        "jp": "ころっけ",
+        "jp_write": "コロッケ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "②"
+    },
+    {
+        "cn": "汉堡牛肉饼",
+        "jp": "はんばーぐ",
+        "jp_write": "ハンバーグ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "炸虾",
+        "jp": "えびふらい",
+        "jp_write": "エビフライ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "牛排,烤肉",
+        "jp": "すてーき",
+        "jp_write": "ステーキ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "②"
+    },
+    {
+        "cn": "奶汁烤菜",
+        "jp": "ぐらたん",
+        "jp_write": "グラタン",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "②"
+    },
+    {
+        "cn": "比萨饼",
+        "jp": "ぴざ",
+        "jp_write": "ピザ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "三明治",
+        "jp": "さんどいっち",
+        "jp_write": "サンドイッチ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "④"
+    },
+    {
+        "cn": "汉堡包",
+        "jp": "はんばーがー",
+        "jp_write": "ハンバーガー",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "炖牛肉",
+        "jp": "びーふしちゅー",
+        "jp_write": "ビーフシチュー",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "④"
+    },
+    {
+        "cn": "汤",
+        "jp": "すーぷ",
+        "jp_write": "スープ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "色拉",
+        "jp": "さらだ",
+        "jp_write": "サラダ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "干酪",
+        "jp": "ちーず",
+        "jp_write": "チーズ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "小腊肠",
+        "jp": "うぃんな",
+        "jp_write": "ウィンナ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "煎鸡蛋",
+        "jp": "めだまやき",
+        "jp_write": "目玉焼き",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "面包",
+        "jp": "ぱん",
+        "jp_write": "パン",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "冰激凌",
+        "jp": "あいすくりーむ",
+        "jp_write": "アイスクリーム",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⑤"
+    },
+    {
+        "cn": "蛋糕",
+        "jp": "けーき",
+        "jp_write": "ケーキ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "鲜奶油冰激凌水果杯",
+        "jp": "ぱふぇ",
+        "jp_write": "パフェ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "酸奶",
+        "jp": "よーぐると",
+        "jp_write": "ヨーグルト",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "布丁",
+        "jp": "ぷりん",
+        "jp_write": "プリン",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "刨冰",
+        "jp": "かきごおり",
+        "jp_write": "かき氷",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "橙汁",
+        "jp": "おれんじじゅーす",
+        "jp_write": "オレンジジュース",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⑤"
+    },
+    {
+        "cn": "可乐",
+        "jp": "こーら",
+        "jp_write": "コーラ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "红茶",
+        "jp": "こうちゃ",
+        "jp_write": "紅茶",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "咖啡",
+        "jp": "こーひー",
+        "jp_write": "コーヒー",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "牛奶",
+        "jp": "ぎゅうにゅう",
+        "jp_write": "牛乳",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "绿茶",
+        "jp": "りょくちゃ",
+        "jp_write": "緑茶",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "日本酒",
+        "jp": "にほんしゅ",
+        "jp_write": "日本酒",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "啤酒",
+        "jp": "びーる",
+        "jp_write": "ビール",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "威士忌",
+        "jp": "ういすきー",
+        "jp_write": "ウイスキー",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "葡萄酒",
+        "jp": "わいん",
+        "jp_write": "ワイン",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "天麸罗盖饭",
+        "jp": "てんどん",
+        "jp_write": "天丼",
+        "describe": "将天麸罗盖在白饭上并淋上汁",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "牛肉盖饭",
+        "jp": "ぎゅうどん",
+        "jp_write": "牛丼",
+        "describe": "牛肉加白糖酱油调料煮熟浇在白米饭上",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "套餐",
+        "jp": "ていしょく",
+        "jp_write": "定食",
+        "describe": "生鱼片炸猪排等菜肴配上米饭、酱汤等",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "酱汤",
+        "jp": "みそしる",
+        "jp_write": "味噌汁",
+        "describe": "大酱用汤料溶解再加上蔬菜等煮成的汤",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "米饭",
+        "jp": "ごはん",
+        "jp_write": "ご飯",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "炒面",
+        "jp": "やきそば",
+        "jp_write": "焼きそば",
+        "describe": "将肉、蔬菜、面条等加汁醋炒的炒面",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "杂样煎菜饼",
+        "jp": "おこのみやき",
+        "jp_write": "お好み焼き",
+        "describe": "在面粉里加鸡蛋、水，再搅拌菜和肉烙成的一种饼",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "日式牛肉火锅",
+        "jp": "すきやき",
+        "jp_write": "すき焼き",
+        "describe": "牛肉、豆腐、葱等用白糖酱油调料煮的火锅",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "生鲜鱼,贝片",
+        "jp": "さしみ",
+        "jp_write": "刺し身",
+        "describe": "新鲜的生鱼或贝类切成薄片蘸酱油食用",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "寿司",
+        "jp": "すし",
+        "jp_write": "寿司",
+        "describe": "将生鲜鱼、贝片放在用醋拌的饭团上",
+        "part_of_speech": "名",
+        "scale": "②"
+    },
+    {
+        "cn": "天麸罗",
+        "jp": "てんぷら",
+        "jp_write": "天ぷら",
+        "describe": "将鱼、蔬菜用干炸粉裹好再用油炸",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "炸猪排",
+        "jp": "とんかつ",
+        "jp_write": "とんかつ",
+        "describe": "猪肉段滚鸡蛋、面包粉后，再用油炸",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "天麸罗汤面",
+        "jp": "てんぷらうどん",
+        "jp_write": "天ぷらうどん",
+        "describe": "面条上放上天麸罗（うどん：用小麦面粉做成的面条）",
+        "part_of_speech": "名",
+        "scale": "⑤"
+    },
+    {
+        "cn": "凉荞麦面条",
+        "jp": "ざるそば",
+        "jp_write": "ざるそば",
+        "describe": "盛在小笼屉上蘸酱油味汁吃的荞麦面条（そば：用荞麦面做成的面条）",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "鳗鱼饭",
+        "jp": "うなじゅう",
+        "jp_write": "うな重",
+        "describe": "鳗鱼蘸酱油调料烧烤后放在米饭上",
+        "part_of_speech": "名",
+        "scale": "②"
+    },
+    {
+        "cn": "汤面,面条",
+        "jp": "らーめん",
+        "jp_write": "ラーメン",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "烹饪方法",
+        "jp": "ちょうりほう",
+        "jp_write": "調理法",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "饺子",
+        "jp": "ぎょうざ",
+        "jp_write": "餃子",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "肉包子",
+        "jp": "にくまん",
+        "jp_write": "肉まん",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "炒饭",
+        "jp": "ちゃーはん",
+        "jp_write": "チャーハン",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "烧麦",
+        "jp": "しゅうまい",
+        "jp_write": "シューマイ",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "八宝菜",
+        "jp": "はっぽうさい",
+        "jp_write": "八宝菜",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⑤"
+    },
+    {
+        "cn": "青椒肉丝",
+        "jp": "ちんじゃおろーす",
+        "jp_write": "チンジャオロース",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⑥"
+    },
+    {
+        "cn": "烧烤",
+        "jp": "やく",
+        "jp_write": "焼く",
+        "describe": "一类动词,他动词",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "やき",
+            "jp_write": "焼き",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "やきます",
+            "jp_write": "焼きます",
+            "part_of_speech": "动1"
+        }
+    },
+    {
+        "cn": "煮,炖,熬,煨,焖",
+        "jp": "にる",
+        "jp_write": "煮る",
+        "describe": "二类动词,他动词",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "に",
+            "jp_write": "煮",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "にます",
+            "jp_write": "煮ます",
+            "part_of_speech": "动2"
+        }
+    },
+    {
+        "cn": "炒",
+        "jp": "いためる",
+        "jp_write": "炒める",
+        "describe": "二类动词,他动词",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "いため",
+            "jp_write": "炒め",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "いためます",
+            "jp_write": "炒めます",
+            "part_of_speech": "动2"
+        }
+    },
+    {
+        "cn": "炸",
+        "jp": "あげる",
+        "jp_write": "揚げる",
+        "describe": "二类动词,他动词",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "あげ",
+            "jp_write": "揚げ",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "あげます",
+            "jp_write": "揚げます",
+            "part_of_speech": "动2"
+        }
+    },
+    {
+        "cn": "蒸",
+        "jp": "むす",
+        "jp_write": "蒸す",
+        "describe": "一类动词,他动词",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "むし",
+            "jp_write": "蒸し",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "むします",
+            "jp_write": "蒸します",
+            "part_of_speech": "动1"
+        }
+    },
+    {
+        "cn": "煮,烫,焯",
+        "jp": "ゆでる",
+        "jp_write": "ゆでる",
+        "describe": "二类动词,他动词",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "ゆで",
+            "jp_write": "ゆで",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "ゆでます",
+            "jp_write": "ゆでます",
+            "part_of_speech": "动2"
+        }
+    }
+]

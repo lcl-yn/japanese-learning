@@ -244,6 +244,9 @@ const class2Groups: VerbGroup[] = [
       ichidan('くれる', 'くれる', '给（我）'),
       ichidan('痩せる', 'やせる', '瘦'),
       ichidan('届ける', 'とどける', '投递、提交'),
+      ichidan('炒める', 'いためる', '炒'),
+      ichidan('揚げる', 'あげる', '炸'),
+      ichidan('ゆでる', 'ゆでる', '煮、烫、焯'),
     ],
   },
   {
@@ -263,6 +266,7 @@ const class2Groups: VerbGroup[] = [
       ichidan('伸びる', 'のびる', '伸长、增长'),
       ichidan('過ぎる', 'すぎる', '经过、过度'),
       ichidan('生きる', 'いきる', '活'),
+      ichidan('煮る', 'にる', '煮、炖、熬'),
     ],
   },
 ]
@@ -298,6 +302,7 @@ const class1Groups: VerbGroup[] = [
       godan('泣く', 'なく', '哭'),
       godan('引く', 'ひく', '拉、查'),
       godan('行く', 'いく', '去', 'ます形读いきます'),
+      godan('焼く', 'やく', '烧烤'),
     ],
   },
   {
@@ -322,6 +327,7 @@ const class1Groups: VerbGroup[] = [
       godan('探す', 'さがす', '找'),
       godan('渡す', 'わたす', '递给'),
       godan('暮らす', 'くらす', '生活'),
+      godan('蒸す', 'むす', '蒸'),
     ],
   },
   {
