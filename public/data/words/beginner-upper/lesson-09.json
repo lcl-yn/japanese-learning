@@ -107,7 +107,7 @@
         "cn": "大海",
         "jp": "うみ",
         "jp_write": "海",
-        "describe": "",
+        "describe": "训读うみ。音读かい，如海辺、海外。",
         "part_of_speech": "名",
         "scale": "①"
     },
@@ -115,7 +115,7 @@
         "cn": "山",
         "jp": "やま",
         "jp_write": "山",
-        "describe": "",
+        "describe": "训读やま。音读さん、ざん，如富士山、火山。",
         "part_of_speech": "名",
         "scale": "②"
     },
@@ -171,7 +171,7 @@
         "cn": "心情",
         "jp": "きもち",
         "jp_write": "気持ち",
-        "describe": "",
+        "describe": "気持ちがいい，気持ちが悪い。口语きもい。",
         "part_of_speech": "名",
         "scale": "⓪"
     },
@@ -250,16 +250,16 @@
     {
         "cn": "热,烫",
         "jp": "あつい",
-        "jp_write": "あつい",
-        "describe": "一类形容词",
+        "jp_write": "熱い",
+        "describe": "一类形容词\n温度高。熱いスープ。和「暑い」（天气热）、「厚い」（厚）同音。",
         "part_of_speech": "形容词",
-        "scale": ""
+        "scale": "②"
     },
     {
         "cn": "凉",
         "jp": "つめたい",
         "jp_write": "冷たい",
-        "describe": "一类形容词",
+        "describe": "一类形容词\n冰冷的。冷たい水。",
         "part_of_speech": "形容词",
         "scale": "⓪"
     },
@@ -395,7 +395,7 @@
         "cn": "寒冷",
         "jp": "さむい",
         "jp_write": "寒い",
-        "describe": "一类形容词",
+        "describe": "一类形容词\n天气冷。寒い冬。",
         "part_of_speech": "形容词",
         "scale": "②"
     },
@@ -403,7 +403,7 @@
         "cn": "(天气)热",
         "jp": "あつい",
         "jp_write": "暑い",
-        "describe": "一类形容词",
+        "describe": "一类形容词\n天气热。暑い天気。和「熱い」（温度高）、「厚い」（厚）同音。",
         "part_of_speech": "形容词",
         "scale": "②"
     },
@@ -451,7 +451,7 @@
         "cn": "容易",
         "jp": "やさしい",
         "jp_write": "易しい",
-        "describe": "一类形容词",
+        "describe": "一类形容词\n易しい試験。和「優しい」（温柔）同音。",
         "part_of_speech": "形容词",
         "scale": "⓪"
     },
@@ -590,5 +590,157 @@
         "describe": "",
         "part_of_speech": "词组",
         "scale": ""
+    },
+    {
+        "cn": "饮料",
+        "jp": "のみもの",
+        "jp_write": "飲み物",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "③"
+    },
+    {
+        "cn": "购物",
+        "jp": "かいもの",
+        "jp_write": "買い物",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "遗失物",
+        "jp": "わすれもの",
+        "jp_write": "忘れ物",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "和服",
+        "jp": "きもの",
+        "jp_write": "着物",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "烟花大会",
+        "jp": "はなびたいかい",
+        "jp_write": "花火大会",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "④"
+    },
+    {
+        "cn": "海边,海滨",
+        "jp": "うみべ",
+        "jp_write": "海辺",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "海外,国外",
+        "jp": "かいがい",
+        "jp_write": "海外",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "山田",
+        "jp": "やまだ",
+        "jp_write": "山田",
+        "describe": "",
+        "part_of_speech": "专",
+        "scale": "⓪"
+    },
+    {
+        "cn": "富士山",
+        "jp": "ふじさん",
+        "jp_write": "富士山",
+        "describe": "",
+        "part_of_speech": "专",
+        "scale": "①"
+    },
+    {
+        "cn": "火山",
+        "jp": "かざん",
+        "jp_write": "火山",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "①"
+    },
+    {
+        "cn": "男性",
+        "jp": "だんせい",
+        "jp_write": "男性",
+        "describe": "",
+        "part_of_speech": "名",
+        "scale": "⓪"
+    },
+    {
+        "cn": "感觉不舒服,心情不好",
+        "jp": "きもちがわるい",
+        "jp_write": "気持ちが悪い",
+        "describe": "",
+        "part_of_speech": "词组",
+        "scale": ""
+    },
+    {
+        "cn": "恶心,不舒服(口语)",
+        "jp": "きもい",
+        "jp_write": "きもい",
+        "describe": "一类形容词\n気持ち悪い的口语。",
+        "part_of_speech": "形容词",
+        "scale": "②"
+    },
+    {
+        "cn": "厚",
+        "jp": "あつい",
+        "jp_write": "厚い",
+        "describe": "一类形容词\n厚的。厚い服。和「暑い」（天气热）、「熱い」（温度高）同音。",
+        "part_of_speech": "形容词",
+        "scale": "②"
+    },
+    {
+        "cn": "凉爽",
+        "jp": "すずしい",
+        "jp_write": "涼しい",
+        "describe": "一类形容词\n凉爽的。涼しい風。",
+        "part_of_speech": "形容词",
+        "scale": "③"
+    },
+    {
+        "cn": "黄色的",
+        "jp": "きいろい",
+        "jp_write": "黄色い",
+        "describe": "一类形容词",
+        "part_of_speech": "形容词",
+        "scale": "⓪"
+    },
+    {
+        "cn": "黑色的",
+        "jp": "くろい",
+        "jp_write": "黒い",
+        "describe": "一类形容词",
+        "part_of_speech": "形容词",
+        "scale": "②"
+    },
+    {
+        "cn": "红色的",
+        "jp": "あかい",
+        "jp_write": "赤い",
+        "describe": "一类形容词",
+        "part_of_speech": "形容词",
+        "scale": "⓪"
+    },
+    {
+        "cn": "温柔,温和",
+        "jp": "やさしい",
+        "jp_write": "優しい",
+        "describe": "一类形容词\n優しい先生。和「易しい」（容易）同音。",
+        "part_of_speech": "形容词",
+        "scale": "③"
     }
 ]
