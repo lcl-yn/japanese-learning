@@ -666,6 +666,24 @@
         }
     },
     {
+        "cn": "关,关闭",
+        "jp": "しめる",
+        "jp_write": "閉める",
+        "describe": "二类动词,他动词\nドアを閉めます - 关门\n窓を閉めます - 关窗\n目を閉めます - 闭眼\n\n閉める是他动词，閉まる（自动词）是“关上”的状态变化。",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "しめ",
+            "jp_write": "閉め",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "しめます",
+            "jp_write": "閉めます",
+            "part_of_speech": "动2"
+        }
+    },
+    {
         "cn": "洗",
         "jp": "あらう",
         "jp_write": "洗う",
@@ -789,24 +807,6 @@
             "jp": "はきます",
             "jp_write": "履きます",
             "part_of_speech": "动1"
-        }
-    },
-    {
-        "cn": "关,关闭",
-        "jp": "しめる",
-        "jp_write": "閉める",
-        "describe": "二类动词,他动词\nドアを閉めます - 关门\n窓を閉めます - 关窗\n目を閉めます - 闭眼\n\n閉める是他动词，閉まる（自动词）是“关上”的状态变化。",
-        "part_of_speech": "辞书形",
-        "scale": "",
-        "renyou_form": {
-            "jp": "しめ",
-            "jp_write": "閉め",
-            "part_of_speech": "连用形"
-        },
-        "verb_form": {
-            "jp": "しめます",
-            "jp_write": "閉めます",
-            "part_of_speech": "动2"
         }
     },
     {
