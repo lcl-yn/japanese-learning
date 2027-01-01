@@ -648,6 +648,276 @@
         }
     },
     {
+        "cn": "开,打开",
+        "jp": "あける",
+        "jp_write": "開ける",
+        "describe": "二类动词,他动词\n窓を開けます - 开窗\nドアを開けます - 开门\n鍵を開けます - 开锁\n\n開ける是他动词，開く（自动词）是“开着、打开”的状态变化。",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "あけ",
+            "jp_write": "開け",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "あけます",
+            "jp_write": "開けます",
+            "part_of_speech": "动2"
+        }
+    },
+    {
+        "cn": "洗",
+        "jp": "あらう",
+        "jp_write": "洗う",
+        "describe": "一类动词,他动词\n顔を洗います - 洗脸\n手を洗います - 洗手\n車を洗います - 洗车",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "あらい",
+            "jp_write": "洗い",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "あらいます",
+            "jp_write": "洗います",
+            "part_of_speech": "动1"
+        }
+    },
+    {
+        "cn": "刷,磨,擦",
+        "jp": "みがく",
+        "jp_write": "磨く",
+        "describe": "一类动词,他动词\n歯を磨きます - 刷牙\n鞋を磨きます - 擦鞋\n\n除“刷牙”外，还可用于擦亮、打磨东西。",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "みがき",
+            "jp_write": "磨き",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "みがきます",
+            "jp_write": "磨きます",
+            "part_of_speech": "动1"
+        }
+    },
+    {
+        "cn": "梳(头发)",
+        "jp": "とかす",
+        "jp_write": "梳かす",
+        "describe": "一类动词,他动词\n髪をとかします - 梳头\n\n也写作「梳く（とく）」，意思相同。",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "とかし",
+            "jp_write": "梳かし",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "とかします",
+            "jp_write": "梳かします",
+            "part_of_speech": "动1"
+        }
+    },
+    {
+        "cn": "穿(上衣,衣服)",
+        "jp": "きる",
+        "jp_write": "着る",
+        "describe": "二类动词,他动词\n服を着ます - 穿衣服\nコートを着ます - 穿大衣\n\n上半身用「着る」，鞋、裤子等下半身用「履く（はく）」。",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "き",
+            "jp_write": "着",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "きます",
+            "jp_write": "着ます",
+            "part_of_speech": "动2"
+        }
+    },
+    {
+        "cn": "放入,加入;沏,泡",
+        "jp": "いれる",
+        "jp_write": "入れる",
+        "describe": "二类动词,他动词\nお茶を入れます - 沏茶、泡茶\n砂糖を入れます - 加糖\n\n核心意思是“把某物放进去”。",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "いれ",
+            "jp_write": "入れ",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "いれます",
+            "jp_write": "入れます",
+            "part_of_speech": "动2"
+        }
+    },
+    {
+        "cn": "吸,抽(烟)",
+        "jp": "すう",
+        "jp_write": "吸う",
+        "describe": "一类动词,他动词\nタバコを吸います - 抽烟\n深く息を吸う - 深吸气",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "すい",
+            "jp_write": "吸い",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "すいます",
+            "jp_write": "吸います",
+            "part_of_speech": "动1"
+        }
+    },
+    {
+        "cn": "穿(鞋,裤子)",
+        "jp": "はく",
+        "jp_write": "履く",
+        "describe": "一类动词,他动词\n靴を履きます - 穿鞋\nズボンを履きます - 穿裤子\n\n下半身用「履く」，上衣用「着る（きる）」。",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "はき",
+            "jp_write": "履き",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "はきます",
+            "jp_write": "履きます",
+            "part_of_speech": "动1"
+        }
+    },
+    {
+        "cn": "关,关闭",
+        "jp": "しめる",
+        "jp_write": "閉める",
+        "describe": "二类动词,他动词\nドアを閉めます - 关门\n窓を閉めます - 关窗\n目を閉めます - 闭眼\n\n閉める是他动词，閉まる（自动词）是“关上”的状态变化。",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "しめ",
+            "jp_write": "閉め",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "しめます",
+            "jp_write": "閉めます",
+            "part_of_speech": "动2"
+        }
+    },
+    {
+        "cn": "贴,粘",
+        "jp": "はる",
+        "jp_write": "貼る",
+        "describe": "一类动词,他动词\n切手を貼ります - 贴邮票\nポスターを貼ります - 贴海报",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "はり",
+            "jp_write": "貼り",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "はります",
+            "jp_write": "貼ります",
+            "part_of_speech": "动1"
+        }
+    },
+    {
+        "cn": "支付,付款",
+        "jp": "はらう",
+        "jp_write": "払う",
+        "describe": "一类动词,他动词\nお金を払います - 付款\n電気代を払います - 付电费",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "はらい",
+            "jp_write": "払い",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "はらいます",
+            "jp_write": "払います",
+            "part_of_speech": "动1"
+        }
+    },
+    {
+        "cn": "脱(衣服,鞋)",
+        "jp": "ぬぐ",
+        "jp_write": "脱ぐ",
+        "describe": "一类动词,他动词\n靴を脱ぎます - 脱鞋\n服を脱ぎます - 脱衣服\n\n与「着る」「履く」相反。",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "ぬぎ",
+            "jp_write": "脱ぎ",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "ぬぎます",
+            "jp_write": "脱ぎます",
+            "part_of_speech": "动1"
+        }
+    },
+    {
+        "cn": "开(灯,电器)",
+        "jp": "つける",
+        "jp_write": "つける",
+        "describe": "二类动词,他动词\n電気をつけます - 开灯\nテレビをつけます - 开电视\n\n也写作「点ける」。与「消す（けす）」相反。",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "つけ",
+            "jp_write": "つけ",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "つけます",
+            "jp_write": "つけます",
+            "part_of_speech": "动2"
+        }
+    },
+    {
+        "cn": "淋,浴;照,晒",
+        "jp": "あびる",
+        "jp_write": "浴びる",
+        "describe": "二类动词,他动词\nシャワーを浴びます - 洗淋浴\n日光を浴びます - 晒太阳",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "あび",
+            "jp_write": "浴び",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "あびます",
+            "jp_write": "浴びます",
+            "part_of_speech": "动2"
+        }
+    },
+    {
+        "cn": "关(灯,电器);熄灭",
+        "jp": "けす",
+        "jp_write": "消す",
+        "describe": "一类动词,他动词\n電気を消します - 关灯\n火を消します - 灭火\n\n与「つける」相反。",
+        "part_of_speech": "辞书形",
+        "scale": "",
+        "renyou_form": {
+            "jp": "けし",
+            "jp_write": "消し",
+            "part_of_speech": "连用形"
+        },
+        "verb_form": {
+            "jp": "けします",
+            "jp_write": "消します",
+            "part_of_speech": "动1"
+        }
+    },
+    {
         "cn": "送礼物",
         "jp": "プレゼントをおくります",
         "jp_write": "プレゼントを送ります",
